@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle21Solution_Riddle22.mp4",
+   "meta": "riddle.json",
+   "title": "No Egg At All! 🐓 Riddle #21 Answer + Riddle #22: You Pass 2nd Place, What Place Now? 🏃 #shorts",
+   "qa": {
+    "heard": " Last riddle, a rooster lays an egg on the very top of a barn roof. Which way does the egg roll?  Neither. Roosters do not lay eggs, only hens do. There is no egg to roll. The answer is neither.  Now, a brand new mystery. Person 1 is running a big race. Near the finish line,  Person 1 overtakes the runner in second place. Person 2 shouts, you are first now. Person 3  says, no way. But what place is Person 1 in now? Comment your answer. The answer  drops tomorrow at sunrise.",
+    "script_match": 0.935,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "Independent check 29 Nov: #21 solution correct (roosters don't lay eggs); #22 logic correct (answer Second) and not revealed in narration, captions, title, description or tags; no salam, only Person 1/2/3; voice_run_id 46219897275; title 94 chars, public, not made for kids. No nits."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_Short22_HarHaalMeinKhair.mp4",
+   "meta": "sadqah.json",
+   "title": "Har Haal Mein Khair! Khushi Pe Shukr, Mushkil Pe Sabr | Sahih Muslim 2999 #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " پوشی ملے تو شکر مشکل آئے تو سبر کیا آپ جانتے ہیں؟ اس میں کتنا بڑا راز ہے؟  حضرت صحیب رضی اللہ حنہوں سے روایت ہے یہ حمرِ نبی محمدِ مصطفہ صل اللہ تعالی علیہ وعالی ہی وصلدھ نے فرمایا  مومن کا معاملہ بھی عجیب ہے اس کا ہر معاملہ خیر ہی خیر ہے اور یہ صرف مومن کے لئے ہے  اگر اسے خوشی ملے تو وہ شکر کرتا ہے اور یہ اس کے لئے خیر ہے اور اگر اسے تکلیف پہنچے تو وہ سبر کرتا ہے اور یہ بھی اس کے لئے خیر ہے  نوکریں ملی الحمد اللہ کہیں نقصان ہوا سبر کریں یہ بھی خیر ہے کمنٹ میں لکھیں یا اللہ ہمیں شکر اور سبر کرنے والا بنا دے  یہ ویڈیو آگے بھیجیں یہ بھی ایک اور سد کا ہے",
+    "script_match": 0.792,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/muslim:2999"
+    ],
+    "second_check": true,
+    "second_check_notes": "Independent check 29 Nov: opened sunnah.com/muslim:2999 (Suhaib, Kitab al-Zuhd 55/82); Arabic in description matches word for word, on-screen card correct, Urdu narration faithful, line 5 is the narrator's lesson; whisper gaps are ASR noise; salutation = Sahil's clip; voice runs 46219900182 + fix 46220566079, speed 0.8; Roman Urdu subtitles; real Green Dome (Pixabay 198164) credited; KHAIR gate glow is above the figure, not a halo. Title 81 chars, public."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_Short_HelpAHurtFriend.mp4",
+   "meta": "kids.json",
+   "title": "Help a Hurt Friend! 🩹 Believers Are Like One Body | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Ouch! My friend fell down and hurt his knee.  Do you know what our Prophet Muhammad Mustafa,  sallallahu alaihi wa ala ala alihi wasallam taught us?  Believers are like one body.  When one part hurts, the whole body feels it.  But we all want to help.  I give him my hand and my sister brings a plaster.  Mom says a dua and we stay with him until he feels better.  Look! He is smiling again and we are all happy together.  When a friend is hurt or sad, what will you do?  Tell your grown-up.",
+    "script_match": 0.906,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:6011"
+    ],
+    "second_check": true,
+    "second_check_notes": "Independent check 29 Nov: sunnah.com/bukhari:6011 page timed out for the reviewer; confirmed via sunnah.com search listing (bukhari:6011 = Adab 78/42) + quranx copy: An-Nu'man bin Bashir, believers like one body, whole body shares sleeplessness and fever; Radi Allahu Anhuma correct; kid paraphrase fair. Salutation clip used; voice_run_id 46219902628; only ordinary kids + mum; real dome (Pixabay 112361) credited; Made for Kids true, title 74 chars. Nit: whisper heard 'But we all want to help' in the final mix, but the line's own voice file was heard correctly as 'So we all run to help' (ASR noise)."
+   }
+  }
+ ],
+ "notes": [
+  "Hijri: 18 Jumada al-Akhirah 1448 (UK/India; Gulf 19), no major occasion within 7 days (Rajab starts ~10-11 Dec).",
+  "Gap: the daily runs of 25-28 Nov produced nothing (no voice jobs, renders or uploads after 24 Nov), so there was nothing to catch up; today continues from Riddle #21.",
+  "Hadith: Sahih Muslim 2999 (Sadqah), Sahih al-Bukhari 6011 (kids)."
+ ]
+}
