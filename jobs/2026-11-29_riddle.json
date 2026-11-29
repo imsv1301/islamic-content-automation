@@ -2,12 +2,24 @@
  "en": [
   "Last riddle: a rooster lays an egg on the very top of a barn roof. Which way does the egg roll?",
   "Neither! Roosters do not lay eggs. Only hens do!",
-  "So there is no egg to roll. The answer is: neither!",
+  "There is no egg to roll. The answer is: neither!",
   "Now, a brand new mystery.",
   "Person one is running a big race. Near the finish line, Person one overtakes the runner in second place.",
   "Person two shouts: you are first now! Person three says: no way!",
   "So, what place is Person one in now?",
   "Comment your answer. The answer drops tomorrow, at sunrise."
  ],
- "style": {"en": {"0": "calm", "1": "excited", "2": "excited", "3": "excited", "4": "calm", "5": "serious", "6": "serious", "7": "warm"}}
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "excited",
+   "3": "excited",
+   "4": "calm",
+   "5": "serious",
+   "6": "serious",
+   "7": "warm"
+  }
+ },
+ "voice_run_id": 46219897275
 }
