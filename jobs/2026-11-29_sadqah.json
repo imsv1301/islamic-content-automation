@@ -1,0 +1,25 @@
+{
+ "speed": {"ur": 0.8},
+ "ur": [
+  "خوشی ملے تو شکر، مشکل آئے تو صبر... کیا آپ جانتے ہیں، اس میں کتنا بڑا راز ہے؟",
+  "حضرت صُہَیب، رضی اللہ عن ہُ، سے رِوایَت ہے، کہ <SAW> نے فرمایا:",
+  "مومن کا معاملہ بھی عجیب ہے! اس کا ہر معاملہ خیر ہی خیر ہے، اور یہ صرف مومن کے لیے ہے۔",
+  "اگر اسے خوشی ملے، تو وہ شکر کرتا ہے، اور یہ اس کے لیے خیر ہے۔",
+  "اور اگر اسے تکلیف پہنچے، تو وہ صبر کرتا ہے، اور یہ بھی اس کے لیے خیر ہے۔",
+  "نوکری ملی؟ اَلحمدُ للہ کہیں۔ نقصان ہوا؟ صبر کریں، یہ بھی خیر ہے۔",
+  "کمنٹ میں لکھیں: یا اللہ، ہمیں شکر اور صبر کرنے والا بنا!",
+  "یہ ویڈیو آگے بھیجیں، یہ بھی ایک اور صدقہ ہے۔"
+ ],
+ "roman": [
+  "Khushi mile to shukr, mushkil aaye to sabr... kya aap jaante hain, is mein kitna bada raaz hai?",
+  "Hazrat Suhaib, Radi Allahu Anhu, se riwayat hai, ke <SAW> ne farmaya:",
+  "Momin ka mamla bhi ajeeb hai! Us ka har mamla khair hi khair hai, aur yeh sirf momin ke liye hai.",
+  "Agar use khushi mile, to woh shukr karta hai, aur yeh us ke liye khair hai.",
+  "Aur agar use takleef pahunche, to woh sabr karta hai, aur yeh bhi us ke liye khair hai.",
+  "Naukri mili? Alhamdulillah kahein. Nuqsaan hua? Sabr karein, yeh bhi khair hai.",
+  "Comment mein likhein: Ya Allah, hamein shukr aur sabr karne wala bana!",
+  "Yeh video aage bhejein, yeh bhi ek aur sadqah hai."
+ ],
+ "style": {"ur": {"0": "serious", "1": "calm", "2": "serious", "3": "warm", "4": "serious", "5": "calm", "6": "warm", "7": "warm"}},
+ "line_speed": {"ur": {"4": 0.85}}
+}
