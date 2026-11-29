@@ -144,12 +144,19 @@
    "title": "Rooster on the barn: Person 1 watches a rooster climb to the very top of a barn roof; it lays an egg right on the peak; will the egg roll down the left side or the right side? Person 2 says left, Person 3 says right (vote options Left side / Right side / Neither)",
    "answer": "Neither. Roosters don't lay eggs (only hens do), so there is no egg to roll. Left vs right is the trap.",
    "posted": "2026-11-24 (uploaded https://youtu.be/WjhM_g0i_WE)",
+   "solved_in": "2026-11-29 (uploaded https://youtu.be/pbYAoOXJzWQ)"
+  },
+  {
+   "n": 22,
+   "title": "The race: Person 1 is running a big race; near the finish line Person 1 overtakes the runner in second place; Person 2 shouts 'you are first now!', Person 3 says no way; what place is Person 1 in now? (vote options First / Second / Third)",
+   "answer": "Second. Overtaking the runner in second place puts you in their place, second; the leader is still ahead. 'First' is the trap.",
+   "posted": "2026-11-29 (uploaded https://youtu.be/pbYAoOXJzWQ)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 22,
+  "n": 23,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #21 solution first (Neither: roosters don't lay eggs, only hens do), then Riddle #22. Template: video/src/anim/day/RiddleAnim1124.tsx (Board, Rooster, Barn, Egg, HUD, QCard, Vote)."
+  "note": "Next riddle video = Riddle #22 solution first (Second: passing the 2nd-place runner puts you 2nd, the leader is still ahead), then Riddle #23. Template: video/src/anim/day/RiddleAnim1129.tsx (Stadium, Runner, Badge, HUD, QCard, Vote)."
  }
 }
