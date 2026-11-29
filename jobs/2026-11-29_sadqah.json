@@ -1,5 +1,7 @@
 {
- "speed": {"ur": 0.8},
+ "speed": {
+  "ur": 0.8
+ },
  "ur": [
   "خوشی ملے تو شکر، مشکل آئے تو صبر... کیا آپ جانتے ہیں، اس میں کتنا بڑا راز ہے؟",
   "حضرت صُہَیب، رضی اللہ عن ہُ، سے رِوایَت ہے، کہ <SAW> نے فرمایا:",
@@ -7,7 +9,7 @@
   "اگر اسے خوشی ملے، تو وہ شکر کرتا ہے، اور یہ اس کے لیے خیر ہے۔",
   "اور اگر اسے تکلیف پہنچے، تو وہ صبر کرتا ہے، اور یہ بھی اس کے لیے خیر ہے۔",
   "نوکری ملی؟ اَلحمدُ للہ کہیں۔ نقصان ہوا؟ صبر کریں، یہ بھی خیر ہے۔",
-  "کمنٹ میں لکھیں: یا اللہ، ہمیں شکر اور صبر کرنے والا بنا!",
+  "کمنٹ میں لکھیں: یا اللہ! ہمیں شُکر اور صَبر کرنے والا بنا دے!",
   "یہ ویڈیو آگے بھیجیں، یہ بھی ایک اور صدقہ ہے۔"
  ],
  "roman": [
@@ -17,9 +19,29 @@
   "Agar use khushi mile, to woh shukr karta hai, aur yeh us ke liye khair hai.",
   "Aur agar use takleef pahunche, to woh sabr karta hai, aur yeh bhi us ke liye khair hai.",
   "Naukri mili? Alhamdulillah kahein. Nuqsaan hua? Sabr karein, yeh bhi khair hai.",
-  "Comment mein likhein: Ya Allah, hamein shukr aur sabr karne wala bana!",
+  "Comment mein likhein: Ya Allah, hamein shukr aur sabr karne wala bana de!",
   "Yeh video aage bhejein, yeh bhi ek aur sadqah hai."
  ],
- "style": {"ur": {"0": "serious", "1": "calm", "2": "serious", "3": "warm", "4": "serious", "5": "calm", "6": "warm", "7": "warm"}},
- "line_speed": {"ur": {"4": 0.85}}
+ "style": {
+  "ur": {
+   "0": "serious",
+   "1": "calm",
+   "2": "serious",
+   "3": "warm",
+   "4": "serious",
+   "5": "calm",
+   "6": "warm",
+   "7": "warm"
+  }
+ },
+ "line_speed": {
+  "ur": {
+   "4": 0.85
+  }
+ },
+ "voice_run_id": 46219900182,
+ "voice_run_id_fix": {
+  "1": 46220566079,
+  "6": 46220566079
+ }
 }

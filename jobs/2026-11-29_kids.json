@@ -8,5 +8,16 @@
   "Look! He is smiling again, and we are all happy together!",
   "When a friend is hurt or sad, what will you do? Tell your grown-up!"
  ],
- "style": {"en": {"0": "excited", "1": "calm", "2": "calm", "3": "excited", "4": "warm", "5": "excited", "6": "excited"}}
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "calm",
+   "2": "calm",
+   "3": "excited",
+   "4": "warm",
+   "5": "excited",
+   "6": "excited"
+  }
+ },
+ "voice_run_id": 46219902628
 }
