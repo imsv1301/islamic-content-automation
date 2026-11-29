@@ -19,7 +19,7 @@ const P1: Look = { beard: true, cap: null, top: "#5b6b8c", topD: "#45526d", pant
 const P2: Look = { beard: false, cap: null, hijab: "#8a3b4f", top: "#c0788a", topD: "#9b5a6b", shawl: false, long: true, skin: ["#f0c9a4", "#d9a982", "#b8865f"] };
 const P3: Look = { beard: false, cap: null, top: "#3f7d6b", topD: "#2f5f51", pants: "#22262e", shawl: false, hair: "#120c08", skin: ["#c99a72", "#ad7c55", "#8a5d3a"] };
 
-const Night: React.FC<{ t: number; lamp?: number }> = ({ t, lamp = 1 }) => (
+export const Night: React.FC<{ t: number; lamp?: number }> = ({ t, lamp = 1 }) => (
   <g>
     <defs><linearGradient id="n15" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0b1026" /><stop offset="70%" stopColor="#1f2140" /><stop offset="100%" stopColor="#3a2a2a" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#n15)" />
@@ -30,7 +30,7 @@ const Night: React.FC<{ t: number; lamp?: number }> = ({ t, lamp = 1 }) => (
       <Glow id="lamp15" cx={-130} cy={430} r={360} c={AMB} o={0.45 * lamp * (0.92 + 0.08 * Math.sin(t * 17))} /></g>
   </g>
 );
-const Label: React.FC<{ x: number; y: number; n: number; o?: number }> = ({ x, y, n, o = 1 }) => (
+export const Label: React.FC<{ x: number; y: number; n: number; o?: number }> = ({ x, y, n, o = 1 }) => (
   <g transform={`translate(${x} ${y})`} opacity={o}><rect x={-120} y={-34} width={240} height={64} rx={32} fill="#0b1026" stroke={AMB} strokeWidth={4} /><text y={12} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={34} fill={AMB}>PERSON {n}</text></g>
 );
 
@@ -83,7 +83,7 @@ const Board: React.FC<{ t: number; mode: 0 | 1 | 2 }> = ({ t, mode }) => {
   );
 };
 /* a rooster: origin = feet on the ground; walk 0..1 bobs and steps, peck tilts the head */
-const Rooster: React.FC<{ x: number; y: number; s?: number; t: number; walk?: number; flip?: boolean; crow?: number }> = ({ x, y, s = 1, t, walk = 0, flip, crow = 0 }) => {
+export const Rooster: React.FC<{ x: number; y: number; s?: number; t: number; walk?: number; flip?: boolean; crow?: number }> = ({ x, y, s = 1, t, walk = 0, flip, crow = 0 }) => {
   const st = Math.sin(t * 12) * 18 * walk, bob = Math.abs(Math.sin(t * 12)) * 6 * walk + Math.sin(t * 2.4) * 2;
   const blink = blinkAt(t, 11);
   return (
@@ -106,8 +106,8 @@ const Rooster: React.FC<{ x: number; y: number; s?: number; t: number; walk?: nu
   );
 };
 /* the barn: big, centred, peak at (540, 760) */
-const PEAK = { x: 540, y: 760 };
-const Barn: React.FC<{ t: number; storm?: number }> = ({ t, storm = 0.3 }) => (
+export const PEAK = { x: 540, y: 760 };
+export const Barn: React.FC<{ t: number; storm?: number }> = ({ t, storm = 0.3 }) => (
   <g>
     <defs><linearGradient id="fm24" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0d1230" /><stop offset="100%" stopColor="#3a3350" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#fm24)" />
@@ -141,7 +141,7 @@ const S_Climb: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* S5: close on the peak: the egg appears, wobbles; on "left"/"right" arrows slide down each slope; "?" */
-const Egg: React.FC<{ x: number; y: number; r?: number; s?: number }> = ({ x, y, r = 0, s = 1 }) => (
+export const Egg: React.FC<{ x: number; y: number; r?: number; s?: number }> = ({ x, y, r = 0, s = 1 }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><ellipse rx={30} ry={40} cy={-40} fill="#fbf3e2" stroke="#d9cdb4" strokeWidth={4} /><ellipse cx={-10} cy={-55} rx={8} ry={12} fill="#fff" opacity={0.8} /></g>
 );
 const S_Peak: React.FC<{ t: number }> = ({ t }) => {
