@@ -1,0 +1,71 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle22Solution_Riddle23.mp4",
+   "meta": "riddle.json",
+   "title": "Second, Not First! 🏃 Riddle #22 Answer + Riddle #23: How Much Dirt Is in the Hole? 🕳️ #shorts",
+   "qa": {
+    "heard": " Last riddle person one overtakes the runner in second place. What place is person one in now?  Second when you pass the runner in second place you take their place  The leader is still ahead for the answer is second now a brand-new mystery  Person one digs a hole in the garden  It is two meters deep two meters wide and two meters long person two says there are eight cubic meters of dirt in it  Person three says no only four. So how much dirt is in the hole comment your answer?  The answer drops tomorrow at sunrise",
+    "script_match": 0.95,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "Independent check 30 Nov: #22 solution correct (second); #23 sound (a hole holds no dirt) and not revealed in narration, captions, title, description or tags; no salam, only Person 1/2/3; voice_run_id 46346210002; title 93 chars, public. Nit fixed: description now lists the vote options."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_Short23_EkKhajoorPahaadJitna.mp4",
+   "meta": "sadqah.json",
+   "title": "Ek Khajoor, Pahaad Jitna Sawaab! Halaal Kamaai Ka Sadqah | Sahih Bukhari 1410 #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " ایک چھوٹیسی کھجور، کیا وہ پہاڑ جتنی بڑی ہو سکتی ہے؟  عزت ابو حررا رزی اللہانہوں دے روایت ہے کہ  حمارِ نبی محمدِ مصطفہ سل اللہ تعالِ علیہِ وعالیہِ وصولم نے فرمایا  جو شخص حلال کمائی سے ایک کھجون کے برابر بھی ستکہ کرے  اور اللہ صرف پاک چیز ہی قبول فرماتا ہے  تو اللہ اسے اپنے دائیں ہاتھ سے قبول فرماتا ہے  اور اسے بڑھاتا رہتا ہے  جیسے تم میں سے کوئی اپنے گھوڑے کے بچے کو پالتا ہے  یہاں تک کہ وہ پہاڑ جتنا بڑا ہو جاتا ہے  پھر حلال کمائی سے شاہے ایک حجو بھی کیوں نہ ہو  آج ہی ایک چھوٹا سدکہ کر  کمنٹ میں لکھے یا اللہ اماری حلال کمائی میں برکتے  یہ ویڈیو آگے بھیجیں  یہ بھی ایک اور سدکہ ہے",
+    "script_match": 0.775,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:1410"
+    ],
+    "second_check": true,
+    "second_check_notes": "Independent check 30 Nov: opened sunnah.com/bukhari:1410 (Abu Huraira, Zakat 24/14); Arabic in description matches phrase by phrase; Urdu narration and Roman Urdu faithful; Allah's acceptance shown only as rising light, no hand drawn; horse foal as in the hadith; real Green Dome (Pixabay 112361) credited; voice runs 46346214781 + fix 46347398896, speed 0.8. Whisper gaps are ASR noise."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_Short_CleanTeethMiswak.mp4",
+   "meta": "kids.json",
+   "title": "Clean Teeth Before Prayer! ✨ The Miswak Sunnah | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Sparkle! Sparkle! Look at my shiny clean teeth!  Do you know what our Prophet Muhammad Mustafa,  sallallahu alayhi wa ala ala alihi wasallam said?  If it was not too hard for my people,  I would tell them to use the miswak for every prayer.  A miswak is a little stick from a tree,  and it cleans your teeth.  So before I pray, I brush, brush, brush,  up and down and round and round.  Now my mouth is fresh, my smile is bright,  and I am ready to pray.  Do you clean your teeth before you pray?  Tell your grown-up.",
+    "script_match": 0.942,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:887"
+    ],
+    "second_check": true,
+    "second_check_notes": "Independent check 30 Nov: opened sunnah.com/bukhari:887 (Abu Huraira, Jumu'ah 11/12); paraphrase faithful; only ordinary kids + mum; real dome (Pixabay 112360) credited; Made for Kids true; voice runs 46346212446 + fix 46347112497. Nit fixed: title emoji changed from toothbrush to sparkles."
+   }
+  }
+ ],
+ "notes": [
+  "Hijri: 19 Jumada al-Akhirah 1448 (UK/India; Gulf 20), no major occasion within 7 days (Rajab starts ~10-11 Dec).",
+  "Catch-up: YouTube and Instagram show every earlier day up (29 Nov all posted); nothing re-uploaded. Comments/DMs: nothing new on YouTube or the 4 Instagram accounts.",
+  "Hadith: Sahih al-Bukhari 1410 (Sadqah), Sahih al-Bukhari 887 (kids); both opened on sunnah.com today.",
+  "Mehfil-e-Sama: naat 'Chhor Fikr Duniya Ki, Chal Madine Chalte Hain' (Owais Raza Qadri) + qawwali 'Mera Koi Nahin Hai Tere Siwa' (Sabri Brothers), posted separately by naat.yml."
+ ]
+}
