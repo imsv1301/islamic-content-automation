@@ -151,12 +151,19 @@
    "title": "The race: Person 1 is running a big race; near the finish line Person 1 overtakes the runner in second place; Person 2 shouts 'you are first now!', Person 3 says no way; what place is Person 1 in now? (vote options First / Second / Third)",
    "answer": "Second. Overtaking the runner in second place puts you in their place, second; the leader is still ahead. 'First' is the trap.",
    "posted": "2026-11-29 (uploaded https://youtu.be/pbYAoOXJzWQ)",
+   "solved_in": "2026-11-30 (uploaded https://youtu.be/ziUazYmfV7I)"
+  },
+  {
+   "n": 23,
+   "title": "The hole: Person 1 digs a hole in the garden, 2 metres deep, 2 metres wide and 2 metres long; Person 2 says there are 8 cubic metres of dirt in it, Person 3 says only 4; how much dirt is in the hole? (vote options 8 m³ / 4 m³ / None)",
+   "answer": "None. A hole is empty: once the dirt is dug out there is no dirt in the hole. 8 m³ is the trap (that is the volume of the hole, not dirt in it).",
+   "posted": "2026-11-30 (uploaded https://youtu.be/ziUazYmfV7I)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 23,
+  "n": 24,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #22 solution first (Second: passing the 2nd-place runner puts you 2nd, the leader is still ahead), then Riddle #23. Template: video/src/anim/day/RiddleAnim1129.tsx (Stadium, Runner, Badge, HUD, QCard, Vote)."
+  "note": "Next riddle video = Riddle #23 solution first (None: a hole is empty, 8 m³ is only its size), then Riddle #24. Template: video/src/anim/day/RiddleAnim1130.tsx (Garden, Hole, DirtPile, Spade, Dim, HUD, QCard, Vote)."
  }
 }
