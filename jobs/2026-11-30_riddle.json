@@ -1,0 +1,24 @@
+{
+ "en": [
+  "Last riddle: Person one overtakes the runner in second place. What place is Person one in now?",
+  "Second! When you pass the runner in second place, you take their place.",
+  "The leader is still ahead. So the answer is: second!",
+  "Now, a brand new mystery.",
+  "Person one digs a hole in the garden. It is two metres deep, two metres wide, and two metres long.",
+  "Person two says: there are eight cubic metres of dirt in it! Person three says: no, only four!",
+  "So, how much dirt is in the hole?",
+  "Comment your answer. The answer drops tomorrow, at sunrise."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "excited",
+   "3": "excited",
+   "4": "calm",
+   "5": "serious",
+   "6": "serious",
+   "7": "warm"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "speed": {
+  "ur": 0.8
+ },
+ "ur": [
+  "ایک چھوٹی سی کھجور... کیا وہ پہاڑ جتنی بڑی ہو سکتی ہے؟",
+  "حضرت ابو ہُرَیرہ، رضی اللہ عن ہُ، سے رِوایَت ہے، کہ <SAW> نے فرمایا:",
+  "جو شخص حلال کمائی سے، ایک کھجور کے برابر بھی صدقہ کرے، اور اللہ صرف پاک چیز ہی قبول فرماتا ہے،",
+  "تو اللہ اسے اپنے دائیں ہاتھ سے قبول فرماتا ہے، اور اسے بڑھاتا رہتا ہے، جیسے تم میں سے کوئی اپنے گھوڑے کے بچے کو پالتا ہے،",
+  "یہاں تک کہ وہ پہاڑ جتنا بڑا ہو جاتا ہے!",
+  "صرف حلال کمائی سے، چاہے ایک کھجور ہی کیوں نہ ہو۔ آج ہی ایک چھوٹا سا صدقہ کریں۔",
+  "کمنٹ میں لکھیں: یا اللہ! ہماری حلال کمائی میں برکت دے!",
+  "یہ ویڈیو آگے بھیجیں، یہ بھی ایک اور صدقہ ہے۔"
+ ],
+ "roman": [
+  "Ek chhoti si khajoor... kya woh pahaad jitni badi ho sakti hai?",
+  "Hazrat Abu Huraira, Radi Allahu Anhu, se riwayat hai, ke <SAW> ne farmaya:",
+  "Jo shakhs halaal kamaai se, ek khajoor ke barabar bhi sadqah kare, aur Allah sirf paak cheez hi qubool farmata hai,",
+  "to Allah use apne daayen haath se qubool farmata hai, aur use badhata rehta hai, jaise tum mein se koi apne ghode ke bachche ko paalta hai,",
+  "yahan tak ke woh pahaad jitna bada ho jaata hai!",
+  "Sirf halaal kamaai se, chaahe ek khajoor hi kyun na ho. Aaj hi ek chhota sa sadqah karein.",
+  "Comment mein likhein: Ya Allah, hamari halaal kamaai mein barakat de!",
+  "Yeh video aage bhejein, yeh bhi ek aur sadqah hai."
+ ],
+ "style": {
+  "ur": {
+   "0": "serious",
+   "1": "calm",
+   "2": "serious",
+   "3": "calm",
+   "4": "excited",
+   "5": "warm",
+   "6": "warm",
+   "7": "warm"
+  }
+ },
+ "line_speed": {
+  "ur": {
+   "3": 0.85
+  }
+ }
+}

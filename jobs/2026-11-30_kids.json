@@ -1,0 +1,22 @@
+{
+ "en": [
+  "Sparkle, sparkle! Look at my shiny, clean teeth!",
+  "Do you know what <SAW> said?",
+  "If it was not too hard for my people, I would tell them to use the miswak for every prayer!",
+  "A miswak is a little stick from a tree, and it cleans your teeth!",
+  "So before I pray, I brush, brush, brush! Up and down, and round and round!",
+  "Now my mouth is fresh, my smile is bright, and I am ready to pray!",
+  "Do you clean your teeth before you pray? Tell your grown-up!"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "calm",
+   "2": "calm",
+   "3": "calm",
+   "4": "excited",
+   "5": "excited",
+   "6": "excited"
+  }
+ }
+}
