@@ -114,7 +114,7 @@ const S_Title: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* night stadium: floodlights, stands, a red track with 3 lanes; `run` scrolls the lane marks; finish = x of the finish line */
-const Stadium: React.FC<{ t: number; run?: number; finish?: number }> = ({ t, run = 1, finish }) => (
+export const Stadium: React.FC<{ t: number; run?: number; finish?: number }> = ({ t, run = 1, finish }) => (
   <g>
     <defs><linearGradient id="sd29" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0b1026" /><stop offset="100%" stopColor="#1f2140" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#sd29)" />
@@ -129,11 +129,11 @@ const Stadium: React.FC<{ t: number; run?: number; finish?: number }> = ({ t, ru
     {finish !== undefined && <g transform={`translate(${finish} 0)`}>{Array.from({ length: 18 }, (_, i) => <rect key={i} x={(i % 2) * 22} y={1160 + Math.floor(i / 2) * 62} width={22} height={62} fill={(Math.floor(i / 2) + i) % 2 ? "#111" : "#fff"} />)}<rect x={-6} y={780} width={10} height={940} fill="#ddd" /><rect x={-6} y={780} width={60} height={26} fill={AMB} /><text x={40} y={760} textAnchor="end" fontFamily={FONT} fontWeight={900} fontSize={40} fill="#fff">FINISH</text></g>}
   </g>
 );
-const Badge: React.FC<{ x: number; y: number; txt: string; c: string; s?: number }> = ({ x, y, txt, c, s = 1 }) => (
+export const Badge: React.FC<{ x: number; y: number; txt: string; c: string; s?: number }> = ({ x, y, txt, c, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}><circle r={52} fill={c} stroke="#fff" strokeWidth={6} /><text y={17} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={txt.length > 2 ? 36 : 54} fill="#fff">{txt}</text></g>
 );
 /* a running figure (front-on rig): bobbing, arms pumping */
-const Runner: React.FC<{ uid: string; t: number; x: number; y: number; s: number; look: Look; seed: number; smile?: number }> = ({ uid, t, x, y, s, look, seed, smile = 0.5 }) => {
+export const Runner: React.FC<{ uid: string; t: number; x: number; y: number; s: number; look: Look; seed: number; smile?: number }> = ({ uid, t, x, y, s, look, seed, smile = 0.5 }) => {
   const ph = t * 11 + seed, sw = Math.sin(ph) * 28;
   return <g transform={`translate(${x} ${y - Math.abs(Math.sin(ph)) * 16}) scale(${s})`}><Seeker uid={uid} t={t} look={look} blink={blinkAt(t, seed)} smile={smile} brow={0.4} gazeX={0.8} wide={0.2} tilt={6} lArm={[-35 + sw, 85]} rArm={[-35 - sw, 85]} /></g>;
 };
