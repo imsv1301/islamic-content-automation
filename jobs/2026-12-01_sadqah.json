@@ -8,8 +8,8 @@
   "رحم کرنے والوں پر، رحمٰن رحم فرماتا ہے۔",
   "تم زمین والوں پر رحم کرو، آسمان والا تم پر رحم فرمائے گا۔",
   "ایک پیاسی بلی کو پانی، کسی بزرگ کا بوجھ اٹھانا، غلطی کرنے والے کو معاف کرنا...",
-  "آج کسی ایک پر رحم کریں، اور اللہ کی رحمت کی امید رکھیں!",
-  "کمنٹ میں لکھیں: یا اللہ! ہم پر رحم فرما!",
+  "آج کسی ایک پر، رَحم کریں، اور اللہ کی رحمت کی امید رکھیں!",
+  "کمنٹ میں لکھیں: یا اللہ! ہم پر اپنا رحم فرما!",
   "یہ ویڈیو آگے بھیجیں، یہ بھی ایک اور صدقہ ہے۔"
  ],
  "roman": [
@@ -18,8 +18,8 @@
   "Rahm karne walon par, Rahmaan rahm farmata hai.",
   "Tum zameen walon par rahm karo, aasmaan wala tum par rahm farmaye ga.",
   "Ek pyaasi billi ko paani, kisi buzurg ka bojh uthana, ghalti karne wale ko maaf karna...",
-  "Aaj kisi ek par rahm karein, aur Allah ki rehmat ki umeed rakhein!",
-  "Comment mein likhein: Ya Allah, hum par rahm farma!",
+  "Aaj kisi ek par, rahm karein, aur Allah ki rehmat ki umeed rakhein!",
+  "Comment mein likhein: Ya Allah, hum par apna rahm farma!",
   "Yeh video aage bhejein, yeh bhi ek aur sadqah hai."
  ],
  "style": {
@@ -38,5 +38,10 @@
   "ur": {
    "3": 0.85
   }
+ },
+ "voice_run_id": 46567821619,
+ "voice_run_id_fix": {
+  "5": 46569178598,
+  "6": 46569843415
  }
 }

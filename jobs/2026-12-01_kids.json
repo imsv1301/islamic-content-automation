@@ -4,7 +4,7 @@
   "But wait! Do you know how <SAW> drank water?",
   "He would drink in three sips, and take a breath, away from the cup, between each sip!",
   "And he said: this quenches your thirst better, it is healthier, and it feels so good!",
-  "So I sit down, and say Bismillah. Sip one... sip two... sip three!",
+  "So I sit down, and say Bismillah. First sip... second sip... third sip!",
   "Alhamdulillah! Now I feel so much better!",
   "Can you drink in three sips today? Show your grown-up!"
  ],
@@ -18,5 +18,11 @@
    "5": "excited",
    "6": "excited"
   }
+ },
+ "voice_run_id": 46567789512,
+ "voice_run_id_fix": {
+  "0": 46569137503,
+  "4": 46569137503,
+  "6": 46569137503
  }
 }

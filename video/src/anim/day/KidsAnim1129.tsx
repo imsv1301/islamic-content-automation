@@ -29,7 +29,7 @@ const S_Dome: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 /* a sunny park: sky, trees, grass from y=1250 */
-const Park: React.FC<{ t: number }> = ({ t }) => (
+export const Park: React.FC<{ t: number }> = ({ t }) => (
   <g>
     <defs><linearGradient id="pk29" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#8ecae6" /><stop offset="100%" stopColor="#e8f7ff" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#pk29)" />

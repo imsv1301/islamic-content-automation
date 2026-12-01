@@ -101,7 +101,7 @@ const S_Title: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* night garden: sky, moon, a fence, a hanging lantern on a post, lawn from y=1150 */
-const Garden: React.FC<{ t: number }> = ({ t }) => (
+export const Garden: React.FC<{ t: number }> = ({ t }) => (
   <g>
     <defs><linearGradient id="gd30" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0b1026" /><stop offset="100%" stopColor="#2a2a48" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#gd30)" />
@@ -116,8 +116,8 @@ const Garden: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 /* the hole: an open box-shaped pit in 3/4 view; d = dig progress 0..1 (opening grows, dark walls deepen) */
-const HX = 300, HY = 1330, HW = 380, HD = 100, SK = 70;
-const Hole: React.FC<{ d: number }> = ({ d }) => {
+export const HX = 300, HY = 1330, HW = 380, HD = 100, SK = 70;
+export const Hole: React.FC<{ d: number }> = ({ d }) => {
   if (d <= 0) return null;
   const w = HW * Math.min(1, 0.3 + 0.7 * d), x0 = HX + (HW - w) / 2, dp = HD * Math.min(1, 0.3 + 0.7 * d);
   const tl = [x0, HY], tr = [x0 + w, HY], br = [x0 + w + SK, HY + dp], bl = [x0 + SK, HY + dp];
@@ -131,14 +131,14 @@ const Hole: React.FC<{ d: number }> = ({ d }) => {
     </g>
   );
 };
-const DirtPile: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => s <= 0 ? null : (
+export const DirtPile: React.FC<{ x: number; y: number; s: number }> = ({ x, y, s }) => s <= 0 ? null : (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M -150 0 Q -110 -120 0 -150 Q 110 -120 150 0 Z" fill="#6b4630" />
     <path d="M -90 -30 Q -60 -90 0 -110 Q -30 -60 -90 -30 Z" fill="#7d5538" />
     {[[-60, -40], [20, -80], [70, -30], [-10, -20]].map(([px, py], i) => <circle key={i} cx={px} cy={py} r={9} fill="#4a2f1c" />)}
   </g>
 );
-const Spade: React.FC<{ x: number; y: number; r: number; s?: number }> = ({ x, y, r, s = 1 }) => (
+export const Spade: React.FC<{ x: number; y: number; r: number; s?: number }> = ({ x, y, r, s = 1 }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
     <rect x={-30} y={-40} width={60} height={16} rx={8} fill="#6b4630" />
     <rect x={-7} y={-30} width={14} height={300} fill="#8a5a3a" />

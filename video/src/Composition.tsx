@@ -1,3 +1,8 @@
+import { Naat1201, NAAT1201_DUR } from "./anim/day/Naat1201";
+import { Qawwali1201, KAMLI_DUR } from "./anim/day/Qawwali1201";
+import { SadqahAnim1201, SADQAH1201_DUR } from "./anim/day/SadqahAnim1201";
+import { KidsAnim1201, KIDS1201_DUR } from "./anim/day/KidsAnim1201";
+import { RiddleAnim1201, RIDDLE1201_DUR } from "./anim/day/RiddleAnim1201";
 import { Naat1130, NAAT1130_DUR } from "./anim/day/Naat1130";
 import { Qawwali1130, MERAKOI_DUR } from "./anim/day/Qawwali1130";
 import { SadqahAnim1130, SADQAH1130_DUR } from "./anim/day/SadqahAnim1130";
@@ -123,6 +128,11 @@ export const MyComposition = () => {
     <Composition id="SadqahAnim1130" component={SadqahAnim1130} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1130_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Qawwali1130" component={Qawwali1130} defaultProps={{ withAudio: false }} durationInFrames={Math.round(MERAKOI_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Naat1130" component={Naat1130} defaultProps={{ withAudio: false, noBg: true }} durationInFrames={Math.round(NAAT1130_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Qawwali1201" component={Qawwali1201} defaultProps={{ withAudio: false }} durationInFrames={Math.round(KAMLI_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Naat1201" component={Naat1201} defaultProps={{ withAudio: false, noBg: true }} durationInFrames={Math.round(NAAT1201_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="KidsAnim1201" component={KidsAnim1201} defaultProps={{ withAudio: true }} durationInFrames={Math.round(KIDS1201_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="SadqahAnim1201" component={SadqahAnim1201} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1201_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="RiddleAnim1201" component={RiddleAnim1201} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1201_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1130" component={RiddleAnim1130} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1130_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1129" component={RiddleAnim1129} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1129_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SadqahAnim1129" component={SadqahAnim1129} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1129_DUR * 30)} fps={30} width={1080} height={1920} />
