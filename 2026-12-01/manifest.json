@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle23Solution_Riddle24.mp4",
+   "meta": "riddle.json",
+   "title": "None At All! 🕳️ Riddle #23 Answer + Riddle #24: One Match, What Do You Light First? 🔥 #shorts",
+   "qa": {
+    "heard": " Last riddle, person 1 digs a hole, 2 meters deep, 2 meters wide and 2 meters long.  How much dirt is in it?  None.  A hole is empty.  Once the dirt is dug out, there is no dirt left in the hole.  8 cubic meters is only the size of the hole.  So the answer is, none.  Now, a brand new mystery.  A storm knocks out the power.  Person 1, Person 2 and Person 3 are stuck in a cold dark cabin with just one match.  In the cabin, there is a candle, an oil lamp and a fireplace full of wood.  Person 2 says, light the candle first.  Person 3 says, know the fireplace.  So what does person 1 light up first?  Comment your answer.  The answer drops tomorrow at sunrise.",
+    "script_match": 0.879,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "Independent second check 1 Dec: #23 solution correct (none: a hole is empty, 8 m³ is only its size); #24 (one match; candle, oil lamp, fireplace) holds together and its answer (the match) is not revealed in narration, title, description, tags or cards (only as 1 of 3 vote options); no salam, only Person 1/2/3; voice_run_id 46567809686 (+ fix 46569832815); not made for kids."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_Short24_RahmKaroRahmKiyaJayega.mp4",
+   "meta": "sadqah.json",
+   "title": "Zameen Walon Par Rahm Karo! Rahmaan Rahm Farmata Hai | Jami Tirmidhi 1924 #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " کیا آپ چاہتے ہیں کہ اللہ آپ پر رحم فرمائے؟  حضرت عبد اللہ بن امرو رضی اللہ انہوما دی روایت ہے کہ  حمارِ نبی محمدِ مصطفہ صل اللہ تعالی علیہ وعالی ہی وصل دوں نے فرمائے  رحم کرنے والوں پر رحمان رحم فرماتا ہے  تم زمین والوں پر رحم کرو  آسمان والا تم پر رحم فرمائے گا  ایک پیاسی بلی کو پانی اسی بزرک کا بوج اٹھانا  گلتی کرنے والے کو معاف کرنا  آج کسی ایک پر رحم کریں اور اللہ کی رحمت کی عبید رکھیں  کمنٹ میں لکھیں یا اللہ ہم پر اپنا رحم فرمہ  یہ ویڈیو آگے بھیجیں یہ بھی ایک اور ست کا ہے",
+    "script_match": 0.75,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/tirmidhi:1924"
+    ],
+    "second_check": true,
+    "second_check_notes": "Independent second check 1 Dec: opened sunnah.com/tirmidhi:1924 directly: narrator Abdullah bin 'Amr, Arabic matches word for word, Imam Tirmidhi 'hasan sahih'; Urdu/Roman rendering accurate, first half of the hadith only; 'Radi Allahu Anhuma'; full salutation; Roman Urdu subtitles; real Green Dome photo credited (Pixabay 198164); ordinary people only; no halo. Nit fixed: title now quotes the hadith's own wording."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_Short_DrinkInThreeSips.mp4",
+   "meta": "kids.json",
+   "title": "Drink in 3 Sips! 💧 How to Drink Water the Sunnah Way | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " After football, I am so thirsty, but wait, do you know how our Prophet Muhammad Mustafa  sallallahu alaihi wa alaihi wa sallam drank water, he would drink in three sips and take  a breath away from the cup between each sip, and he said, this quenches your thirst better,  it is healthier and it feels so good.  I sit down and say Bismillah, first sip, second sip, third sip, Alhamdulillah, now I  feel so much better, and you drink in three sips today, show your grown-up.",
+    "script_match": 0.904,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/muslim:2028b"
+    ],
+    "second_check": true,
+    "second_check_notes": "Independent second check 1 Dec: opened sunnah.com/muslim:2028b directly: Anas (bin Malik), breathed three times while drinking outside the vessel, 'arwa, abra'u, amra'u'; kids wording a fair simplification; sitting/Bismillah/Alhamdulillah shown as the child's own actions, not attributed to the hadith; real Green Dome photo credited (Pixabay 112361); ordinary kids + mum only; Made for Kids true. Nit fixed: description matches narration."
+   }
+  }
+ ],
+ "notes": [
+  "Daily run 1 Dec (20 Jumada al-Akhirah 1448, no occasion within 7 days; Rajab ~10-11 Dec). All 3 Shorts code-animated; both QA checks passed.",
+  "Mehfil-e-Sama today: naat 'Woh Shehr-e-Mohabbat' (Zohaib Ashrafi) on real Madinah footage + qawwali 'Kamli Wale Muhammad' (NFAK), animated with an ordinary young listener only (the second reviewer asked to remove a bearded white-robed lead figure so he can't be mistaken for the one praised; fixed before posting)."
+ ]
+}
