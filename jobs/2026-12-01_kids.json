@@ -1,0 +1,22 @@
+{
+ "en": [
+  "Phew! After football, I am sooo thirsty!",
+  "But wait! Do you know how <SAW> drank water?",
+  "He would drink in three sips, and take a breath, away from the cup, between each sip!",
+  "And he said: this quenches your thirst better, it is healthier, and it feels so good!",
+  "So I sit down, and say Bismillah. Sip one... sip two... sip three!",
+  "Alhamdulillah! Now I feel so much better!",
+  "Can you drink in three sips today? Show your grown-up!"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "calm",
+   "2": "calm",
+   "3": "calm",
+   "4": "excited",
+   "5": "excited",
+   "6": "excited"
+  }
+ }
+}

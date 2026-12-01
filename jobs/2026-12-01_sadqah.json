@@ -1,0 +1,42 @@
+{
+ "speed": {
+  "ur": 0.8
+ },
+ "ur": [
+  "کیا آپ چاہتے ہیں کہ اللہ آپ پر رحم فرمائے؟",
+  "حضرت عبداللہ بن عَمرو، رضی اللہ عَنْہُما، سے رِوایَت ہے، کہ <SAW> نے فرمایا:",
+  "رحم کرنے والوں پر، رحمٰن رحم فرماتا ہے۔",
+  "تم زمین والوں پر رحم کرو، آسمان والا تم پر رحم فرمائے گا۔",
+  "ایک پیاسی بلی کو پانی، کسی بزرگ کا بوجھ اٹھانا، غلطی کرنے والے کو معاف کرنا...",
+  "آج کسی ایک پر رحم کریں، اور اللہ کی رحمت کی امید رکھیں!",
+  "کمنٹ میں لکھیں: یا اللہ! ہم پر رحم فرما!",
+  "یہ ویڈیو آگے بھیجیں، یہ بھی ایک اور صدقہ ہے۔"
+ ],
+ "roman": [
+  "Kya aap chahte hain ke Allah aap par rahm farmaye?",
+  "Hazrat Abdullah bin Amr, Radi Allahu Anhuma, se riwayat hai, ke <SAW> ne farmaya:",
+  "Rahm karne walon par, Rahmaan rahm farmata hai.",
+  "Tum zameen walon par rahm karo, aasmaan wala tum par rahm farmaye ga.",
+  "Ek pyaasi billi ko paani, kisi buzurg ka bojh uthana, ghalti karne wale ko maaf karna...",
+  "Aaj kisi ek par rahm karein, aur Allah ki rehmat ki umeed rakhein!",
+  "Comment mein likhein: Ya Allah, hum par rahm farma!",
+  "Yeh video aage bhejein, yeh bhi ek aur sadqah hai."
+ ],
+ "style": {
+  "ur": {
+   "0": "serious",
+   "1": "calm",
+   "2": "serious",
+   "3": "serious",
+   "4": "calm",
+   "5": "warm",
+   "6": "warm",
+   "7": "warm"
+  }
+ },
+ "line_speed": {
+  "ur": {
+   "3": 0.85
+  }
+ }
+}

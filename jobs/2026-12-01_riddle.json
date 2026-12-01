@@ -1,0 +1,26 @@
+{
+ "en": [
+  "Last riddle: Person one digs a hole, two metres deep, two metres wide, and two metres long. How much dirt is in it?",
+  "None! A hole is empty. Once the dirt is dug out, there is no dirt left in the hole.",
+  "Eight cubic metres is only the size of the hole. So the answer is: none!",
+  "Now, a brand new mystery.",
+  "A storm knocks out the power. Person one, Person two, and Person three are stuck in a cold, dark cabin, with just one match.",
+  "In the cabin there is a candle, an oil lamp, and a fireplace full of wood.",
+  "Person two says: light the candle first! Person three says: no, the fireplace!",
+  "So, what does Person one light first?",
+  "Comment your answer. The answer drops tomorrow, at sunrise."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "excited",
+   "3": "excited",
+   "4": "calm",
+   "5": "calm",
+   "6": "serious",
+   "7": "serious",
+   "8": "warm"
+  }
+ }
+}
