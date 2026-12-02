@@ -1,0 +1,24 @@
+{
+ "en": [
+  "Last riddle: a storm, a cold dark cabin, and just one match. Candle, oil lamp, or fireplace: what does Person one light up first?",
+  "The match! You have to light the match first, before you can light anything else.",
+  "Candle or fireplace was the trap. So the answer is: the match!",
+  "Now, a brand new mystery.",
+  "Person one finds a pond with one tiny lily pad. Every day, the lily pads double. On day forty eight, the whole pond is covered.",
+  "Person two says: so on day twenty four, it was half covered! Person three says: no way!",
+  "So... on which day was the pond exactly half covered?",
+  "Comment your answer. The answer drops tomorrow, at sunrise."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "excited",
+   "3": "excited",
+   "4": "calm",
+   "5": "serious",
+   "6": "serious",
+   "7": "warm"
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "speed": {
+  "ur": 0.8
+ },
+ "ur": [
+  "سب کچھ اللہ کی راہ میں دے دیا... تو گھر والوں کے لیے کیا بچا؟",
+  "حضرت عمر فاروق، رضی اللہ عنہ، فرماتے ہیں: <SAW> نے صدقے کا حکم دیا، تو میں اپنا آدھا مال لے آیا۔",
+  "پھر حضرت ابو بکر صدیق، رضی اللہ عنہ، اپنا سارا مال لے آئے۔",
+  "پوچھا گیا: گھر والوں کے لیے کیا چھوڑا؟",
+  "عرض کیا: میں ان کے لیے اللہ اور اس کے رسول کو چھوڑ آیا ہوں۔",
+  "حضرت عمر، رضی اللہ عنہ، نے کہا: میں کبھی کسی چیز میں ان سے آگے نہیں نکل سکتا۔",
+  "بائیس جمادی الآخر، سیدنا صدیقِ اکبر، رضی اللہ عنہ، کا عرس ہے۔",
+  "آج ان کی یاد میں، کچھ نہ کچھ صدقہ ضرور کریں۔",
+  "یہ ویڈیو آگے بھیجیں، یہ بھی ایک اور صدقہ ہے۔"
+ ],
+ "roman": [
+  "Sab kuch Allah ki raah mein de diya... to ghar walon ke liye kya bacha?",
+  "Hazrat Umar Farooq, Radi Allahu Anhu, farmate hain: <SAW> ne sadqe ka hukm diya, to main apna aadha maal le aaya.",
+  "Phir Hazrat Abu Bakr Siddiq, Radi Allahu Anhu, apna saara maal le aaye.",
+  "Poocha gaya: ghar walon ke liye kya chhoda?",
+  "Arz kiya: Main un ke liye Allah aur us ke Rasool ko chhod aaya hoon.",
+  "Hazrat Umar, Radi Allahu Anhu, ne kaha: Main kabhi kisi cheez mein in se aage nahin nikal sakta.",
+  "Baais Jumada al-Akhir, Sayyiduna Siddiq-e-Akbar, Radi Allahu Anhu, ka Urs hai.",
+  "Aaj un ki yaad mein, kuch na kuch sadqah zaroor karein.",
+  "Yeh video aage bhejein, yeh bhi ek aur sadqah hai."
+ ],
+ "style": {
+  "ur": {
+   "0": "serious",
+   "1": "calm",
+   "2": "calm",
+   "3": "serious",
+   "4": "serious",
+   "5": "warm",
+   "6": "calm",
+   "7": "warm",
+   "8": "warm"
+  }
+ },
+ "line_speed": {
+  "ur": {
+   "4": 0.85
+  }
+ }
+}

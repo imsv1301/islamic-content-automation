@@ -1,0 +1,20 @@
+{
+ "en": [
+  "Look at my hands! One hand gives... and one hand takes. Which one is better?",
+  "<SAW> said: the upper hand is better than the lower hand!",
+  "And the upper hand is the hand that gives!",
+  "So I put a coin in the charity box, I give my sister a cookie, and I share my toys!",
+  "Giving makes my heart so happy, and Allah loves it when we give!",
+  "Can you be a giving hand today? Show your grown-up!"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "calm",
+   "2": "excited",
+   "3": "excited",
+   "4": "warm",
+   "5": "excited"
+  }
+ }
+}
