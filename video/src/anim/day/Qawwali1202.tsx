@@ -89,7 +89,7 @@ const S_Mehfil: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => {
 const S_Many: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => {
   const nm = k(t, 14.0, 15.6);
   const ROW = [{ l: POOR[1], x: 120, s: 0.42 }, { l: POOR[3], x: 330, s: 0.46 }, { l: POOR[0], x: 750, s: 0.46 }, { l: POOR[4], x: 960, s: 0.42 }];
-  const ROW2 = [{ l: SEEK, x: 230, s: 0.56 }, { l: POOR[2], x: 540, s: 0.46 }, { l: POOR[3], x: 850, s: 0.56 }];
+  const ROW2 = [{ l: SEEK, x: 230, s: 0.56 }, { l: POOR[4], x: 540, s: 0.5 }, { l: POOR[3], x: 850, s: 0.56 }];
   return (
     <g>
       <Night t={t} id="b" />
@@ -99,9 +99,9 @@ const S_Many: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => {
       <path d="M 0 1420 Q 540 1380 1080 1420 L 1080 1920 L 0 1920 Z" fill="#17131d" />
       {ROW.map((p, i) => <Man key={i} t={t} pulse={pulse} uid={`sb${i}`} look={p.l} x={p.x} y={1640} s={p.s} gazeY={-0.6} gazeX={(1.5 - i) * 0.2} smile={0.6} closed={t > 17 && t < 21 ? 0.6 : 0} rArm={t > 16.6 + i * 0.2 ? [40, 115] : [-20, 140]} lArm={[-6, 8]} />)}
       {ROW2.map((p, i) => <Man key={i} t={t} pulse={pulse} uid={`sc${i}`} look={p.l} x={p.x} y={1890} s={p.s} gazeY={-0.6} gazeX={(1 - i) * 0.3} smile={0.7} tear={i === 0 ? k(t, 25.3, 26.5) : 0} rArm={t > 24.8 + i * 0.3 ? [40, 115] : [-20, 140]} lArm={[-20, 140]} />)}
-      {burst(t, 15.5, 540, 560, 16, 2201)}
-      {burst(t, 16.8, 540, 560, 12, 2202)}
-      {burst(t, 25.3, 540, 560, 16, 2203)}
+      {burst(t, 15.5, 260, 760, 14, 2201)}
+      {burst(t, 16.8, 820, 760, 12, 2202)}
+      {burst(t, 25.3, 540, 820, 14, 2203)}
     </g>
   );
 };
@@ -119,8 +119,8 @@ const S_Road: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => {
       <path d="M 0 1100 Q 300 1060 540 1080 T 1080 1070 L 1080 1920 L 0 1920 Z" fill="#3a2a1e" />
       <path d="M 470 1085 L 610 1085 L 900 1920 L 180 1920 Z" fill="#2a1f18" />
       {Array.from({ length: 7 }, (_, i) => { const z = ((i / 7 + walk * 0.9) % 1), y = 1100 + z * z * 800, sc = 0.2 + z * 1.1, side = i % 2 ? 1 : -1; const x = 540 + side * (90 + z * 520); return <g key={i} transform={`translate(${x} ${y}) scale(${sc})`} opacity={Math.min(1, z * 4)}><rect x={-6} y={-220} width={12} height={220} fill="#4a3020" /><path d="M -24 -220 L 24 -220 L 18 -170 L -18 -170 Z" fill="#8a5a2a" /><path d="M -14 -214 L 14 -214 L 10 -176 L -10 -176 Z" fill="#ffe2a0" opacity={0.8 * flick(t, i)} /><Glow id={`rl${i}`} cx={0} cy={-195} r={110} c="#ffb547" o={0.35} /></g>; })}
-      <Man t={t} pulse={pulse} uid="sr1" x={540 + 6 * Math.sin(t * 3) * (1 - rise)} y={1880} s={0.62} gazeX={rise > 0.5 ? 0 : Math.sin(t * 0.9) * 0.8} gazeY={-0.3 - 0.5 * rise} nod={shake} smile={0.2 + 0.7 * rise} wide={0.3 * rise} tear={k(t, 41, 42.5)} walk={walk > 0 && walk < 1 ? t * 2.6 : undefined} rArm={rise > 0.6 ? [40, 115] : [-6, 8]} lArm={[-6, 8]} />
-      {burst(t, 40.6, 540, 640, 18, 2301)}
+      <Man t={t} pulse={pulse} uid="sr1" x={interp(walk, [0, 1], [180, 280])} y={1880} s={0.62} gazeX={rise > 0.5 ? 0 : Math.sin(t * 0.9) * 0.8} gazeY={-0.3 - 0.5 * rise} nod={shake} smile={0.2 + 0.7 * rise} wide={0.3 * rise} tear={k(t, 41, 42.5)} walk={walk > 0 && walk < 1 ? t * 2.6 : undefined} rArm={rise > 0.6 ? [40, 115] : [-6, 8]} lArm={[-6, 8]} />
+      {burst(t, 40.6, 760, 900, 14, 2301)}
     </g>
   );
 };
@@ -131,10 +131,10 @@ const S_Dawn: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => {
     <g>
       <Court t={t} id="d" lit={1 - dawn} dawn={dawn} />
       <Calli x={540} y={560} o={k(t, 45, 46.5) * (1 - k(t, 54.8, 55.6))} pulse={pulse} size={150} />
-      {[{ l: POOR[1], x: 130, s: 0.48 }, { l: POOR[0], x: 330, s: 0.54 }, { l: SEEK, x: 540, s: 0.56 }, { l: POOR[4], x: 750, s: 0.5 }, { l: POOR[2], x: 940, s: 0.44 }].map((p, i) => (
+      {[{ l: SEEK, x: 130, s: 0.52 }, { l: POOR[0], x: 330, s: 0.54 }, { l: POOR[1], x: 540, s: 0.5 }, { l: POOR[4], x: 750, s: 0.5 }, { l: POOR[2], x: 940, s: 0.44 }].map((p, i) => (
         <Man key={i} t={t} pulse={pulse} uid={`sd${i}`} look={p.l} x={p.x} y={1890} s={p.s} gazeX={(2 - i) * 0.2} gazeY={-0.4} smile={0.9} closed={t > 50 && i % 2 === 0 ? 0.7 : 0} rArm={t > 46 + i * 0.4 ? [40, 115] : [-6, 8]} lArm={[-6, 8]} />
       ))}
-      {[46.0, 47.1, 52.4].map((a, i) => burst(t, a, 540, 560, 12, 2400 + i))}
+      {[46.0, 47.1, 52.4].map((a, i) => burst(t, a, [260, 820, 540][i], 860, 12, 2400 + i))}
       {Array.from({ length: 14 }, (_, i) => { const r = rn(i + 2500), dd = ((t - 44) * 0.22 + r()) % 1; return t > 44 && <path key={i} d={PETAL} transform={`translate(${r() * W + Math.sin(t + i) * 40} ${dd * 1600}) rotate(${t * 50 + i * 30})`} fill={i % 3 ? "#c8143c" : "#ff6f8e"} opacity={0.8} />; })}
     </g>
   );
@@ -161,6 +161,7 @@ export const Qawwali1202: React.FC<{ withAudio?: boolean }> = () => {
       </svg>
       <AbsoluteFill style={{ background: "#07040c", opacity: dip * 0.85 }} />
       <Words t={t} pulse={pulse} groups={GROUPS} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,6,16,0.2) 0%, rgba(10,6,16,0.82) 32%, rgba(10,6,16,0.82) 58%, rgba(10,6,16,0.2) 80%)", opacity: interp(t, [55.0, 55.8], [0, 1]) }} />
       <EndCard t={t} start={55.5} credit={CREDIT} />
       <div style={{ position: "absolute", top: 130, left: 0, right: 0, textAlign: "center", fontFamily: "Montserrat, sans-serif", fontWeight: 700, fontSize: 26, letterSpacing: "0.2em", color: "rgba(255,245,232,0.85)", textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>@MEHFIL.E_SAMA</div>
       <div style={{ position: "absolute", bottom: 150, left: 0, right: 0, textAlign: "center", fontFamily: "Montserrat, sans-serif", fontWeight: 600, fontSize: 24, letterSpacing: "0.12em", color: "rgba(255,245,232,0.8)", textShadow: "0 2px 10px rgba(0,0,0,0.9)" }}>USTAD NUSRAT FATEH ALI KHAN · SAARE NABIYAN DA NABI</div>
