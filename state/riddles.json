@@ -158,19 +158,26 @@
    "title": "The hole: Person 1 digs a hole in the garden, 2 metres deep, 2 metres wide and 2 metres long; Person 2 says there are 8 cubic metres of dirt in it, Person 3 says only 4; how much dirt is in the hole? (vote options 8 m³ / 4 m³ / None)",
    "answer": "None. A hole is empty: once the dirt is dug out there is no dirt in the hole. 8 m³ is the trap (that is the volume of the hole, not dirt in it).",
    "posted": "2026-11-30 (uploaded https://youtu.be/ziUazYmfV7I)",
-   "solved_in": "2026-12-01"
+   "solved_in": "2026-12-01 (uploaded https://youtu.be/MOYIL_WRIz8)"
   },
   {
    "n": 24,
    "title": "One match: a storm knocks out the power; Person 1, Person 2 and Person 3 are stuck in a cold, dark cabin with just one match; there is a candle, an oil lamp and a fireplace full of wood; Person 2 says light the candle first, Person 3 says the fireplace; what does Person 1 light first? (vote options The candle / The fireplace / The match)",
    "answer": "The match. You have to light the match before you can light anything else. Candle vs fireplace is the trap.",
-   "posted": "2026-12-01",
+   "posted": "2026-12-01 (uploaded https://youtu.be/MOYIL_WRIz8)",
+   "solved_in": "2026-12-02 (uploaded https://youtu.be/0_Q6amvABlM)"
+  },
+  {
+   "n": 25,
+   "title": "Lily pads: Person 1 finds a pond with one tiny lily pad; every day the lily pads double; on day 48 the whole pond is covered; Person 2 says it was half covered on day 24, Person 3 says no way; on which day was the pond exactly half covered? (vote options Day 24 / Day 47 / Day 12)",
+   "answer": "Day 47. The pads double every day, so the day before the pond is full it was exactly half covered. 'Day 24' (half of 48) is the trap.",
+   "posted": "2026-12-02 (uploaded https://youtu.be/0_Q6amvABlM)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 25,
+  "n": 26,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #24 solution first (the match: you must light the match before anything else), then Riddle #25. Template: video/src/anim/day/RiddleAnim1201.tsx (Cabin, Candle, OilLamp, Fireplace, Matchbox, HUD, QCard, Vote)."
+  "note": "Next riddle video = Riddle #25 solution first (day 47: it doubles every day, so the day before full it was half), then Riddle #26. Template: video/src/anim/day/RiddleAnim1202.tsx (PondNight, Pond with exponential fill, LilyPad, HUD, QCard, Vote; cabin props exported from RiddleAnim1201)."
  }
 }
