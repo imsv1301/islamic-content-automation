@@ -21,7 +21,7 @@ const P2: Look = { beard: false, cap: null, hijab: "#8a3b4f", top: "#c0788a", to
 const P3: Look = { beard: false, cap: null, top: "#3f7d6b", topD: "#2f5f51", pants: "#22262e", shawl: false, hair: "#120c08", skin: ["#c99a72", "#ad7c55", "#8a5d3a"] };
 
 const handR = (a: [number, number]) => { const A = (a[0] * Math.PI) / 180, E = ((a[0] + a[1]) * Math.PI) / 180; return { x: 136 - 195 * Math.sin(A) - 176 * Math.sin(E), y: -645 + 195 * Math.cos(A) + 176 * Math.cos(E) }; };
-const Tag: React.FC<{ x: number; y: number; s: number; txt: string; c?: string; fg?: string; w?: number }> = ({ x, y, s, txt, c = "#0b1026", fg = AMB, w = 420 }) => s <= 0 ? null : (
+export const Tag: React.FC<{ x: number; y: number; s: number; txt: string; c?: string; fg?: string; w?: number }> = ({ x, y, s, txt, c = "#0b1026", fg = AMB, w = 420 }) => s <= 0 ? null : (
   <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-w / 2} y={-48} width={w} height={92} rx={44} fill={c} stroke={fg} strokeWidth={5} /><text y={16} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={44} fill={fg}>{txt}</text></g>
 );
 
@@ -101,7 +101,7 @@ const S_Title: React.FC<{ t: number }> = ({ t }) => {
 };
 
 /* --- the cabin --- */
-const Candle: React.FC<{ x: number; y: number; s?: number; hi?: number; t: number }> = ({ x, y, s = 1, hi = 0, t }) => (
+export const Candle: React.FC<{ x: number; y: number; s?: number; hi?: number; t: number }> = ({ x, y, s = 1, hi = 0, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s * (1 + 0.15 * hi)})`}>
     {hi > 0 && <circle cy={-70} r={110} fill="none" stroke={AMB} strokeWidth={6} opacity={hi * (0.6 + 0.4 * Math.sin(t * 8))} />}
     <ellipse cx={0} cy={4} rx={60} ry={14} fill="#6b4630" />
@@ -109,7 +109,7 @@ const Candle: React.FC<{ x: number; y: number; s?: number; hi?: number; t: numbe
     <line x1={0} y1={-150} x2={0} y2={-178} stroke="#2a2a2a" strokeWidth={5} />
   </g>
 );
-const OilLamp: React.FC<{ x: number; y: number; s?: number; hi?: number; t: number }> = ({ x, y, s = 1, hi = 0, t }) => (
+export const OilLamp: React.FC<{ x: number; y: number; s?: number; hi?: number; t: number }> = ({ x, y, s = 1, hi = 0, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s * (1 + 0.15 * hi)})`}>
     {hi > 0 && <circle cy={-110} r={130} fill="none" stroke={AMB} strokeWidth={6} opacity={hi * (0.6 + 0.4 * Math.sin(t * 8))} />}
     <ellipse cx={0} cy={-10} rx={70} ry={18} fill="#7a5a2a" /><path d="M -60 -10 Q -70 -70 0 -80 Q 70 -70 60 -10 Z" fill="#b8893a" />
@@ -118,7 +118,7 @@ const OilLamp: React.FC<{ x: number; y: number; s?: number; hi?: number; t: numb
     <path d="M 60 -40 Q 110 -60 100 -120" stroke="#7a5a2a" strokeWidth={10} fill="none" />
   </g>
 );
-const Fireplace: React.FC<{ x: number; y: number; hi?: number; t: number }> = ({ x, y, hi = 0, t }) => (
+export const Fireplace: React.FC<{ x: number; y: number; hi?: number; t: number }> = ({ x, y, hi = 0, t }) => (
   <g transform={`translate(${x} ${y})`}>
     <rect x={-200} y={-520} width={400} height={520} fill="#4a3a34" />
     {Array.from({ length: 12 }, (_, i) => <rect key={i} x={-200 + (i % 4) * 100 + (Math.floor(i / 4) % 2) * 50} y={-520 + Math.floor(i / 4) * 60} width={96} height={56} fill="#5a463e" stroke="#3a2c26" strokeWidth={4} />)}
@@ -128,7 +128,7 @@ const Fireplace: React.FC<{ x: number; y: number; hi?: number; t: number }> = ({
     {hi > 0 && <path d="M -170 10 L -170 -300 Q 0 -390 170 -300 L 170 10 Z" fill="none" stroke={AMB} strokeWidth={8} opacity={hi * (0.6 + 0.4 * Math.sin(t * 8))} />}
   </g>
 );
-const Matchbox: React.FC<{ x: number; y: number; s?: number; r?: number; hi?: number; t: number }> = ({ x, y, s = 1, r = 0, hi = 0, t }) => (
+export const Matchbox: React.FC<{ x: number; y: number; s?: number; r?: number; hi?: number; t: number }> = ({ x, y, s = 1, r = 0, hi = 0, t }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s * (1 + 0.25 * hi)})`}>
     {hi > 0 && <circle r={90} fill="none" stroke={AMB} strokeWidth={6} opacity={hi * (0.6 + 0.4 * Math.sin(t * 8))} />}
     <rect x={-55} y={-34} width={110} height={68} rx={8} fill="#c0392b" /><rect x={-55} y={-12} width={110} height={24} fill="#f2c46b" />
@@ -136,7 +136,7 @@ const Matchbox: React.FC<{ x: number; y: number; s?: number; r?: number; hi?: nu
   </g>
 );
 /* dark cabin interior: wooden walls, a window with lightning, a table; dark = how dark it is (0..1) */
-const Cabin: React.FC<{ t: number; dark?: number }> = ({ t, dark = 1 }) => {
+export const Cabin: React.FC<{ t: number; dark?: number }> = ({ t, dark = 1 }) => {
   const fl = Math.max(0, Math.sin(t * 1.3) > 0.97 ? 1 : 0, Math.max(0, 1 - Math.abs((t % 7) - 3.2) * 5));
   return (
     <g>
