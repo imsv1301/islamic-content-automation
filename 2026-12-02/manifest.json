@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle24Solution_Riddle25.mp4",
+   "meta": "riddle.json",
+   "title": "The Match! 🔥 Riddle #24 Answer + Riddle #25: When Was the Pond Half Covered? 🪷 #shorts",
+   "qa": {
+    "heard": " Last riddle, a storm, a cold dark cabin and just one match, candle, oil lamp or fireplace.  What does person 1 light up first?  The match.  You have to light the match first before you can light anything else.  Candle or fireplace was the trap.  So the answer is the match.  Now, a brand new mystery.  Person 1 finds a pond with one tiny lily pad.  Every day the lily pads double.  On day 48 the whole pond is covered.  Person 2 says so on day 24 is half covered.  Person 3 says no way.  So on which day was the pond exactly half covered?  Comment your answer.  The answer drops tomorrow at sunrise.",
+    "script_match": 0.926,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "PASS (v2) – first render failed the second check (PERSON labels over faces, linear pond fill); fixed and re-checked: labels above heads, faces clear, pond doubles (half at day 47, full at 48). Answer 47 only as vote option 2; no salam, Person 1/2/3 only. Nit left: a ~0.3 s DAY 47 frame during the fast-forward."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_Short25_GharWalonKeLiyeAllahAurRasool.mp4",
+   "meta": "sadqah.json",
+   "title": "Ghar Walon Ke Liye Allah Aur Rasool! Siddiq-e-Akbar Ka Sadqah | Jami Tirmidhi 3675 #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " سب کچھ اللہ کی رحمِ دے دیا، وہ گھر والوں کے لیے کیا بچہ؟  حضرت عمر فاروق رزی اللہ اُنھا فرماتے ہیں  حمارِ نبی محمدِ مصطفہ صل اللہ تعالِ عیلِ ہی وعیلِ ہی وصلدھوں  نے ستکے کا حکم دیا تو میں اپنا آدھا مال لیایا  پھر حضرت ابو بقر صدیق رزی اللہ اُنھا اپنا سارا مال لیایا  پوچھا گیا گھر والوں کے لیے کیا چھوڑا  عرز کیا میں اُن کے لیے اللہ اور اس کے رسول کو چھوڑایا ہوں  حضرت عمر رزی اللہ اُنھے کہا  میں کبھی کسی چیز میں ان سے آگے نہیں نکل سکتا  بائس جماع دی عل آخر صدیق اکبر رزی اللہ اُنھا اُنھا اُس ہے  آج ان کی یاد میں کچھ نا کچھ ستکا ضرور کریں  یہ ویڈیو آگے بھیجیں یہ بھی ایک اور ستکا ہے",
+    "script_match": 0.69,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/tirmidhi:3675"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS – Tirmidhi 3675 confirmed (Umar half / Abu Bakr all, أبقيت لهم الله ورسوله, Hasan Sahih per Tirmidhi) via hadithunlocked.com and alim.org (sunnah.com tirmidhi page would not load for the reviewer; it appears in sunnah.com search results). 22 Jumada al-Akhir Urs confirmed (Dawat-e-Islami). No Sahaba drawn (objects/text only), real Green Dome on both mentions, Roman Urdu captions, salutation clip OK."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_Short_BeAGivingHand.mp4",
+   "meta": "kids.json",
+   "title": "Be a Giving Hand! 🤲 The Upper Hand Is Better | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Look at my hands. One hand gives and one hand takes. Which one is better?  Our Prophet, Muhammed Mustafa, SAW, said,  The upper hand is better than the lower hand.  And the upper hand is the hand that gives.  So I put a coin in the charity box, I give my sister a cookie and I share my toys.  Giving makes my heart so happy and Allah loves it when we give.  Can you be a giving hand today? Show your grown-up.",
+    "script_match": 0.969,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:1429"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS – Bukhari 1429 opened on sunnah.com (Ibn Umar; upper hand = giver, lower = beggar). Salutation clip over real Green Dome, owner's clone, Made for Kids true, only ordinary children and mum drawn. Nit: sparkles over card text."
+   }
+  }
+ ],
+ "notes": [
+  "Sadqah is for Urs Siddiq-e-Akbar (22 Jumada al-Akhir; today ~20-21 Jumada al-Akhirah 1448): Tirmidhi 3675, Hazrat Abu Bakr gives everything. Sahaba never drawn.",
+  "Riddle #25 lily pads (answer day 47) – first render failed the 2nd check (labels over faces), fixed and re-checked.",
+  "Mehfil-e-Sama: naat Har Udaasi Ka Hal Madina Hai (Zohaib Ashrafi) + qawwali Saare Nabiyan Da Nabi (NFAK) post separately via naat.yml."
+ ]
+}
