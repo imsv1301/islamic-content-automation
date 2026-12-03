@@ -102,7 +102,7 @@ const S_Trap: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* moonlit night sky + reeds */
-const PondNight: React.FC<{ t: number }> = ({ t }) => (
+export const PondNight: React.FC<{ t: number }> = ({ t }) => (
   <g>
     <defs><linearGradient id="pn25" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0b1026" /><stop offset="55%" stopColor="#1d2547" /><stop offset="100%" stopColor="#1b2a2a" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#pn25)" />
@@ -112,9 +112,9 @@ const PondNight: React.FC<{ t: number }> = ({ t }) => (
     <path d="M 0 760 Q 270 700 540 740 T 1080 720 L 1080 1920 L 0 1920 Z" fill="#14231f" />
   </g>
 );
-const POND = { cx: 540, cy: 1150, rx: 470, ry: 250 };
+export const POND = { cx: 540, cy: 1150, rx: 470, ry: 250 };
 /* lily pad slots packed inside the pond ellipse; the first ones near the middle */
-const SLOTS = (() => {
+export const SLOTS = (() => {
   const out: { x: number; y: number; r: number; a: number }[] = [];
   for (let gy = -5; gy <= 5; gy++) for (let gx = -8; gx <= 8; gx++) {
     const x = gx * 58 + (gy % 2 ? 29 : 0), y = gy * 48;
@@ -129,7 +129,7 @@ const LilyPad: React.FC<{ x: number; y: number; r: number; a: number; s: number;
   </g>
 );
 /* the pond with n pads showing (pads pop in) */
-const Pond: React.FC<{ t: number; n: number; at?: number[] }> = ({ t, n }) => (
+export const Pond: React.FC<{ t: number; n: number; at?: number[] }> = ({ t, n }) => (
   <g>
     <ellipse cx={POND.cx} cy={POND.cy + 20} rx={POND.rx + 40} ry={POND.ry + 34} fill="#3b2f25" />
     <ellipse cx={POND.cx} cy={POND.cy} rx={POND.rx} ry={POND.ry} fill="#1c3f5a" />
@@ -139,7 +139,7 @@ const Pond: React.FC<{ t: number; n: number; at?: number[] }> = ({ t, n }) => (
     {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M ${70 + i * 14} 1420 Q ${60 + i * 14 + 10 * Math.sin(t + i)} ${1240 - (i % 3) * 30} ${80 + i * 14 + 20 * Math.sin(t * 0.8 + i)} ${1150 - (i % 3) * 40}`} stroke="#2f5a3a" strokeWidth={6} fill="none" />)}
   </g>
 );
-const ALL = SLOTS.length;
+export const ALL = SLOTS.length;
 /* S3: title #25 */
 const S_Title: React.FC<{ t: number }> = ({ t }) => {
   const a = L(3).start, p = pop(t, a + 0.3, 0.5);

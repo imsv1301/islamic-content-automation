@@ -17,8 +17,8 @@ import { rn } from "./AnimKit";
 export const SAARE_DUR = 60.9;
 const BEATS = (beats as { beats: number[] }).beats;
 const W = 1080, H = 1920;
-const SEEK: Look = { beard: false, cap: "#2f4a6b", top: "#3f6e8c", topD: "#30566e", pants: "#1d2333", shawl: false, hair: "#1f1510" };
-const POOR: Look[] = [
+export const SEEK: Look = { beard: false, cap: "#2f4a6b", top: "#3f6e8c", topD: "#30566e", pants: "#1d2333", shawl: false, hair: "#1f1510" };
+export const POOR: Look[] = [
   { beard: true, cap: "#f4efe6", top: "#7a4a3a", topD: "#5e392c", pants: "#2a2420", shawl: false, hair: "#1a120c", skin: ["#c99a72", "#ad7c55", "#8a5d3a"] },
   { beard: false, cap: null, hijab: "#2e6b4a", top: "#4a8a6a", topD: "#3a6e54", shawl: false, long: true, skin: ["#f0c9a4", "#d9a982", "#b8865f"] },
   { kid: true, beard: false, cap: "#ffffff", top: "#c0563a", topD: "#9b4430", pants: "#3a4250", shawl: false, hair: "#1a120c" },
@@ -35,7 +35,7 @@ const GROUPS: G[] = [
 ];
 const CREDIT: Credit = { title: ["Saare Nabiyan", "Da Nabi"], kalam: "QAWWALI", artist: "USTAD NUSRAT FATEH ALI KHAN", rights: "AUDIO © ORIGINAL PUBLISHER · SHARED WITH CREDIT" };
 
-const Night: React.FC<{ t: number; dawn?: number; id: string }> = ({ t, dawn = 0, id }) => (
+export const Night: React.FC<{ t: number; dawn?: number; id: string }> = ({ t, dawn = 0, id }) => (
   <g>
     <defs><linearGradient id={`sn${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor={dawn > 0.5 ? "#e89a64" : "#080a1e"} /><stop offset="65%" stopColor={dawn > 0.5 ? "#ffe0b0" : "#1f2244"} /><stop offset="100%" stopColor="#16141c" /></linearGradient></defs>
     <rect width={W} height={H} fill={`url(#sn${id})`} />
@@ -43,7 +43,7 @@ const Night: React.FC<{ t: number; dawn?: number; id: string }> = ({ t, dawn = 0
   </g>
 );
 /* a narrow old lane: two rows of houses, lamp brackets; lit = 0..1 how many lamps are burning */
-const Lane: React.FC<{ t: number; lit: number; id: string; dawn?: number }> = ({ t, lit, id, dawn = 0 }) => (
+export const Lane: React.FC<{ t: number; lit: number; id: string; dawn?: number }> = ({ t, lit, id, dawn = 0 }) => (
   <g>
     <Night t={t} id={id} dawn={dawn} />
     {[[0, 640, 260, 900], [820, 600, 260, 940], [230, 820, 170, 700], [680, 800, 170, 720]].map(([x, y, w, h], i) => <g key={i}><rect x={x} y={y} width={w} height={h} fill={dawn > 0.5 ? "#8a6a4a" : "#1a1424"} /><rect x={x + w * 0.3} y={y + 120} width={w * 0.4} height={110} rx={w * 0.2} fill="#ffcf7a" opacity={0.08 + 0.4 * lit * flick(t, i)} /></g>)}
@@ -51,10 +51,10 @@ const Lane: React.FC<{ t: number; lit: number; id: string; dawn?: number }> = ({
     {[150, 930, 330, 750].map((x, i) => { const on = lit > i / 4 ? 1 : 0; return <g key={i} transform={`translate(${x} ${i < 2 ? 900 : 1020})`}><path d="M -24 0 L 24 0 L 18 60 L -18 60 Z" fill="#5a3b22" /><path d="M -14 8 L 14 8 L 10 52 L -10 52 Z" fill="#ffe2a0" opacity={0.15 + 0.85 * on * flick(t, i + 5)} />{on > 0 && <Glow id={`sl2${id}${i}`} cx={0} cy={30} r={220} c="#ffb547" o={0.45} />}</g>; })}
   </g>
 );
-const Calli: React.FC<{ x: number; y: number; o: number; pulse: number; size?: number }> = ({ x, y, o, pulse, size = 170 }) => o <= 0 ? null : (
+export const Calli: React.FC<{ x: number; y: number; o: number; pulse: number; size?: number }> = ({ x, y, o, pulse, size = 170 }) => o <= 0 ? null : (
   <text x={x} y={y} textAnchor="middle" fontFamily="Amiri" fontSize={size} fill="#f2c46b" opacity={o} style={{ filter: `drop-shadow(0 0 ${10 + 16 * pulse}px #ffcf6a)` }}>مُحَمَّد ﷺ</text>
 );
-const Man: React.FC<{ t: number; pulse: number; uid: string; x?: number; y?: number; s?: number; closed?: number; gazeY?: number; gazeX?: number; smile?: number; brow?: number; tear?: number; nod?: number; lArm?: [number, number]; rArm?: [number, number]; wide?: number; walk?: number; look?: Look; shawlLift?: number }> = ({ t, pulse, uid, x = 540, y = 1860, s = 0.62, closed = 0, gazeY = 0, gazeX = 0, smile = 0.3, brow = 0, tear = 0, nod = 0, lArm = [-6, 8], rArm = [-6, 8], wide = 0, walk, look = SEEK, shawlLift }) => (
+export const Man: React.FC<{ t: number; pulse: number; uid: string; x?: number; y?: number; s?: number; closed?: number; gazeY?: number; gazeX?: number; smile?: number; brow?: number; tear?: number; nod?: number; lArm?: [number, number]; rArm?: [number, number]; wide?: number; walk?: number; look?: Look; shawlLift?: number }> = ({ t, pulse, uid, x = 540, y = 1860, s = 0.62, closed = 0, gazeY = 0, gazeX = 0, smile = 0.3, brow = 0, tear = 0, nod = 0, lArm = [-6, 8], rArm = [-6, 8], wide = 0, walk, look = SEEK, shawlLift }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}><Seeker uid={uid} t={t} look={look} blink={blinkAt(t, uid.length + 3)} closed={closed} wide={wide} gazeX={gazeX} gazeY={gazeY} smile={smile} brow={brow} tear={tear} nod={nod + 2 * pulse + 2 * Math.sin(t * 1.6)} lArm={lArm} rArm={rArm} walk={walk} shawlLift={shawlLift} /></g>
 );
 const Blanket: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x, y, s = 1, r = 0 }) => (
@@ -63,7 +63,7 @@ const Blanket: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x
 
 /* A 0-13.6 night mehfil courtyard: lamps come on along the arches on the beat; a young listener sits to the side; on "salaam"
    he places his hand on his heart and bows; petals */
-const Court: React.FC<{ t: number; id: string; lit: number; dawn?: number }> = ({ t, id, lit, dawn = 0 }) => (
+export const Court: React.FC<{ t: number; id: string; lit: number; dawn?: number }> = ({ t, id, lit, dawn = 0 }) => (
   <g>
     <Night t={t} id={id} dawn={dawn} />
     {[0, 1, 2, 3, 4].map((i) => { const x = 20 + i * 215; return <g key={i}><path d={`M ${x} 1500 L ${x} 1020 Q ${x + 100} 900 ${x + 200} 1020 L ${x + 200} 1500 Z`} fill={dawn > 0.5 ? "#c8a27a" : "#1c1626"} stroke={dawn > 0.5 ? "#a8825a" : "#2c2436"} strokeWidth={10} />

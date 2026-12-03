@@ -172,12 +172,19 @@
    "title": "Lily pads: Person 1 finds a pond with one tiny lily pad; every day the lily pads double; on day 48 the whole pond is covered; Person 2 says it was half covered on day 24, Person 3 says no way; on which day was the pond exactly half covered? (vote options Day 24 / Day 47 / Day 12)",
    "answer": "Day 47. The pads double every day, so the day before the pond is full it was exactly half covered. 'Day 24' (half of 48) is the trap.",
    "posted": "2026-12-02 (uploaded https://youtu.be/0_Q6amvABlM)",
+   "solved_in": "2026-12-03 (uploaded https://youtu.be/zWKLdfvi5vc)"
+  },
+  {
+   "n": 26,
+   "title": "Feathers or iron: Person 1 puts two bags on a big balance scale, one with one kilogram of feathers and one with one kilogram of iron; Person 2 says the iron is heavier, Person 3 says the feathers, there are so many of them; which bag is heavier? (vote options The iron / The feathers / Neither)",
+   "answer": "Neither. Both bags weigh exactly one kilogram, so they weigh the same (the scale balances). Iron feels heavier only because it is denser; feathers take more space.",
+   "posted": "2026-12-03 (uploaded https://youtu.be/zWKLdfvi5vc)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 26,
+  "n": 27,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #25 solution first (day 47: it doubles every day, so the day before full it was half), then Riddle #26. Template: video/src/anim/day/RiddleAnim1202.tsx (PondNight, Pond with exponential fill, LilyPad, HUD, QCard, Vote; cabin props exported from RiddleAnim1201)."
+  "note": "Next riddle video = Riddle #26 solution first (neither: 1 kg is 1 kg, the scale balances; show the beam settling level), then Riddle #27. Template: video/src/anim/day/RiddleAnim1203.tsx (Store room, Scale with swing(), FeatherBag, IronBag, Feather, HUD, QCard, Vote)."
  }
 }
