@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle25Solution_Riddle26.mp4",
+   "meta": "riddle.json",
+   "title": "Day 47! 🪷 Riddle #25 Answer + Riddle #26: Feathers or Iron, Which Is Heavier? 🪶 #shorts",
+   "qa": {
+    "heard": " Last riddle, one lily pad that doubles every day and a full pond on day 48. On which day was it half covered?  Day 47. The pads double every day. So the day before the pond is full, it was exactly half covered.  Day 24 was the trap. So the answer is day 47. Now a brand new mystery.  Person one puts two bags on a big balance scale. One bag holds one kilogram of feathers.  The other bag holds one kilogram of iron.  Person two says the iron is heavier. Person three says no the feathers there are so many of them.  So which bag is heavier? Comment your answer. The answer drops tomorrow at sunrise.",
+    "script_match": 0.95,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "PASS – Riddle #25 answer day 47 correct (day 24 trap); #26 feathers vs iron never revealed (scale keeps swinging, both bags 1 KG); no salam, Person 1/2/3 only, labels above heads. Nit: HUD 'DAY 26' vs answer 'day 47'."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_Short26_JumuahKiTayyari.mp4",
+   "meta": "sadqah.json",
+   "title": "Jumu'ah Ki Tayyari, Hafte Bhar Ke Gunaah Maaf! | Sahih Bukhari 883 #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " جمعے کی بس چند تیاریاں اور پشلے جمعے سے اب تک کے گناہ معاف  عضرت سلمان فارسی رضی اللہ ہونہ روایت کرتے ہیں  ہمارے نبی محمد مصطفہ سل اللہ ہوتا علا علیہ وعا علیہ وسلم نے فرمایا  جو جمعے کے دن وصل کرے اور جتنی ہو سکے پاکی حاصل کرے  تیل لگائے یا اپنے گھر کی خوشبوں لگائے پھر مزجد جائے  اور دو بیٹے ہوئے لوگوں کے بیچ میں نہ گھسے  پھر جتنی نماز اس کے لیے لکھی ہو پڑھے اور جب ایمام خطبہ دے تو خموش رہے  تو اس کے اس جمعے سے پشلے جمعے تک کے گناہ بخش دیے جاتے ہیں  آج جمرات ہے کل جمعے کی تیاری ابھی سے سوچ لیں  یہ ویڈیو آگے بھیجیں یہ بھی ایک اور ست کا ہے",
+    "script_match": 0.844,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:883"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS – Bukhari 883 checked on sunnah.com (Salman al-Farsi) + Arabic on dorar.net; Urdu narration faithful; real Green Dome (Pixabay 198164); only ordinary people, khutba shown with an empty minbar; Roman Urdu captions; Thursday/Shab-e-Jumu'ah correct. Nits: 'ghusl' soft in whisper (caption + GHUSL label back it up); Arabic card could carry an ellipsis."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_Short_SayBismillahWhenYouComeHome.mp4",
+   "meta": "kids.json",
+   "title": "Say Bismillah When You Come Home! 🏠 No Room for Shaytan | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Knock knock, I'm home, but wait. What do we say first our Prophet Muhammad Mustafa?  Sallallahu ta'ala alaihi wa ala alaihi wa sallam  Told us to say Allah's name when we come home and when we eat then  Satan cannot stay with us and he cannot share our dinner  So I open the door and say Bismillah and at dinnertime Bismillah again  Bismillah at the door Bismillah at the table will you say Bismillah when you come home today? Show your grown-up",
+    "script_match": 0.875,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/muslim:2018a"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS – Muslim 2018a checked on sunnah.com (Jabir bin Abdullah); Shaytan never drawn (NO ROOM sign, crossed-out empty chair); real Green Dome (Pixabay 112361); Made for Kids true. Nits: lit doorway behind the boy (not a halo), plate overlaps chin briefly."
+   }
+  }
+ ],
+ "notes": [
+  "Thursday 21 Jumada al-Akhirah 1448 (UK; India 22), tonight is Shab-e-Jumu'ah, so Sadqah = Friday preparation hadith (Bukhari 883). Rajab begins ~10-11 Dec.",
+  "Kids: Say Bismillah when you come home (Muslim 2018a). Riddle #26: 1 kg feathers vs 1 kg iron (answer: neither).",
+  "Mehfil-e-Sama: naat Mustafa Jaan-e-Rehmat Pe Lakhon Salaam (Ala Hazrat kalam, Syed Fasihuddin Soharwardi) + qawwali Ya Muhammad Noor-e-Mujassam (Sabri Brothers) post separately via naat.yml."
+ ]
+}
