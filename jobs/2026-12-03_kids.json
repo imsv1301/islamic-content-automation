@@ -1,0 +1,20 @@
+{
+ "en": [
+  "Knock knock! I'm home! But wait... what do we say first?",
+  "<SAW> taught us to say Allah's name when we come home, and when we eat.",
+  "Then Shaytan cannot stay with us, and he cannot share our dinner!",
+  "So I open the door and say: Bismillah! And at dinner time: Bismillah again!",
+  "Bismillah at the door, Bismillah at the table!",
+  "Will you say Bismillah when you come home today? Show your grown-up!"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "calm",
+   "2": "excited",
+   "3": "excited",
+   "4": "warm",
+   "5": "excited"
+  }
+ }
+}

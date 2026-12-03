@@ -1,0 +1,24 @@
+{
+ "en": [
+  "Last riddle: one lily pad that doubles every day, and a full pond on day forty eight. On which day was it half covered?",
+  "Day forty seven! The pads double every day, so the day before the pond is full, it was exactly half covered.",
+  "Day twenty four was the trap. So the answer is: day forty seven!",
+  "Now, a brand new mystery.",
+  "Person one puts two bags on a big balance scale. One bag holds one kilogram of feathers. The other bag holds one kilogram of iron.",
+  "Person two says: the iron is heavier! Person three says: no, the feathers, there are so many of them!",
+  "So... which bag is heavier?",
+  "Comment your answer. The answer drops tomorrow, at sunrise."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "excited",
+   "3": "excited",
+   "4": "calm",
+   "5": "serious",
+   "6": "serious",
+   "7": "warm"
+  }
+ }
+}
