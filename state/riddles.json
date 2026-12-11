@@ -179,12 +179,19 @@
    "title": "Feathers or iron: Person 1 puts two bags on a big balance scale, one with one kilogram of feathers and one with one kilogram of iron; Person 2 says the iron is heavier, Person 3 says the feathers, there are so many of them; which bag is heavier? (vote options The iron / The feathers / Neither)",
    "answer": "Neither. Both bags weigh exactly one kilogram, so they weigh the same (the scale balances). Iron feels heavier only because it is denser; feathers take more space.",
    "posted": "2026-12-03 (uploaded https://youtu.be/zWKLdfvi5vc)",
+   "solved_in": "2026-12-11 (uploaded https://youtu.be/Cze7Y-baCEc)"
+  },
+  {
+   "n": 27,
+   "title": "Three apples: Person 1 has a bowl with three apples on the kitchen table and takes away two apples; Person 2 says one apple, Person 3 says still three; how many apples does Person 1 have? (vote options 1 apple / 2 apples / 3 apples)",
+   "answer": "Two. Person 1 took two apples away, so those are the apples Person 1 has. 'One' and 'three' are the traps (what is left in the bowl is not what Person 1 has).",
+   "posted": "2026-12-11 (uploaded https://youtu.be/Cze7Y-baCEc)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 27,
+  "n": 28,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #26 solution first (neither: 1 kg is 1 kg, the scale balances; show the beam settling level), then Riddle #27. Template: video/src/anim/day/RiddleAnim1203.tsx (Store room, Scale with swing(), FeatherBag, IronBag, Feather, HUD, QCard, Vote)."
+  "note": "Next riddle video = Riddle #27 solution first (two apples: the ones Person 1 took; show Person 1 holding two apples, the bowl with one), then Riddle #28. Template: video/src/anim/day/RiddleAnim1211.tsx (Kitchen, Bowl, Apple, S_Why/S_Neither pattern, exports from RiddleAnim1203: Store, Scale, P1/P2/P3)."
  }
 }

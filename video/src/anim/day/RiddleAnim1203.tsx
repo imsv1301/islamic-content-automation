@@ -18,11 +18,11 @@ const { L, wt } = mkT(TL);
 export const RIDDLE1203_DUR = TL.total;
 const FONT = "'Montserrat', sans-serif";
 const AMB = "#ffb547";
-const P1: Look = { beard: true, cap: null, top: "#e07a2f", topD: "#b85f1f", pants: "#2c3446", shawl: false, hair: "#2a1d14" };
-const P2: Look = { beard: false, cap: null, hijab: "#8a3b4f", top: "#c0788a", topD: "#9b5a6b", shawl: false, long: true, skin: ["#f0c9a4", "#d9a982", "#b8865f"] };
-const P3: Look = { beard: false, cap: null, top: "#3f7d6b", topD: "#2f5f51", pants: "#22262e", shawl: false, hair: "#120c08", skin: ["#c99a72", "#ad7c55", "#8a5d3a"] };
+export const P1: Look = { beard: true, cap: null, top: "#e07a2f", topD: "#b85f1f", pants: "#2c3446", shawl: false, hair: "#2a1d14" };
+export const P2: Look = { beard: false, cap: null, hijab: "#8a3b4f", top: "#c0788a", topD: "#9b5a6b", shawl: false, long: true, skin: ["#f0c9a4", "#d9a982", "#b8865f"] };
+export const P3: Look = { beard: false, cap: null, top: "#3f7d6b", topD: "#2f5f51", pants: "#22262e", shawl: false, hair: "#120c08", skin: ["#c99a72", "#ad7c55", "#8a5d3a"] };
 const handR = (a: [number, number]) => { const A = (a[0] * Math.PI) / 180, E = ((a[0] + a[1]) * Math.PI) / 180; return { x: 136 - 195 * Math.sin(A) - 176 * Math.sin(E), y: -645 + 195 * Math.cos(A) + 176 * Math.cos(E) }; };
-const labY = (feet: number, s: number) => feet - 880 * s - 50;
+export const labY = (feet: number, s: number) => feet - 880 * s - 50;
 
 /* DAY counter box */
 const DayBox: React.FC<{ t: number; day: number; at: number; full?: boolean; y?: number }> = ({ t, day, at, full, y = 620 }) => (
@@ -87,7 +87,7 @@ const S_Trap: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* night store room with a swinging lamp and a rainy window */
-const Store: React.FC<{ t: number }> = ({ t }) => {
+export const Store: React.FC<{ t: number }> = ({ t }) => {
   const sw = 6 * Math.sin(t * 1.4);
   return (
     <g>
@@ -107,11 +107,11 @@ const Store: React.FC<{ t: number }> = ({ t }) => {
     </g>
   );
 };
-const Feather: React.FC<{ x: number; y: number; r?: number; s?: number; o?: number }> = ({ x, y, r = 0, s = 1, o = 1 }) => (
+export const Feather: React.FC<{ x: number; y: number; r?: number; s?: number; o?: number }> = ({ x, y, r = 0, s = 1, o = 1 }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`} opacity={o}><path d="M 0 -40 Q 16 -10 0 40 Q -16 -10 0 -40 Z" fill="#f5f1e6" /><line x1={0} y1={-40} x2={0} y2={46} stroke="#cfc6b4" strokeWidth={3} /></g>
 );
 /* the two sacks; origin = bottom centre */
-const FeatherBag: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
+export const FeatherBag: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     {[-30, 0, 28].map((dx, i) => <Feather key={i} x={dx} y={-190 + 6 * Math.sin(t * 3 + i)} r={dx * 0.8} s={1.1} />)}
     <path d="M -95 0 Q -120 -110 -60 -165 L 60 -165 Q 120 -110 95 0 Z" fill="#f2ead8" stroke="#c9bda4" strokeWidth={5} />
@@ -120,7 +120,7 @@ const FeatherBag: React.FC<{ x: number; y: number; s?: number; t: number }> = ({
     <text y={-66} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={36} fill="#0b1026">1 KG</text>
   </g>
 );
-const IronBag: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const IronBag: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     {[-40, 0, 40].map((dx, i) => <rect key={i} x={dx - 18} y={-200 - (i % 2) * 14} width={36} height={60} rx={4} fill="#6c7280" stroke="#4a4f5a" strokeWidth={3} />)}
     <path d="M -95 0 Q -120 -110 -60 -165 L 60 -165 Q 120 -110 95 0 Z" fill="#5a5f6b" stroke="#3a3e47" strokeWidth={5} />
@@ -130,7 +130,7 @@ const IronBag: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }
   </g>
 );
 /* balance scale centred at (cx, base y); tilt in degrees; bags shown per side (0..1 drop-in) */
-const Scale: React.FC<{ t: number; cx?: number; y?: number; s?: number; tilt: number; lBag: number; rBag: number; q?: number }> = ({ t, cx = 540, y = 1500, s = 1, tilt, lBag, rBag, q = 1 }) => (
+export const Scale: React.FC<{ t: number; cx?: number; y?: number; s?: number; tilt: number; lBag: number; rBag: number; q?: number }> = ({ t, cx = 540, y = 1500, s = 1, tilt, lBag, rBag, q = 1 }) => (
   <g transform={`translate(${cx} ${y}) scale(${s})`}>
     <path d="M -150 0 L 150 0 L 90 -50 L -90 -50 Z" fill="#8a6420" />
     <rect x={-16} y={-640} width={32} height={600} fill="#b88a2e" />
@@ -147,7 +147,7 @@ const Scale: React.FC<{ t: number; cx?: number; y?: number; s?: number; tilt: nu
   </g>
 );
 /* the beam never settles while the riddle is open: an undecided swing */
-const swing = (t: number) => 11 * Math.sin(t * 2.1) + 4 * Math.sin(t * 5.3);
+export const swing = (t: number) => 11 * Math.sin(t * 2.1) + 4 * Math.sin(t * 5.3);
 /* S3: title #26: the scale rocks under thunder light */
 const S_Title: React.FC<{ t: number }> = ({ t }) => {
   const a = L(3).start, p = pop(t, a + 0.3, 0.5);

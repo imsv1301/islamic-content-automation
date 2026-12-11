@@ -1,3 +1,6 @@
+import { Qawwali1211, SABZ_DUR } from "./anim/day/Qawwali1211";
+import { Naat1211, NAAT1211_DUR } from "./anim/day/Naat1211";
+import { RiddleAnim1211, RIDDLE1211_DUR } from "./anim/day/RiddleAnim1211";
 import { Qawwali1203, NOOR_DUR } from "./anim/day/Qawwali1203";
 import { Naat1203, NAAT1203_DUR } from "./anim/day/Naat1203";
 import { RiddleAnim1203, RIDDLE1203_DUR } from "./anim/day/RiddleAnim1203";
@@ -150,6 +153,9 @@ export const MyComposition = () => {
     <Composition id="KidsAnim1203" component={KidsAnim1203} defaultProps={{ withAudio: true }} durationInFrames={Math.round(KIDS1203_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SadqahAnim1203" component={SadqahAnim1203} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1203_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1203" component={RiddleAnim1203} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1203_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="RiddleAnim1211" component={RiddleAnim1211} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1211_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Naat1211" component={Naat1211} defaultProps={{ withAudio: false }} durationInFrames={Math.round(NAAT1211_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Qawwali1211" component={Qawwali1211} defaultProps={{ withAudio: false }} durationInFrames={Math.round(SABZ_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Naat1203" component={Naat1203} defaultProps={{ withAudio: false, noBg: true }} durationInFrames={Math.round(NAAT1203_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Qawwali1203" component={Qawwali1203} defaultProps={{ withAudio: false }} durationInFrames={Math.round(NOOR_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1201" component={RiddleAnim1201} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1201_DUR * 30)} fps={30} width={1080} height={1920} />
