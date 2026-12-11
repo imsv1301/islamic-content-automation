@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle26Solution_Riddle27.mp4",
+   "meta": "riddle.json",
+   "title": "Neither! ⚖️ Riddle #26 Answer + Riddle #27: How Many Apples Do You Have? 🍎 #shorts",
+   "qa": {
+    "heard": " Last riddle, one kilogram of feathers, one kilogram of iron. Which bag is heavier?  Neither. One kilogram is one kilogram so the scale stays perfectly level.  Iron only feels heavier because its pieces are squeezed tightly together. The feathers just take up more space.  Now, a brand new mystery.  Person one has a bowl with three apples on the kitchen table. Then person one takes away two apples.  Person two says one apple. Person three says no, still three.  So, how many apples does person one have in the end?  How many do you answer? The answer drops tomorrow at sunrise.",
+    "script_match": 0.97,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent) - #26 answer neither correct; #27 apples posed without revealing answer (2); Person 1/2/3 only; no salam; public, not made for kids; captions clear; animated scenes. Nits: NEW MYSTERY text overlaps window slightly."
+   }
+  }
+ ],
+ "notes": [
+  "Hadith videos (One More Sadqah + Islam for Little Ones) NOT made today: sunnah.com could not be fetched in this unattended run (permission not granted), so authenticity could not be verified; skipped by rule. No runs happened 4-10 Dec.",
+  "Riddle #26 solution (neither) + Riddle #27: three apples, Person 1 takes two (answer: 2, revealed tomorrow)."
+ ]
+}
