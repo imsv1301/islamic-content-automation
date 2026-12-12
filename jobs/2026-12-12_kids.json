@@ -1,0 +1,22 @@
+{
+ "en": [
+  "Yum, yum! You finished your food. What do you say now?",
+  "<SAW> told us: Allah is pleased when someone eats, and says Alhamdulillah.",
+  "And when someone drinks, and says Alhamdulillah too!",
+  "Alhamdulillah means: all praise is for Allah.",
+  "He gave us the bread, the fruit, and the cool, fresh water.",
+  "So after your meal, and after your drink, say it with me: Alhamdulillah!",
+  "Can you remind everyone at your table today?"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "calm",
+   "2": "excited",
+   "3": "warm",
+   "4": "warm",
+   "5": "excited",
+   "6": "warm"
+  }
+ }
+}

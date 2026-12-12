@@ -1,0 +1,42 @@
+{
+ "speed": {
+  "ur": 0.8
+ },
+ "ur": [
+  "رجب کا مہینہ شروع ہو چکا ہے! کیا آپ جانتے ہیں، یہ کوئی عام مہینہ نہیں؟",
+  "<SAW> نے فرمایا:",
+  "سال بارہ مہینوں کا ہے، ان میں چار مہینے حرمت والے ہیں۔",
+  "تین لگاتار: ذوالقعدہ، ذوالحجہ، اور محرم۔ اور چوتھا رجب، جو جُمادَی اور شعبان کے درمیان ہے۔",
+  "اور قرآن فرماتا ہے: ان مہینوں میں اپنی جانوں پر ظلم نہ کرو۔",
+  "یعنی گناہ سے خاص طور پر بچیں۔ زبان سے، غصے سے، اور کسی کا حق مارنے سے۔",
+  "آج ہی، کسی کا حق باقی ہو تو لوٹا دیں، اور ایک چھوٹا سا صدقہ دیں۔",
+  "یہ ویڈیو کسی اپنے کو بھیجیں، تاکہ اسے بھی یاد رہے: رجب آ گیا ہے۔"
+ ],
+ "roman": [
+  "Rajab ka mahina shuru ho chuka hai! Kya aap jaante hain, ye koi aam mahina nahin?",
+  "<SAW> ne farmaya:",
+  "Saal barah mahinon ka hai, un mein chaar mahine hurmat wale hain.",
+  "Teen lagataar: Zul Qa'dah, Zul Hijjah, aur Muharram. Aur chautha Rajab, jo Jumada aur Sha'ban ke darmiyan hai.",
+  "Aur Quran farmata hai: in mahinon mein apni jaanon par zulm na karo.",
+  "Yaani gunaah se khaas taur par bachein. Zabaan se, ghusse se, aur kisi ka haq maarne se.",
+  "Aaj hi, kisi ka haq baaqi ho to lauta dein, aur ek chhota sa sadqah dein.",
+  "Ye video kisi apne ko bhejein, taake use bhi yaad rahe: Rajab aa gaya hai."
+ ],
+ "style": {
+  "ur": {
+   "0": "excited",
+   "1": "calm",
+   "2": "serious",
+   "3": "calm",
+   "4": "serious",
+   "5": "calm",
+   "6": "warm",
+   "7": "warm"
+  }
+ },
+ "line_speed": {
+  "ur": {
+   "4": 0.85
+  }
+ }
+}

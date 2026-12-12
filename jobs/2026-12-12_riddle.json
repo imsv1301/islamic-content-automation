@@ -1,0 +1,24 @@
+{
+ "en": [
+  "Last riddle: from a bowl of three apples, Person one takes away two. How many apples does Person one have?",
+  "Two! Person one took two apples, so those two apples belong in Person one's hands.",
+  "One apple is only what stayed in the bowl. That was the trap.",
+  "Now, a brand new mystery.",
+  "In a toy workshop, five machines make five toys in five minutes. All the machines work at the same speed.",
+  "Person two says: a hundred machines will need a hundred minutes! Person three says: no way!",
+  "So... how long do one hundred machines need, to make one hundred toys?",
+  "Comment your answer. The answer drops tomorrow, at sunrise."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "calm",
+   "3": "excited",
+   "4": "calm",
+   "5": "serious",
+   "6": "serious",
+   "7": "warm"
+  }
+ }
+}
