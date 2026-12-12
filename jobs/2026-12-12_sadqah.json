@@ -5,7 +5,7 @@
  "ur": [
   "رجب کا مہینہ شروع ہو چکا ہے! کیا آپ جانتے ہیں، یہ کوئی عام مہینہ نہیں؟",
   "<SAW> نے فرمایا:",
-  "سال بارہ مہینوں کا ہے، ان میں چار مہینے حرمت والے ہیں۔",
+  "پورا سال، بارہ مہینوں کا ہے، ان میں چار مہینے حرمت والے ہیں۔",
   "تین لگاتار: ذوالقعدہ، ذوالحجہ، اور محرم۔ اور چوتھا رجب، جو جُمادَی اور شعبان کے درمیان ہے۔",
   "اور قرآن فرماتا ہے: ان مہینوں میں اپنی جانوں پر ظلم نہ کرو۔",
   "یعنی گناہ سے خاص طور پر بچیں۔ زبان سے، غصے سے، اور کسی کا حق مارنے سے۔",
@@ -15,7 +15,7 @@
  "roman": [
   "Rajab ka mahina shuru ho chuka hai! Kya aap jaante hain, ye koi aam mahina nahin?",
   "<SAW> ne farmaya:",
-  "Saal barah mahinon ka hai, un mein chaar mahine hurmat wale hain.",
+  "Poora saal barah mahinon ka hai, un mein chaar mahine hurmat wale hain.",
   "Teen lagataar: Zul Qa'dah, Zul Hijjah, aur Muharram. Aur chautha Rajab, jo Jumada aur Sha'ban ke darmiyan hai.",
   "Aur Quran farmata hai: in mahinon mein apni jaanon par zulm na karo.",
   "Yaani gunaah se khaas taur par bachein. Zabaan se, ghusse se, aur kisi ka haq maarne se.",
@@ -39,5 +39,8 @@
    "4": 0.85
   }
  },
- "voice_run_id": 48924035917
+ "voice_run_id": 48924035917,
+ "voice_run_id_fix": {
+  "2": 48928739511
+ }
 }

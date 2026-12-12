@@ -128,7 +128,7 @@ const S_Bahar: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => (
     <Ground y={1180} c="#3f6a3c" />
     <Ground y={1500} c="#35582f" />
     {Array.from({ length: 30 }, (_, i) => { const r = rn(i + 4300); const x = 40 + r() * 1000, y = 1330 + r() * 560; const side = x > 300 && x < 780 && y > 1500; return <Flower key={i} x={x} y={side ? 1420 + r() * 80 : y} h={90 + r() * 120} g={ease((t - 27.6 - i * 0.14) / 1.1)} c={["#e8476a", "#ff8fab", "#fff1f4", "#c95ad6", "#ff9a3c"][i % 5]} t={t} i={i} />; })}
-    <Man t={t} pulse={pulse} uid="kp4" x={540} y={1890} s={0.68} gazeX={Math.sin(t * 0.9)} gazeY={-0.1} smile={0.9} wide={0.3} rArm={t > 29.3 ? [-60, -10] : [-6, 8]} lArm={t > 29.3 ? [-60, -10] : [-6, 8]} />
+    <Man t={t} pulse={pulse} uid="kp4" x={200} y={1900} s={0.52} gazeX={0.7 + 0.2 * Math.sin(t * 0.9)} gazeY={-0.1} smile={0.9} wide={0.3} rArm={[-6, 8]} lArm={t > 29.3 ? [20, 95] : [-6, 8]} />
     {[30.6, 32.1, 33.2].map((a, i) => burst(t, a, [250, 830, 540][i], 1150, 14, 4400 + i))}
   </g>
 );
@@ -138,8 +138,8 @@ const S_Dua: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => (
     <Night t={t} id="kp5" />
     <Glow id="kpsky" cx={540} cy={250} r={700} c="#9fb7ff" o={0.22 + 0.15 * pulse} />
     <Ground y={1620} c="#1e1824" />
-    <Man t={t} pulse={pulse} uid="kp5" x={540} y={1900} s={0.8} gazeY={t < 38.2 ? -0.8 : -0.4} closed={t > 40.2 ? 0.8 : 0} brow={0.9} smile={t > 41 ? 0.3 : 0} tear={k(t, 39.7, 41.4)} nod={t > 41 ? 4 : 0} rArm={t > 35.2 ? [-22, 148] : [-6, 8]} lArm={t > 35.2 ? [-22, 148] : [-6, 8]} />
-    <Diya x={170} y={1760} s={1.2} on={1} t={t} i={70} /><Diya x={910} y={1760} s={1.2} on={1} t={t} i={71} />
+    <Man t={t} pulse={pulse} uid="kp5" x={260} y={1900} s={0.66} gazeY={t < 38.2 ? -0.8 : -0.4} closed={t > 40.2 ? 0.8 : 0} brow={0.9} smile={t > 41 ? 0.3 : 0} tear={k(t, 39.7, 41.4)} nod={t > 41 ? 4 : 0} rArm={t > 35.2 ? [-22, 148] : [-6, 8]} lArm={t > 35.2 ? [-22, 148] : [-6, 8]} />
+    <Diya x={760} y={1760} s={1.2} on={1} t={t} i={70} /><Diya x={930} y={1700} s={1} on={1} t={t} i={71} />
     {Array.from({ length: 16 }, (_, i) => { const r = rn(i + 4500), dd = ((t - 35) * 0.2 + r()) % 1; return <circle key={i} cx={260 + r() * 560} cy={1350 - dd * 800} r={2 + r() * 4} fill="#ffe2a0" opacity={0.6 * (1 - dd)} />; })}
   </g>
 );

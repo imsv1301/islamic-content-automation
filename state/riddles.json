@@ -186,12 +186,19 @@
    "title": "Three apples: Person 1 has a bowl with three apples on the kitchen table and takes away two apples; Person 2 says one apple, Person 3 says still three; how many apples does Person 1 have? (vote options 1 apple / 2 apples / 3 apples)",
    "answer": "Two. Person 1 took two apples away, so those are the apples Person 1 has. 'One' and 'three' are the traps (what is left in the bowl is not what Person 1 has).",
    "posted": "2026-12-11 (uploaded https://youtu.be/Cze7Y-baCEc)",
+   "solved_in": "2026-12-12 (uploaded https://youtu.be/qAMsoHLjXRI)"
+  },
+  {
+   "n": 28,
+   "title": "Toy workshop: 5 machines make 5 toys in 5 minutes, all at the same speed; Person 2 says 100 machines need 100 minutes, Person 3 says no way; how long do 100 machines need to make 100 toys? (vote options 100 minutes / 5 minutes / 1 minute)",
+   "answer": "5 minutes. Each machine makes one toy in 5 minutes, so 100 machines working together make 100 toys in the same 5 minutes. '100 minutes' is the trap.",
+   "posted": "2026-12-12 (uploaded https://youtu.be/qAMsoHLjXRI)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 28,
+  "n": 29,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #27 solution first (two apples: the ones Person 1 took; show Person 1 holding two apples, the bowl with one), then Riddle #28. Template: video/src/anim/day/RiddleAnim1211.tsx (Kitchen, Bowl, Apple, S_Why/S_Neither pattern, exports from RiddleAnim1203: Store, Scale, P1/P2/P3)."
+  "note": "Next riddle video = Riddle #28 solution first (5 minutes: each machine makes one toy in 5 minutes), then Riddle #29. Template: video/src/anim/day/RiddleAnim1212.tsx."
  }
 }
