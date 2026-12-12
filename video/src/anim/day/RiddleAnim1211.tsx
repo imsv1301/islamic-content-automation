@@ -18,7 +18,7 @@ export const RIDDLE1211_DUR = TL.total;
 const FONT = "'Montserrat', sans-serif";
 const AMB = "#ffb547";
 
-const Apple: React.FC<{ x: number; y: number; s?: number; r?: number; o?: number }> = ({ x, y, s = 1, r = 0, o = 1 }) => (
+export const Apple: React.FC<{ x: number; y: number; s?: number; r?: number; o?: number }> = ({ x, y, s = 1, r = 0, o = 1 }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`} opacity={o}>
     <path d="M 0 -52 Q -62 -62 -62 0 Q -62 62 -24 62 Q 0 54 24 62 Q 62 62 62 0 Q 62 -62 0 -52 Z" fill="#d93a3a" stroke="#9c2323" strokeWidth={5} />
     <path d="M -28 -26 Q -40 -10 -34 14" stroke="#ff8a8a" strokeWidth={8} strokeLinecap="round" fill="none" opacity={0.7} />
@@ -26,14 +26,14 @@ const Apple: React.FC<{ x: number; y: number; s?: number; r?: number; o?: number
     <path d="M 8 -66 Q 40 -92 64 -70 Q 38 -50 8 -66 Z" fill="#3fa564" />
   </g>
 );
-const Bowl: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Bowl: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M -230 -20 Q -210 110 0 110 Q 210 110 230 -20 Z" fill="#c9a36a" stroke="#8a6a3a" strokeWidth={6} />
     <rect x={-250} y={-34} width={500} height={26} rx={13} fill="#dcb97e" stroke="#8a6a3a" strokeWidth={5} />
   </g>
 );
 /* night kitchen: wall, rainy window, table, swinging lamp */
-const Kitchen: React.FC<{ t: number }> = ({ t }) => {
+export const Kitchen: React.FC<{ t: number }> = ({ t }) => {
   const sw = 5 * Math.sin(t * 1.3);
   return (
     <g>
