@@ -1,0 +1,14 @@
+{
+ "en": [
+  "Last riddle: there were three apples, and Person one took away two. So, how many apples does Person one have?",
+  "Only one apple is left behind, and that was the trap.",
+  "And now... a brand new puzzle!"
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "calm",
+   "2": "excited"
+  }
+ }
+}
