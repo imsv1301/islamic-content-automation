@@ -53,7 +53,7 @@ const S_Hook: React.FC<{ t: number }> = ({ t }) => {
       <NightBg t={t} id="0" />
       <Crescent x={700} y={interp(rise, [0, 1], [900, 540])} s={1.1} id="0" />
       <Town t={t} y={1380} />
-      <g transform="translate(300 1860) scale(0.85)"><Seeker uid="m12a" t={t} look={MAN} blink={blinkAt(t, 1)} smile={0.6} gazeX={0.8} gazeY={-0.8} brow={0.5} tilt={6} rArm={[-6, 8]} lArm={t > rj ? [-60, 30] : [-6, 8]} /></g>
+      <g transform="translate(300 1860) scale(0.85)"><Seeker uid="m12a" t={t} look={MAN} blink={blinkAt(t, 1)} smile={0.6} gazeX={0.8} gazeY={-0.8} brow={0.5} tilt={6} rArm={t > rj ? [-125, -10] : [-6, 8]} lArm={[-6, 8]} /></g>
       <Txt x={540} y={1000} s={pop(t, rj - 0.1)} txt="RAJAB AA GAYA" w={720} fs={64} />
       {pop(t, am - 0.2) > 0 && <text x={830} y={1260 - 12 * Math.sin(t * 4)} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={200 * pop(t, am - 0.2)} fill={GOLD} stroke="#140d1c" strokeWidth={10} paintOrder="stroke">?</text>}
     </g>
@@ -126,13 +126,21 @@ const S_Quran: React.FC<{ t: number }> = ({ t }) => {
 const S_Sins: React.FC<{ t: number }> = ({ t }) => {
   const gu = wt(5, "gunaah"), za = wt(5, "zabaan"), gh = wt(5, "ghusse"), hq = wt(5, "haq");
   const phase = t < gh - 0.15 ? 0 : t < hq - 0.45 ? 1 : 2;
-  const a: [number, number] = phase === 0 ? (t > za - 0.3 ? [-55, 165] : [-6, 8]) : phase === 1 ? [-35, 110 + 20 * k(t, gh, gh + 0.8)] : [-60, 30];
+  const a: [number, number] = phase === 0 ? (t > za - 0.3 ? [40, 140] : [-6, 8]) : phase === 1 ? [-35, 110 + 20 * k(t, gh, gh + 0.8)] : [-60, 30];
   const red = phase === 1 ? 1 - k(t, gh + 0.3, gh + 1.2) : 0;
   return (
     <g>
       <NightBg t={t} id="5" />
       <Glow id="sn12" cx={540} cy={1100} r={700} c={red > 0.3 ? "#ff6a4a" : "#ffb547"} o={0.3} />
       <g transform="translate(540 1900) scale(1.05)"><Seeker uid="m12s" t={t} look={MAN} blink={blinkAt(t, 3)} closed={phase === 1 && t > gh + 0.4 ? 0.8 : 0} brow={phase === 1 ? -0.8 * red : 0.2} smile={phase === 1 ? 0.5 * (1 - red) : 0.2} rArm={phase === 2 ? [-6, 8] : a} lArm={phase === 2 ? a : [-6, 8]} /></g>
+      {phase === 0 && t > za - 0.3 && (
+        <g transform={`translate(540 ${1900 - 1.05 * 742}) scale(${pop(t, za - 0.3)})`}>
+          <path d="M 50 150 Q 90 110 40 70 L -6 66 L 10 140 Z" fill="#3f6b5a" />
+          <ellipse cx={14} cy={66} rx={30} ry={26} fill="#c99a72" />
+          <rect x={-11} y={-26} width={22} height={84} rx={11} fill="#e3b58e" stroke="#a77850" strokeWidth={3} />
+          <path d="M -6 62 Q 14 70 36 58 M -4 76 Q 14 84 34 74" stroke="#a77850" strokeWidth={3} fill="none" />
+        </g>
+      )}
       {phase === 2 && (() => { const h = hand([-60, 30], -1); return <g transform={`translate(${540 + 1.05 * h.x} ${1900 + 1.05 * h.y}) scale(${pop(t, hq - 0.45)})`}><path d="M -55 40 Q -70 -40 0 -40 Q 70 -40 55 40 Z" fill="#8a5a2a" /><rect x={-22} y={-58} width={44} height={22} rx={8} fill={GOLD} /></g>; })()}
       <Txt x={540} y={640} s={t < za - 0.3 ? pop(t, gu - 0.1) : 0} txt="GUNAAH SE BACHEIN" w={760} />
       <Txt x={540} y={640} s={phase === 0 ? pop(t, za - 0.2) : 0} txt="ZABAAN" w={420} c="#ff9a8a" />

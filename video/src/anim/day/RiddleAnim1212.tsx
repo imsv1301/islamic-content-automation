@@ -130,9 +130,9 @@ const S_Five: React.FC<{ t: number }> = ({ t }) => {
     <g>
       <Shop t={t} />
       {FIVE.map((m, i) => pop(t, ma - 0.5 + i * 0.14) <= 0 ? null : <Machine key={i} x={m.x} y={m.y} s={1.05 * pop(t, ma - 0.5 + i * 0.14)} t={t} toy={k(t, to - 0.1 + i * 0.1, to + 0.5 + i * 0.1)} i={i} />)}
-      <Clock x={540} y={620} s={pop(t, mi - 1.0)} mins={5 * sweep} txt="5 MINUTES" />
-      <Tag x={270} y={790} s={pop(t, ma - 0.1)} txt="5 MACHINES" w={400} />
-      <Tag x={830} y={790} s={pop(t, to - 0.1)} txt="5 TOYS" c="#0b1026" fg="#9fb7ff" w={300} />
+      <Clock x={540} y={560} s={pop(t, mi - 1.0)} mins={5 * sweep} txt="5 MINUTES" />
+      <Tag x={270} y={830} s={pop(t, ma - 0.1)} txt="5 MACHINES" w={400} />
+      <Tag x={830} y={830} s={pop(t, to - 0.1)} txt="5 TOYS" c="#0b1026" fg="#9fb7ff" w={300} />
       <Tag x={540} y={1550} s={pop(t, same - 0.2)} txt="SAME SPEED" c="#2ec27e" fg="#fff" w={420} />
     </g>
   );
@@ -161,9 +161,9 @@ const S_Question: React.FC<{ t: number; vote: boolean }> = ({ t, vote }) => {
     <g>
       <Shop t={t} />
       <rect width={W} height={H} fill="#ffcf6a" opacity={0.1 * sun} />
-      {Array.from({ length: 100 }, (_, i) => { const p = k(t, a + i * 0.012, a + 0.2 + i * 0.012); return p <= 0 ? null : <g key={i} transform={`translate(${135 + (i % 10) * 90} ${920 + Math.floor(i / 10) * 70}) scale(${p})`}><rect x={-32} y={-42} width={64} height={48} rx={8} fill="#4c5a78" stroke="#8fa0c8" strokeWidth={3} /><circle cy={-20} r={11} fill={AMB} opacity={0.5 + 0.5 * Math.sin(t * 4 + i)} /></g>; })}
-      <g transform="translate(150 1850) scale(0.4)"><Seeker uid={`q28${vote ? "v" : ""}`} t={t} look={P1} blink={blinkAt(t, 4)} gazeY={-0.5} gazeX={0.5} brow={0.6} smile={0.3} rArm={[-40 - 6 * Math.sin(t * 3), 60]} lArm={[-6, 8]} /></g>
-      <Label x={150} y={labY(1850, 0.4)} n={1} o={0.9} />
+      {Array.from({ length: 100 }, (_, i) => { const p = k(t, a + i * 0.012, a + 0.2 + i * 0.012); return p <= 0 ? null : <g key={i} transform={`translate(${300 + (i % 10) * 76} ${920 + Math.floor(i / 10) * 70}) scale(${p})`}><rect x={-32} y={-42} width={64} height={48} rx={8} fill="#4c5a78" stroke="#8fa0c8" strokeWidth={3} /><circle cy={-20} r={11} fill={AMB} opacity={0.5 + 0.5 * Math.sin(t * 4 + i)} /></g>; })}
+      <g transform="translate(120 1575) scale(0.42)"><Seeker uid={`q28${vote ? "v" : ""}`} t={t} look={P1} blink={blinkAt(t, 4)} gazeY={-0.5} gazeX={0.5} brow={0.6} smile={0.3} rArm={[-40 - 6 * Math.sin(t * 3), 60]} lArm={[-6, 8]} /></g>
+      <Label x={120} y={labY(1575, 0.42)} n={1} o={0.9} />
       <Rain t={t} n={8} o={0.08} />
     </g>
   );

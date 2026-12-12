@@ -46,26 +46,34 @@ const Glass: React.FC<{ x: number; y: number; s?: number; level?: number; r?: nu
     <path d={`M ${-36 + 6 * (1 - level)} ${-52 + 108 * (1 - level)} L ${36 - 6 * (1 - level)} ${-52 + 108 * (1 - level)} L 29 54 L -29 54 Z`} fill="#5ec8f2" />
   </g>
 );
+/* chair back behind a diner; with the tablecloth it keeps everyone SITTING to eat and drink (sunnah) */
+const Chair: React.FC<{ x: number; y?: number; w?: number }> = ({ x, y = 1150, w = 330 }) => (
+  <g><rect x={x - w / 2} y={y} width={w} height={90} rx={34} fill="#b5723a" /><rect x={x - w / 2 + 14} y={y + 60} width={30} height={520} fill="#9a5c2c" /><rect x={x + w / 2 - 44} y={y + 60} width={30} height={520} fill="#9a5c2c" /><rect x={x - w / 2 + 14} y={y + 180} width={w - 28} height={40} rx={14} fill="#b5723a" /></g>
+);
+const Cloth: React.FC = () => (
+  <g><path d="M 120 1380 L 960 1380 L 1000 1835 Q 540 1866 80 1835 Z" fill="#f4a261" />{[230, 385, 540, 695, 850].map((x) => <path key={x} d={`M ${x} 1384 L ${x + (x - 540) * 0.1} 1846`} stroke="#e08a48" strokeWidth={14} />)}</g>
+);
 const Table: React.FC<{ t: number; food?: boolean }> = ({ food = true }) => (
   <g>
+    <Cloth />
     <rect x={120} y={1360} width={840} height={36} rx={12} fill="#c0763a" />
-    <rect x={160} y={1396} width={28} height={200} fill="#a0612f" /><rect x={892} y={1396} width={28} height={200} fill="#a0612f" />
     <ellipse cx={540} cy={1346} rx={120} ry={28} fill="#fff" />
     {!food && [0, 1, 2, 3, 4].map((i) => <circle key={i} cx={490 + i * 26} cy={1342 + (i % 2) * 8} r={5} fill="#d9a35f" />)}
     {food && <Bread x={540} y={1318} s={0.75} />}
   </g>
 );
 /* right-hand position of a Seeker (screen-left side) for arm angles a, relative to feet */
-const hand = (a: [number, number]) => { const A = (a[0] * Math.PI) / 180, E = ((a[0] + a[1]) * Math.PI) / 180; return { x: -(136 - 195 * Math.sin(A) - 176 * Math.sin(E)), y: -645 + 195 * Math.cos(A) + 176 * Math.cos(E) }; };
+const hand = (a: [number, number]) => { const A = (a[0] * Math.PI) / 180, E = ((a[0] + a[1]) * Math.PI) / 180; return { x: -1.04 * (136 - 195 * Math.sin(A) - 176 * Math.sin(E)), y: 0.78 * (-645 + 195 * Math.cos(A) + 176 * Math.cos(E)) }; };
 
 /* L0: the kid finishes the last bite (the plate empties), rubs the tummy, then a big "?" */
 const S_Yum: React.FC<{ t: number }> = ({ t }) => {
   const yu = wt(0, "yum"), fi = wt(0, "finished"), wh = wt(0, "what");
-  const rub: [number, number] = t > yu && t < wh - 0.2 ? [-8 + 8 * Math.sin(t * 9), 105 + 10 * Math.cos(t * 9)] : [-6, 8];
+  const rub: [number, number] = t > yu && t < wh - 0.2 ? [-8 + 8 * Math.sin(t * 9), 122 + 10 * Math.cos(t * 9)] : [-6, 8];
   return (
     <g>
       <Kitchen t={t} />
-      <g transform="translate(540 1700) scale(1.05)"><Seeker uid="k12a" t={t} look={KID} blink={blinkAt(t, 1)} smile={1} closed={t > yu && t < fi ? 0.8 : 0} mouthOpen={t > yu - 0.1 && t < fi ? 0.2 + 0.2 * Math.abs(Math.sin(t * 12)) : 0} lArm={t > wh - 0.2 ? [-40, 130] : [-6, 8]} rArm={rub} tilt={t > wh ? 7 : 3 * Math.sin(t * 5)} brow={t > wh ? 0.7 : 0} gazeY={t > wh ? -0.4 : 0} /></g>
+      <Chair x={540} />
+      <g transform="translate(540 1790) scale(1.05)"><Seeker uid="k12a" t={t} look={KID} blink={blinkAt(t, 1)} smile={1} closed={t > yu && t < fi ? 0.8 : 0} mouthOpen={t > yu - 0.1 && t < fi ? 0.2 + 0.2 * Math.abs(Math.sin(t * 12)) : 0} lArm={t > wh - 0.2 ? [-40, 130] : [-6, 8]} rArm={rub} tilt={t > wh ? 7 : 3 * Math.sin(t * 5)} brow={t > wh ? 0.7 : 0} gazeY={t > wh ? -0.4 : 0} /></g>
       <Table t={t} food={t < fi - 0.1} />
       <Glass x={800} y={1290} />
       <Bubble x={300} y={820} s={t < fi - 0.1 ? pop(t, yu) : 0} txt="YUM YUM!" c="#2a9d8f" w={400} />
@@ -87,15 +95,16 @@ const S_Dome: React.FC<{ t: number }> = ({ t }) => (
 const S_Eat: React.FC<{ t: number }> = ({ t }) => {
   const pl = wt(1, "pleased"), ea = wt(1, "eats"), sa = wt(1, "says"), al = wt(1, "alhamdulillah");
   const lift = k(t, ea - 0.5, ea) * (1 - k(t, sa - 0.3, sa));
-  const a: [number, number] = [interp(lift, [0, 1], [-20, -40]), interp(lift, [0, 1], [70, 170])];
+  const a: [number, number] = [interp(lift, [0, 1], [-20, 15]), interp(lift, [0, 1], [70, 163])];
   const h = hand(a), up: [number, number] = [-40, 130];
   const done = t > al - 0.3;
   return (
     <g>
       <Kitchen t={t} />
       {done && <Glow id="eat12" cx={540} cy={820} r={700} c="#ffe08a" o={0.6 * k(t, al - 0.3, al + 0.4)} />}
-      <g transform="translate(540 1700) scale(1.05)"><Seeker uid="k12b" t={t} look={KID} blink={blinkAt(t, 2)} smile={1} mouthOpen={t > ea - 0.1 && t < sa - 0.2 ? 0.15 + 0.25 * Math.abs(Math.sin(t * 11)) : t > al && t < al + 1.2 ? 0.3 : 0} closed={done && t < al + 1.4 ? 0.7 : 0} lArm={done ? up : a} rArm={done ? up : [-6, 8]} /></g>
-      {!done && <Bread x={540 + 1.05 * h.x} y={1700 + 1.05 * h.y - 30} s={0.55} />}
+      <Chair x={540} />
+      <g transform="translate(540 1790) scale(1.05)"><Seeker uid="k12b" t={t} look={KID} blink={blinkAt(t, 2)} smile={1} mouthOpen={t > ea - 0.1 && t < sa - 0.2 ? 0.15 + 0.25 * Math.abs(Math.sin(t * 11)) : t > al && t < al + 1.2 ? 0.3 : 0} closed={done && t < al + 1.4 ? 0.7 : 0} lArm={done ? up : a} rArm={done ? up : [-6, 8]} /></g>
+      {!done && <Bread x={540 + 1.05 * h.x} y={1790 + 1.05 * h.y - 45} s={0.55} />}
       <Table t={t} />
       <Glass x={800} y={1290} />
       <Bubble x={540} y={720} s={t < al - 0.3 ? pop(t, pl - 0.2) : 0} txt="ALLAH IS PLEASED" c="#2a9d8f" w={640} />
@@ -109,14 +118,15 @@ const S_Eat: React.FC<{ t: number }> = ({ t }) => {
 const S_Drink: React.FC<{ t: number }> = ({ t }) => {
   const dr = wt(2, "drinks"), al = wt(2, "alhamdulillah");
   const lift = k(t, dr - 0.3, dr + 0.2) * (1 - k(t, al - 0.5, al - 0.1));
-  const a: [number, number] = [interp(lift, [0, 1], [-20, -40]), interp(lift, [0, 1], [75, 170])];
+  const a: [number, number] = [interp(lift, [0, 1], [-20, 15]), interp(lift, [0, 1], [75, 163])];
   const h = hand(a), done = t > al - 0.1;
   return (
     <g>
       <Kitchen t={t} />
-      <g transform="translate(540 1700) scale(1.05)"><Seeker uid="s12" t={t} look={SIS} blink={blinkAt(t, 3)} smile={1} closed={lift > 0.8 ? 0.8 : 0} tilt={-6 * lift} lArm={done ? [-40, 130] : a} rArm={done ? [-40, 130] : [-6, 8]} /></g>
+      <Chair x={540} />
+      <g transform="translate(540 1790) scale(1.05)"><Seeker uid="s12" t={t} look={SIS} blink={blinkAt(t, 3)} smile={1} closed={lift > 0.8 ? 0.8 : 0} tilt={-6 * lift} lArm={done ? [-40, 130] : a} rArm={done ? [-40, 130] : [-6, 8]} /></g>
       <Table t={t} food={false} />
-      {!done ? <Glass x={540 + 1.05 * h.x} y={1700 + 1.05 * h.y - 20} s={1} r={40 * lift} level={1 - 0.6 * k(t, dr, al - 0.5)} /> : <Glass x={300} y={1300} level={0.4} />}
+      {!done ? <Glass x={540 + 1.05 * h.x} y={1790 + 1.05 * h.y - 40} s={1} r={40 * lift} level={1 - 0.6 * k(t, dr, al - 0.5)} /> : <Glass x={300} y={1300} level={0.4} />}
       <Bubble x={300} y={800} s={t < al - 0.2 ? pop(t, dr - 0.1) : 0} txt="SIP!" c="#2a9d8f" w={240} />
       <Bubble x={540} y={760} s={pop(t, al - 0.1)} txt="ALHAMDULILLAH!" c="#7b61ff" w={640} fs={64} />
       <Sparkles t={t} at={al} cx={540} cy={900} n={14} c="#ffd23f" />
@@ -168,10 +178,11 @@ const S_Family: React.FC<{ t: number }> = ({ t }) => {
   return (
     <g>
       <Kitchen t={t} />
+      <Chair x={220} y={1060} w={270} /><Chair x={860} y={1070} w={270} /><Chair x={540} y={1230} w={250} />
       <g transform="translate(220 1760) scale(0.82)"><Seeker uid="d12f" t={t} look={DAD} blink={blinkAt(t, 5)} smile={0.8} gazeX={0.6} mouthOpen={op} rArm={hands} lArm={hands} /></g>
       <g transform="translate(860 1760) scale(0.8)"><Seeker uid="m12f" t={t} look={MUM} blink={blinkAt(t, 6)} smile={0.8} gazeX={-0.6} mouthOpen={op} rArm={hands} lArm={hands} /></g>
-      <g transform="translate(540 1700) scale(0.75)"><Seeker uid="k12f" t={t} look={KID} blink={blinkAt(t, 7)} smile={1} wide={0.3} mouthOpen={op} rArm={hands} lArm={hands} tilt={2 * Math.sin(t * 3)} /></g>
-      <Table t={t} />
+      <g transform="translate(540 1670) scale(0.75)"><Seeker uid="k12f" t={t} look={KID} blink={blinkAt(t, 7)} smile={1} wide={0.3} mouthOpen={op} rArm={hands} lArm={hands} tilt={2 * Math.sin(t * 3)} /></g>
+      <Table t={t} food={false} />
       <Fruit x={300} y={1315} s={0.7} /><Glass x={790} y={1310} s={0.75} />
       <Bubble x={300} y={720} s={t < say - 0.2 ? pop(t, me - 0.1) : 0} txt="AFTER FOOD" c="#e76f51" w={420} fs={50} />
       <Bubble x={780} y={840} s={t < say - 0.2 ? pop(t, dr - 0.1) : 0} txt="AFTER DRINK" c="#2a9d8f" w={430} fs={50} />

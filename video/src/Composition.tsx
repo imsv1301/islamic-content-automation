@@ -1,5 +1,10 @@
+import { RiddleAnim1212, RIDDLE1212_DUR } from "./anim/day/RiddleAnim1212";
+import { SadqahAnim1212, SADQAH1212_DUR } from "./anim/day/SadqahAnim1212";
+import { KidsAnim1212, KIDS1212_DUR } from "./anim/day/KidsAnim1212";
 import { Qawwali1211, SABZ_DUR } from "./anim/day/Qawwali1211";
 import { Naat1211, NAAT1211_DUR } from "./anim/day/Naat1211";
+import { Naat1212, NAAT1212_DUR } from "./anim/day/Naat1212";
+import { Qawwali1212, PIYA_DUR } from "./anim/day/Qawwali1212";
 import { RiddleAnim1211, RIDDLE1211_DUR } from "./anim/day/RiddleAnim1211";
 import { Qawwali1203, NOOR_DUR } from "./anim/day/Qawwali1203";
 import { Naat1203, NAAT1203_DUR } from "./anim/day/Naat1203";
@@ -153,9 +158,14 @@ export const MyComposition = () => {
     <Composition id="KidsAnim1203" component={KidsAnim1203} defaultProps={{ withAudio: true }} durationInFrames={Math.round(KIDS1203_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SadqahAnim1203" component={SadqahAnim1203} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1203_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1203" component={RiddleAnim1203} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1203_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="RiddleAnim1212" component={RiddleAnim1212} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1212_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="SadqahAnim1212" component={SadqahAnim1212} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1212_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="KidsAnim1212" component={KidsAnim1212} defaultProps={{ withAudio: true }} durationInFrames={Math.round(KIDS1212_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1211" component={RiddleAnim1211} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1211_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Naat1211" component={Naat1211} defaultProps={{ withAudio: false }} durationInFrames={Math.round(NAAT1211_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Qawwali1211" component={Qawwali1211} defaultProps={{ withAudio: false }} durationInFrames={Math.round(SABZ_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="Naat1212" component={Naat1212} defaultProps={{ withAudio: false }} durationInFrames={Math.round(NAAT1212_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="Qawwali1212" component={Qawwali1212} defaultProps={{ withAudio: false }} durationInFrames={Math.round(PIYA_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Naat1203" component={Naat1203} defaultProps={{ withAudio: false, noBg: true }} durationInFrames={Math.round(NAAT1203_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Qawwali1203" component={Qawwali1203} defaultProps={{ withAudio: false }} durationInFrames={Math.round(NOOR_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1201" component={RiddleAnim1201} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1201_DUR * 30)} fps={30} width={1080} height={1920} />
