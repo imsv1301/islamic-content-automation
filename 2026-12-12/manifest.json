@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle27Solution_Riddle28.mp4",
+   "meta": "riddle.json",
+   "title": "Two! 🍎 Riddle #27 Answer + Riddle #28: 100 Machines, 100 Toys? #shorts",
+   "qa": {
+    "heard": " Last riddle there were three apples and person one took away two. So how many apples does person one have?  Two. Person one took two apples. So those two apples belong in person one's hands.  Only one apple is left behind and that was the trap. And now a brand new puzzle.  In a toy workshop five machines make five toys in five minutes. All the machines work at the same speed.  Person two says a hundred machines will need a hundred minutes. Person three says no way.  So how long do one hundred machines need to make one hundred toys? Comment your answer. The answer drops tomorrow at sunrise.",
+    "script_match": 1.0,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent): #27 answer first and correct, #28 answer 5 minutes not revealed, Person 1/2/3, no salam."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_Rajab_HurmatKaMahina.mp4",
+   "meta": "sadqah.json",
+   "title": "Rajab shuru ho gaya! 🌙 Char hurmat wale mahine | Sahih al-Bukhari #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " رجب کا مہینہ شروع ہو چکا ہے کہ آپ جانتے ہیں یہ کوئی عام مہینہ نہیں  ہمارے نبی محمد مصطفہ صل اللہ تعالی علیہ وعالی ہی وصلدوں نے فرمایا  پورا سال بارہ مہینوں کا ہے ان میں چار مہینے حرمت بانے ہیں  این لگہ تار زوال لقادہ زوال حجہ اور مہرم اور چوتہ رجب جو جمادی اور شوبان کے درمیان ہے  اور قرآن فرماتا ہے ان مہینوں میں اپنی جانوں پر ظلم نہ کرو  یعنی گناہ سے خاص طور پر بچی ہیں زبان سے حصے سے اور کسی کا حق معرنے سے  آج ہیں کسی کا حق باقی ہو تو لوٹا دیں اور ایک چھوٹا سدقہ دیں  یہ ویڈیو کسی اپنے کو بھیجیں تاکی سے بھی یاد رہے رجب آ گیا ہے",
+    "script_match": 0.776,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:4662"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS on re-check (independent subagent): first round asked for footage credit and exact salutation wording (added); one line re-voiced for a misheard word."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_SayAlhamdulillah.mp4",
+   "meta": "kids.json",
+   "title": "Say Alhamdulillah when you eat and drink! 🍞💧 | For Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Yum yum you finished your food. What do you say now our prophet?  Muhammad Mustafa sallallahu alaihi wa ala alihi wasallam  Told us Allah is pleased when someone eats and says Alhamdulillah  And when someone drinks and says Alhamdulillah too, Alhamdulillah means all praises for Allah  He gave us the bread the fruit and the cool fresh water  After your meal and after your drinks say it with me Alhamdulillah  Can you remind everyone at your table today?",
+    "script_match": 0.892,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/muslim:2734"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS on re-check (independent subagent): first round asked for footage credit, salutation wording and children seated to eat (all fixed)."
+   }
+  }
+ ],
+ "notes": [
+  "All caught up: no earlier videos were waiting. Comments/DMs checked on all accounts: nothing needed a reply or a flag.",
+  "Hadith checked on sunnah.com today: Bukhari 4662 (four sacred months, Rajab) and Muslim 2734a (Alhamdulillah after food and drink).",
+  "Mehfil-e-Sama: Hum Ko Bulana Ya (Owais Raza Qadri) + Kar Do Karam Mere Khawaja Piya (Nusrat Fateh Ali Khan, Urs of Khwaja Gharib Nawaz is 6 Rajab). Posted separately."
+ ]
+}
