@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle28Solution_Riddle29.mp4",
+   "meta": "riddle.json",
+   "title": "5 minutes! ⚙️ Riddle #28 Answer + Riddle #29: How heavy is one brick? 🧱 #shorts",
+   "qa": {
+    "heard": " The last riddle, 5 machines make 5 toys in 5 minutes.  So how long do 100 machines need to make 100 toys?  5 minutes.  Each machine makes 1 toy in 5 minutes.  So 100 machines, all working together, make 100 toys in the very same 5 minutes.  Now a brand new puzzle.  At a builder's yard, person 1 reads a sign.  1 brick weighs 1 kilogram plus half a brick.  Person 2 says that brick weighs 1.5 kilos.  Person 3 says no weight.  So how much does 1 whole brick weigh?  Comment your answer.  The answer drops tomorrow at sunrise.",
+    "script_match": 0.777,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent, checked again after re-render): #28 answer first and correct, #29 answer (2 kg) not revealed, Person 1/2/3, no salam."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_DoNematein_SehatFursat.mp4",
+   "meta": "sadqah.json",
+   "title": "Do ne'matein jo aap zaaya kar rahe hain ⏳ Sehat aur fursat | Sahih al-Bukhari #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " دول نامتے ابھی آپ کے پاس ہیں اور شاہد آپ انہیں زعا کر رہے ہیں  ہمارے نبی محمد مصطفہ صل اللہ تعال علیہ وعالیہ وسلم نے فرمایا  دول نامتے ایسی ہیں کہ ان کے بارے میں بہت سے لوگ دھوکے میں رہتے ہیں  سہت اور فارق وقت  آج بدن چلتا ہے کل شہد تھک جائے  آج وقت ہے کل شہد مسروفیت گہرلے  رجب آ چکا ہے اور امزان زیادہ دور نہیں  تیاری ابھی سے شروع کریں  اگر سہت ہے تو ایک نفل روزہ رکھیں یا دو رقات نواص پڑھیں  اگر فرصت ہے تو قرآن کا ایک صفہ پڑھیں یا کسی بزرق کا کام کر دیں  آج آپ اپنا وقت کس نیکی میں لگائیں گے  کمنٹ میں لکھیں اور کسی اپنے کو بھیجیں",
+    "script_match": 0.748,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:6412"
+    ],
+    "second_check": true,
+    "second_check_notes": "Independent subagent verified hadith, visuals and metadata, and found two audio defects (clipped 's' in sehat; 'neki' heard as 'leki'). Both fixed (gentler trim; line 7 re-voiced) and the final file re-transcribed with whisper small + large-v3: large-v3 hears every line correctly."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_SmileIsSadaqah.mp4",
+   "meta": "kids.json",
+   "title": "Your smile is Sadaqah! 😊 | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Do you want to give a gift that costs nothing at all?  Our Prophet Muhammad Mustafa s.a.w.  told us when you smile at your brother it is sadaka.  Sadaka is a kind act of giving that Allah reward.  So smile at your sister, smile at grandpa and smile at your new friend at school.  Moving a rock or a sharp thorn off the path is sadaka too.  And sharing a water with someone is also sadaka.  Can you give three big smiles today?  Ready, smile!",
+    "script_match": 0.886,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/tirmidhi:1956"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent)."
+   }
+  }
+ ],
+ "notes": [
+  "All caught up: no earlier videos were waiting. Comments/DMs checked on all accounts.",
+  "Hadith checked on sunnah.com today: Bukhari 6412 (health and free time) and Tirmidhi 1956 (smiling is sadaqah, graded hasan).",
+  "The same real Madinah clip is reused again (very few usable free clips exist).",
+  "Mehfil-e-Sama: Jabeen Meri Ho (Zohaib Ashrafi) + More Khawaja (Nusrat Fateh Ali Khan, Urs of Khwaja Gharib Nawaz 6 Rajab). Posted separately."
+ ]
+}
