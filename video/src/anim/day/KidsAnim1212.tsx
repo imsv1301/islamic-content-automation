@@ -14,15 +14,15 @@ const TL = timing as unknown as Timing;
 const { L, wt } = mkT(TL);
 export const KIDS1212_DUR = TL.total;
 const FONT = "'Baloo 2', 'Montserrat', sans-serif";
-const KID: Look = { kid: true, beard: false, cap: "#ffffff", top: "#2a9d8f", topD: "#21867a", pants: "#2b3a67", shawl: false, hair: "#24170f" };
-const SIS: Look = { kid: true, beard: false, cap: null, hijab: "#ff8fab", top: "#ffd23f", topD: "#e0b520", shawl: false, long: true, skin: ["#f0c9a4", "#d9a982", "#b8865f"] };
-const MUM: Look = { beard: false, cap: null, hijab: "#7b61ff", top: "#cdb4ff", topD: "#b39af0", shawl: false, long: true, skin: ["#e6bd98", "#cf9d76", "#ad7b55"] };
-const DAD: Look = { beard: true, cap: "#f8f4eb", top: "#3a86ff", topD: "#2a6ad0", pants: "#2b2d42", shawl: false, hair: "#24170f" };
+export const KID: Look = { kid: true, beard: false, cap: "#ffffff", top: "#2a9d8f", topD: "#21867a", pants: "#2b3a67", shawl: false, hair: "#24170f" };
+export const SIS: Look = { kid: true, beard: false, cap: null, hijab: "#ff8fab", top: "#ffd23f", topD: "#e0b520", shawl: false, long: true, skin: ["#f0c9a4", "#d9a982", "#b8865f"] };
+export const MUM: Look = { beard: false, cap: null, hijab: "#7b61ff", top: "#cdb4ff", topD: "#b39af0", shawl: false, long: true, skin: ["#e6bd98", "#cf9d76", "#ad7b55"] };
+export const DAD: Look = { beard: true, cap: "#f8f4eb", top: "#3a86ff", topD: "#2a6ad0", pants: "#2b2d42", shawl: false, hair: "#24170f" };
 
-const Bubble: React.FC<{ x: number; y: number; s: number; txt: string; c?: string; w?: number; fs?: number }> = ({ x, y, s, txt, c = "#ff7a00", w = 460, fs = 58 }) => s <= 0 ? null : (
+export const Bubble: React.FC<{ x: number; y: number; s: number; txt: string; c?: string; w?: number; fs?: number }> = ({ x, y, s, txt, c = "#ff7a00", w = 460, fs = 58 }) => s <= 0 ? null : (
   <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-w / 2} y={-62} width={w} height={116} rx={56} fill={c} /><text y={20} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={fs} fill="#fff">{txt}</text></g>
 );
-const Kitchen: React.FC<{ t: number }> = ({ t }) => (
+export const Kitchen: React.FC<{ t: number }> = ({ t }) => (
   <g>
     <rect width={W} height={H} fill="#fff1d6" />
     {Array.from({ length: 11 }, (_, i) => <rect key={i} x={i * 100} y={0} width={50} height={1520} fill="#ffe7bf" opacity={0.5} />)}
@@ -37,10 +37,10 @@ const Kitchen: React.FC<{ t: number }> = ({ t }) => (
 const Bread: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}><path d="M -70 30 L -70 -10 Q -90 -60 -40 -60 Q 0 -80 40 -60 Q 90 -60 70 -10 L 70 30 Z" fill="#e8b76a" stroke="#b57f37" strokeWidth={8} /><path d="M -40 -30 l 20 30 M 0 -36 l 20 30 M 34 -30 l 16 24" stroke="#b57f37" strokeWidth={8} strokeLinecap="round" /></g>
 );
-const Fruit: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Fruit: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}><circle cx={-34} cy={0} r={46} fill="#e63946" /><path d="M -34 -46 q 6 -26 24 -30" stroke="#6b4226" strokeWidth={8} fill="none" /><path d="M 0 30 Q 80 60 110 -30 Q 70 10 14 -10 Z" fill="#ffd23f" stroke="#d9a400" strokeWidth={6} /><circle cx={40} cy={34} r={24} fill="#7b61ff" /><circle cx={6} cy={42} r={22} fill="#90be6d" /></g>
 );
-const Glass: React.FC<{ x: number; y: number; s?: number; level?: number; r?: number }> = ({ x, y, s = 1, level = 1, r = 0 }) => (
+export const Glass: React.FC<{ x: number; y: number; s?: number; level?: number; r?: number }> = ({ x, y, s = 1, level = 1, r = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
     <path d="M -42 -70 L 42 -70 L 32 60 L -32 60 Z" fill="#eaf7ff" opacity={0.75} stroke="#5aa9e6" strokeWidth={7} />
     <path d={`M ${-36 + 6 * (1 - level)} ${-52 + 108 * (1 - level)} L ${36 - 6 * (1 - level)} ${-52 + 108 * (1 - level)} L 29 54 L -29 54 Z`} fill="#5ec8f2" />

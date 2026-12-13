@@ -19,8 +19,11 @@ OUT = os.environ.get("VIDEO_DIR", os.path.join(os.path.dirname(os.path.abspath(_
 t = 0.35; lines = []; chunks = [np.zeros(int(48000 * 0.35))]
 for i, text in enumerate(texts):
     src = f"{vo}/line_{lang}_{i}.wav"; tmp = f"/tmp/tight_{name}_{i}.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af",
-        "silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-36dB:stop_silence=0.1,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,aresample=48000,pan=mono|c0=c0", tmp], check=True)
+    # "soft_lines": [i, ...] in the job file = gentler trim for lines where a quiet consonant (e.g. a soft "s") got clipped
+    trim = ("silenceremove=start_periods=1:start_threshold=-55dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-55dB:stop_silence=0.15,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse"
+            if i in L.get("soft_lines", []) else
+            "silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-36dB:stop_silence=0.1,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", trim + ",aresample=48000,pan=mono|c0=c0", tmp], check=True)
     a, sr = sf.read(tmp, dtype="float32")
     dur = len(a) / sr; words = text.split()
     w = np.array([max(2, len(x)) for x in words], float); w /= w.sum()

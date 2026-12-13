@@ -4,7 +4,7 @@
   "<SAW> told us: when you smile at your brother, it is sadaqah!",
   "Sadaqah is a kind act of giving, that Allah rewards.",
   "So smile at your sister, smile at Grandpa, and smile at your new friend at school!",
-  "Moving a stone or a thorn off the path is sadaqah too!",
+  "Moving a rock, or a sharp thorn, off the path, is sadaqah too!",
   "And sharing your water with someone is also sadaqah.",
   "Can you give three big smiles today? Ready... smile!"
  ],
@@ -18,5 +18,9 @@
    "5": "warm",
    "6": "excited"
   }
+ },
+ "voice_run_id": 49060839138,
+ "voice_run_id_fix": {
+  "4": 49061604423
  }
 }

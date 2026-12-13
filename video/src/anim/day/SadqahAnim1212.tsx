@@ -22,24 +22,24 @@ const MONTHS = ["MUHARRAM", "SAFAR", "RABI' I", "RABI' II", "JUMADA I", "JUMADA 
 const HURMAT = [0, 6, 10, 11];
 const hand = (a: [number, number], side: 1 | -1) => { const A = (a[0] * Math.PI) / 180, E = ((a[0] + a[1]) * Math.PI) / 180; return { x: side * (136 - 195 * Math.sin(A) - 176 * Math.sin(E)), y: -645 + 195 * Math.cos(A) + 176 * Math.cos(E) }; };
 
-const Txt: React.FC<{ x: number; y: number; s: number; txt: string; c?: string; fs?: number; w?: number }> = ({ x, y, s, txt, c = GOLD, fs = 54, w = 640 }) => s <= 0 ? null : (
+export const Txt: React.FC<{ x: number; y: number; s: number; txt: string; c?: string; fs?: number; w?: number }> = ({ x, y, s, txt, c = GOLD, fs = 54, w = 640 }) => s <= 0 ? null : (
   <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-w / 2} y={-70} width={w} height={130} rx={50} fill="rgba(20,12,24,0.92)" stroke={c} strokeWidth={5} /><text y={20} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={fs} fill={c}>{txt}</text></g>
 );
-const NightBg: React.FC<{ t: number; id: string; warm?: number }> = ({ t, id, warm = 0 }) => (
+export const NightBg: React.FC<{ t: number; id: string; warm?: number }> = ({ t, id, warm = 0 }) => (
   <g>
     <defs><linearGradient id={`nb${id}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0f1030" /><stop offset="100%" stopColor={warm ? "#5a3418" : "#3a2416"} /></linearGradient></defs>
     <rect width={W} height={H} fill={`url(#nb${id})`} />
     <Stars t={t} o={0.7} />
   </g>
 );
-const Crescent: React.FC<{ x: number; y: number; s: number; id: string }> = ({ x, y, s, id }) => (
+export const Crescent: React.FC<{ x: number; y: number; s: number; id: string }> = ({ x, y, s, id }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <defs><mask id={`cr${id}`}><rect x={-200} y={-200} width={400} height={400} fill="#fff" /><circle cx={46} cy={-30} r={112} fill="#000" /></mask></defs>
     <Glow id={`crg${id}`} cx={0} cy={0} r={280} c="#ffe8a8" o={0.45} />
     <circle r={120} fill="#f8edc4" mask={`url(#cr${id})`} />
   </g>
 );
-const Town: React.FC<{ t: number; y: number }> = ({ t, y }) => (
+export const Town: React.FC<{ t: number; y: number }> = ({ t, y }) => (
   <g transform={`translate(0 ${y})`}>
     {Array.from({ length: 9 }, (_, i) => { const r = rn(i + 5), h = 150 + r() * 200; return <g key={i}><rect x={i * 124} y={-h} width={116} height={h + 700} fill="#170f1e" />{[0, 1].map((j) => <rect key={j} x={i * 124 + 22 + j * 46} y={-h + 40} width={28} height={38} rx={5} fill="#ffcf6a" opacity={0.35 + 0.4 * flick(t, i * 2 + j)} />)}</g>; })}
   </g>
@@ -59,7 +59,7 @@ const S_Hook: React.FC<{ t: number }> = ({ t }) => {
     </g>
   );
 };
-const DomeLight: React.FC<{ t: number }> = ({ t }) => (
+export const DomeLight: React.FC<{ t: number }> = ({ t }) => (
   <g>
     <rect width={W} height={H} fill="#2a1408" opacity={0.14} />
     {Array.from({ length: 8 }, (_, i) => <path key={i} d={`M ${80 + i * 130} -40 L ${150 + i * 130} -40 L ${250 + i * 140} 1920 L ${30 + i * 120} 1920 Z`} fill="#ffe8b0" opacity={0.04 + 0.03 * Math.sin(t * 1.3 + i)} />)}
@@ -193,7 +193,7 @@ const S_Share: React.FC<{ t: number }> = ({ t }) => {
     </g>
   );
 };
-const ArCard: React.FC<{ t: number; a: number; b: number; ar: string; ro: string; ref_: string; top?: number; fs?: number }> = ({ t, a, b, ar, ro, ref_, top = 210, fs = 48 }) => {
+export const ArCard: React.FC<{ t: number; a: number; b: number; ar: string; ro: string; ref_: string; top?: number; fs?: number }> = ({ t, a, b, ar, ro, ref_, top = 210, fs = 48 }) => {
   if (t < a || t > b + 0.2) return null;
   const p = pop(t, a, 0.5), o = interp(t, [b - 0.2, b + 0.2], [1, 0]);
   return <div style={{ position: "absolute", left: 50, right: 50, top, opacity: o * p, transform: `translateY(${(1 - p) * 40}px)`, background: "rgba(20,12,24,0.93)", border: `4px solid ${GOLD}`, borderRadius: 36, padding: "20px 24px 16px", textAlign: "center" }}>

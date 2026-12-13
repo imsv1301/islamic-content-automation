@@ -193,12 +193,19 @@
    "title": "Toy workshop: 5 machines make 5 toys in 5 minutes, all at the same speed; Person 2 says 100 machines need 100 minutes, Person 3 says no way; how long do 100 machines need to make 100 toys? (vote options 100 minutes / 5 minutes / 1 minute)",
    "answer": "5 minutes. Each machine makes one toy in 5 minutes, so 100 machines working together make 100 toys in the same 5 minutes. '100 minutes' is the trap.",
    "posted": "2026-12-12 (uploaded https://youtu.be/qAMsoHLjXRI)",
+   "solved_in": "2026-12-13 (uploaded https://youtu.be/6mchrHWQ-SU)"
+  },
+  {
+   "n": 29,
+   "title": "Builder's yard sign: one brick weighs one kilogram plus half a brick; Person 2 says 1.5 kg, Person 3 says no way; how much does one whole brick weigh? (vote options 1.5 kg / 2 kg / 3 kg)",
+   "answer": "2 kg. The half brick is half of the brick's own weight, so the other half weighs 1 kg; the whole brick is 2 kg. 1.5 kg is the trap.",
+   "posted": "2026-12-13 (uploaded https://youtu.be/6mchrHWQ-SU)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 29,
+  "n": 30,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #28 solution first (5 minutes: each machine makes one toy in 5 minutes), then Riddle #29. Template: video/src/anim/day/RiddleAnim1212.tsx."
+  "note": "Next riddle video = Riddle #29 solution first (2 kg: half a brick is half of the brick's weight, so the other half weighs 1 kg), then Riddle #30. Template: video/src/anim/day/RiddleAnim1213.tsx."
  }
 }

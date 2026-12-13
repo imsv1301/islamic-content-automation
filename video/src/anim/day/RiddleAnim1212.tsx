@@ -70,7 +70,7 @@ const S_Trap: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* night toy workshop: pegboard, rainy window, swinging lamp, floor */
-const Shop: React.FC<{ t: number }> = ({ t }) => {
+export const Shop: React.FC<{ t: number }> = ({ t }) => {
   const sw = 5 * Math.sin(t * 1.3);
   return (
     <g>
@@ -90,7 +90,7 @@ const Shop: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* one toy machine with a turning cog, a piston and a toy that rides out; origin = bottom centre (200 wide) */
-const Machine: React.FC<{ x: number; y: number; s?: number; t: number; toy: number; i: number }> = ({ x, y, s = 1, t, toy, i }) => (
+export const Machine: React.FC<{ x: number; y: number; s?: number; t: number; toy: number; i: number }> = ({ x, y, s = 1, t, toy, i }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-95} y={-200} width={190} height={200} rx={24} fill="#4c5a78" stroke="#8fa0c8" strokeWidth={6} />
     <rect x={-20} y={-258 + 14 * Math.sin(t * 8 + i)} width={40} height={70} rx={8} fill="#8fa0c8" />
@@ -100,7 +100,7 @@ const Machine: React.FC<{ x: number; y: number; s?: number; t: number; toy: numb
   </g>
 );
 const FIVE = [{ x: 200, y: 1150 }, { x: 540, y: 1150 }, { x: 880, y: 1150 }, { x: 370, y: 1440 }, { x: 710, y: 1440 }];
-const Clock: React.FC<{ x: number; y: number; s: number; mins: number; txt: string }> = ({ x, y, s, mins, txt }) => s <= 0 ? null : (
+export const Clock: React.FC<{ x: number; y: number; s: number; mins: number; txt: string }> = ({ x, y, s, mins, txt }) => s <= 0 ? null : (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <circle r={105} fill="#f4efe2" stroke={AMB} strokeWidth={10} />
     {Array.from({ length: 12 }, (_, i) => <line key={i} x1={0} y1={-88} x2={0} y2={-74} stroke="#0b1026" strokeWidth={6} transform={`rotate(${i * 30})`} />)}

@@ -1,6 +1,6 @@
 {
  "en": [
-  "Last riddle: five machines make five toys in five minutes. So, how long do a hundred machines need, to make a hundred toys?",
+  "The last riddle: five machines make five toys in five minutes. So, how long do a hundred machines need, to make a hundred toys?",
   "Five minutes! Each machine makes one toy in five minutes.",
   "So a hundred machines, all working together, make a hundred toys in the very same five minutes.",
   "And now... a brand new puzzle!",
@@ -20,5 +20,9 @@
    "6": "serious",
    "7": "warm"
   }
+ },
+ "voice_run_id": 49060827650,
+ "voice_run_id_fix": {
+  "0": 49061590782
  }
 }

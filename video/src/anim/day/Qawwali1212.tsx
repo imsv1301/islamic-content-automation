@@ -31,7 +31,7 @@ const GROUPS: G[] = [
 ];
 const CREDIT: Credit = { title: ["Kar Do Karam", "Khawaja Piya"], kalam: "QAWWALI · MANQABAT", artist: "USTAD NUSRAT FATEH ALI KHAN", rights: "AUDIO © OSA ISLAMIC · SHARED WITH CREDIT" };
 
-const Name: React.FC<{ o: number; pulse: number; y?: number }> = ({ o, pulse, y = 420 }) => o <= 0 ? null : (
+export const Name: React.FC<{ o: number; pulse: number; y?: number }> = ({ o, pulse, y = 420 }) => o <= 0 ? null : (
   <g opacity={o} style={{ filter: `drop-shadow(0 0 ${8 + 14 * pulse}px #ffcf6a)` }} fontFamily="Amiri" fill="#f2c46b" textAnchor="middle">
     <text x={540} y={y} fontSize={118} direction="rtl">خواجہ غریب نوازؒ</text>
   </g>
@@ -48,7 +48,7 @@ const Dargah: React.FC<{ x: number; y: number; s?: number; lit?: number; t: numb
   </g>
 );
 /* clay oil lamp */
-const Diya: React.FC<{ x: number; y: number; s?: number; on: number; t: number; i: number }> = ({ x, y, s = 1, on, t, i }) => (
+export const Diya: React.FC<{ x: number; y: number; s?: number; on: number; t: number; i: number }> = ({ x, y, s = 1, on, t, i }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     {on > 0 && <Glow id={`dy${i}`} cx={10} cy={-46} r={110} c="#ffb547" o={0.45 * on} />}
     <path d="M -44 -18 Q 0 -8 50 -30 Q 40 16 0 18 Q -40 16 -44 -18 Z" fill="#b06a3a" />
@@ -57,7 +57,7 @@ const Diya: React.FC<{ x: number; y: number; s?: number; on: number; t: number; 
     <path d="M 38 -36 Q 30 -52 40 -68 Q 50 -52 38 -36 Z" fill="#fff3c4" opacity={on * flick(t, i + 2)} />
   </g>
 );
-const Ground: React.FC<{ y?: number; c?: string }> = ({ y = 1500, c = "#1b1520" }) => (<path d={`M 0 ${y + 30} Q 300 ${y - 40} 620 ${y + 10} T 1080 ${y - 10} L 1080 1920 L 0 1920 Z`} fill={c} />);
+export const Ground: React.FC<{ y?: number; c?: string }> = ({ y = 1500, c = "#1b1520" }) => (<path d={`M 0 ${y + 30} Q 300 ${y - 40} 620 ${y + 10} T 1080 ${y - 10} L 1080 1920 L 0 1920 Z`} fill={c} />);
 
 /* A 0-7.9 instrumental: a lone traveller walks at night with a lantern toward the far dome */
 const S_Road: React.FC<{ t: number; pulse: number }> = ({ t, pulse }) => {
