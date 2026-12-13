@@ -1,0 +1,42 @@
+{
+ "speed": {
+  "ur": 0.8
+ },
+ "ur": [
+  "دو نعمتیں ابھی آپ کے پاس ہیں… اور شاید آپ انہیں ضائع کر رہے ہیں!",
+  "<SAW> نے فرمایا:",
+  "دو نعمتیں ایسی ہیں، جن کے بارے میں بہت سے لوگ دھوکے میں رہتے ہیں: صحت، اور فارغ وقت۔",
+  "آج بدن چلتا ہے، کل شاید تھک جائے۔ آج وقت ہے، کل شاید مصروفیت گھیر لے۔",
+  "رجب آ چکا ہے، اور رمضان زیادہ دور نہیں۔ تیاری ابھی سے شروع کریں۔",
+  "صحت ہے، تو ایک نفل روزہ رکھیں، یا دو رکعت نماز پڑھیں۔",
+  "فرصت ہے، تو قرآن کا ایک صفحہ پڑھیں، یا کسی بزرگ کا کام کر دیں۔",
+  "آج آپ اپنا وقت کس نیکی میں لگائیں گے؟ کمنٹ میں لکھیں، اور کسی اپنے کو بھیجیں۔"
+ ],
+ "roman": [
+  "Do ne'matein abhi aap ke paas hain… aur shaayad aap inhein zaaya kar rahe hain!",
+  "<SAW> ne farmaya:",
+  "Do ne'matein aisi hain, jin ke baare mein bahut se log dhoke mein rehte hain: sehat, aur faarigh waqt.",
+  "Aaj badan chalta hai, kal shaayad thak jaaye. Aaj waqt hai, kal shaayad masroofiyat gher le.",
+  "Rajab aa chuka hai, aur Ramazan zyada door nahin. Tayyari abhi se shuru karein.",
+  "Sehat hai, to ek nafl roza rakhein, ya do rak'at namaz parhein.",
+  "Fursat hai, to Quran ka ek safha parhein, ya kisi buzurg ka kaam kar dein.",
+  "Aaj aap apna waqt kis neki mein lagaayenge? Comment mein likhein, aur kisi apne ko bhejein."
+ ],
+ "style": {
+  "ur": {
+   "0": "excited",
+   "1": "calm",
+   "2": "serious",
+   "3": "calm",
+   "4": "warm",
+   "5": "calm",
+   "6": "calm",
+   "7": "warm"
+  }
+ },
+ "line_speed": {
+  "ur": {
+   "2": 0.85
+  }
+ }
+}
