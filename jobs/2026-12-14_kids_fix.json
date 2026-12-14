@@ -1,0 +1,16 @@
+{
+ "en": [
+  "No answer? That's alright! Please don't feel sad. Just come back another time.",
+  "No answer? That's alright! Please don't feel sad. Just come back another time.",
+  "It works at home, too! Always knock, before you open a closed door.",
+  "It works at home, too! Always knock, before you open a closed door."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "calm",
+   "2": "warm",
+   "3": "warm"
+  }
+ }
+}
