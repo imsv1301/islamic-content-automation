@@ -70,17 +70,17 @@ const S_All: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* a brick (or half brick with a broken edge); origin = bottom centre */
-const Brick: React.FC<{ x: number; y: number; s?: number; half?: boolean }> = ({ x, y, s = 1, half }) => (
+export const Brick: React.FC<{ x: number; y: number; s?: number; half?: boolean }> = ({ x, y, s = 1, half }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     {half ? <path d="M -65 0 L -65 -100 L 58 -100 L 40 -76 L 66 -54 L 44 -30 L 62 0 Z" fill="#b5523b" stroke="#7c3324" strokeWidth={7} strokeLinejoin="round" />
       : <rect x={-130} y={-100} width={260} height={100} rx={10} fill="#b5523b" stroke="#7c3324" strokeWidth={7} />}
     {(half ? [-30] : [-70, 0, 70]).map((dx) => <rect key={dx} x={dx - 20} y={-70} width={40} height={40} rx={20} fill="#7c3324" />)}
   </g>
 );
-const Weight: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Weight: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}><circle cy={-118} r={24} fill="none" stroke="#4a4f5a" strokeWidth={14} /><path d="M -62 0 L -44 -100 L 44 -100 L 62 0 Z" fill="#6c7280" stroke="#4a4f5a" strokeWidth={6} /><text y={-32} textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize={40} fill="#fff">1 kg</text></g>
 );
-const Yard: React.FC<{ t: number }> = ({ t }) => (
+export const Yard: React.FC<{ t: number }> = ({ t }) => (
   <g>
     <defs><linearGradient id="yd29" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0b1026" /><stop offset="100%" stopColor="#33201a" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#yd29)" />
@@ -142,7 +142,7 @@ const S_Argue: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* a perfectly level scale: brick on one side, 1 kg + half brick on the other (does not give the answer away) */
-const Balance: React.FC<{ t: number; y: number; s: number }> = ({ t, y, s }) => {
+export const Balance: React.FC<{ t: number; y: number; s: number }> = ({ t, y, s }) => {
   const tilt = 1.2 * Math.sin(t * 2);
   return (
     <g transform={`translate(540 ${y}) scale(${s})`}>

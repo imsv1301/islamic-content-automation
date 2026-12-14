@@ -4,8 +4,8 @@
   "<SAW> said: if you ask to come in three times, and no one says yes, then go back.",
   "So first, knock gently, and say: Assalamu alaikum, may I come in?",
   "Wait a little. Then knock again. One... two... three!",
-  "No answer? That is okay. Don't be upset. Come back another time.",
-  "It works at home too! Knock before you open a closed door.",
+  "No answer? That's alright! Please don't feel sad. Just come back another time.",
+  "It works at home, too! Always knock, before you open a closed door.",
   "Can you knock politely today? Knock, knock... Assalamu alaikum!"
  ],
  "style": {
@@ -18,5 +18,10 @@
    "5": "warm",
    "6": "excited"
   }
+ },
+ "voice_run_id": 49205290309,
+ "voice_run_id_fix": {
+  "4": 49206235708,
+  "5": 49206235708
  }
 }

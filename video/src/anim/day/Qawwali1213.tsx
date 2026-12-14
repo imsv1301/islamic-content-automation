@@ -32,7 +32,7 @@ const GROUPS: G[] = [
 const CREDIT: Credit = { title: ["More", "Khawaja"], kalam: "QAWWALI · MANQABAT", artist: "USTAD NUSRAT FATEH ALI KHAN", rights: "AUDIO © ORIENTAL STAR AGENCIES · SHARED WITH CREDIT" };
 
 /* a tall plain wooden doorway in a sandstone wall; open = 0..1, warm light spills onto the ground (never behind a head) */
-const Door: React.FC<{ x: number; y: number; s?: number; open?: number; t: number; id: string }> = ({ x, y, s = 1, open = 0, t, id }) => (
+export const Door: React.FC<{ x: number; y: number; s?: number; open?: number; t: number; id: string }> = ({ x, y, s = 1, open = 0, t, id }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-330} y={-900} width={660} height={900} fill="#4a362c" />
     {Array.from({ length: 9 }, (_, r) => <line key={r} x1={-330} y1={-r * 100} x2={330} y2={-r * 100} stroke="#3a2a22" strokeWidth={5} />)}
@@ -48,7 +48,7 @@ const Door: React.FC<{ x: number; y: number; s?: number; open?: number; t: numbe
     {[-280, 280].map((dx, i) => <g key={dx} transform={`translate(${dx} -430)`}><Glow id={`${id}l${i}`} cx={0} cy={20} r={170} c="#ffb547" o={0.45} /><line x1={0} y1={-90} x2={0} y2={-30} stroke="#d9a93f" strokeWidth={6} /><path d="M -30 -30 L 30 -30 L 20 50 L -20 50 Z" fill="#8a5a2a" /><path d="M -18 -20 L 18 -20 L 12 40 L -12 40 Z" fill="#ffe2a0" opacity={flick(t, i + 4)} /></g>)}
   </g>
 );
-const Lantern: React.FC<{ x: number; y: number; t: number; id: string }> = ({ x, y, t, id }) => (
+export const Lantern: React.FC<{ x: number; y: number; t: number; id: string }> = ({ x, y, t, id }) => (
   <g transform={`translate(${x} ${y})`}><Glow id={id} cx={0} cy={30} r={230} c="#ffb547" o={0.4} /><line x1={0} y1={-30} x2={0} y2={0} stroke="#5a3b22" strokeWidth={6} /><path d="M -26 0 L 26 0 L 19 70 L -19 70 Z" fill="#8a5a2a" /><path d="M -15 9 L 15 9 L 11 61 L -11 61 Z" fill="#ffe2a0" opacity={flick(t, 3)} /></g>
 );
 /* A 0-11 night road: he walks with a lantern and calls "aaja"; on "Gharib Nawaz" the name appears high in the sky */

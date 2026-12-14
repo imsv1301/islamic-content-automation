@@ -5,22 +5,22 @@
  "ur": [
   "اسلام میں کون سا کام بہت بہتر ہے؟ جواب آپ کے دسترخوان پر ہے!",
   "ایک شخص نے <SAW> سے یہی سوال پوچھا۔",
-  "فرمایا: تم کھانا کھلاؤ، اور سلام کرو، اُسے بھی جسے تم پہچانتے ہو، اور اُسے بھی جسے نہیں پہچانتے۔",
+  "فرمایا: تم کھانا کِھلاؤ… اور سلام کرو، اُسے بھی جسے تم پہچانتے ہو، اور اُسے بھی جسے نہیں پہچانتے۔",
   "یعنی بھوکے کا پیٹ بھرو، اور ہر ایک کو سلامتی کی دعا دو۔",
-  "چھ رجب کو خواجہ غریب نواز رحمۃ اللہ علیہ کا عُرس ہے۔ اُن کے آستانے کا لنگر آج بھی مشہور ہے۔",
+  "رجب کی چھٹی تاریخ کو خواجہ غریب نواز، رحمتُ اللہ علیہ، کا عُرس ہے۔ اُن کے آستانے کا لَنگَر آج بھی مشہور ہے۔",
   "اُن کی یاد میں، اِس ہفتے کسی ایک ضرورت مند کو کھانا کھلائیں۔",
   "بڑی دعوت ضروری نہیں، ایک پلیٹ دال روٹی بھی بہت ہے۔",
-  "آپ کسے کھانا کھلائیں گے؟ کمنٹ میں لکھیں، اور کسی اپنے کو بھیجیں۔"
+  "آپ کسے کھانا کھلائیں گے؟ نیچے کَمِنٹ کریں، اور کسی اپنے کو بھیجیں۔"
  ],
  "roman": [
   "Islam mein kaun sa kaam bahut behtar hai? Jawab aap ke dastarkhwan par hai!",
   "Ek shakhs ne <SAW> se yahi sawal poocha.",
   "Farmaya: tum khana khilao, aur salam karo, use bhi jise tum pehchante ho, aur use bhi jise nahin pehchante.",
   "Yaani bhooke ka pet bharo, aur har ek ko salamti ki dua do.",
-  "Chhe Rajab ko Khwaja Gharib Nawaz Rahmatullahi Alaih ka Urs hai. Un ke aastane ka langar aaj bhi mashhoor hai.",
+  "Rajab ki chhati tareekh ko Khwaja Gharib Nawaz Rahmatullahi Alaih ka Urs hai. Un ke aastane ka langar aaj bhi mashhoor hai.",
   "Un ki yaad mein, is hafte kisi ek zarooratmand ko khana khilayein.",
   "Badi dawat zaroori nahin, ek plate daal roti bhi bahut hai.",
-  "Aap kise khana khilayenge? Comment mein likhein, aur kisi apne ko bhejein."
+  "Aap kise khana khilayenge? Neeche comment karein, aur kisi apne ko bhejein."
  ],
  "style": {
   "ur": {
@@ -38,5 +38,11 @@
   "ur": {
    "2": 0.85
   }
+ },
+ "voice_run_id": 49205242671,
+ "voice_run_id_fix": {
+  "2": 49206176239,
+  "7": 49206176239,
+  "4": 49209432914
  }
 }
