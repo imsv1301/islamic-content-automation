@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle29Solution_Riddle30.mp4",
+   "meta": "riddle.json",
+   "title": "Two kilos! 🧱 Riddle #29 Answer + Riddle #30: The ladder on the boat 🚤 #shorts",
+   "qa": {
+    "heard": " The last riddle one brick weighs one kilogram plus half a brick. So how much is the whole brick?  two kilograms  One kilo fills the other half of the brick  So half a brick is one kilo and a whole brick is two and now a brand new puzzle  Person one has a floating boat with a ladder tied to its side  Five steps are above the water  Then the tide comes in and the sea rises by the height of two steps  Person two says now only three steps are dry  Person three says no way. So how many steps are above the water now?  I meant your answer. The answer drops tomorrow at sunrise",
+    "script_match": 0.987,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent; first round failed because the ladder showed the answer, covered with a ? panel, re-checked)."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_KhanaKhilao_Salam.mp4",
+   "meta": "sadqah.json",
+   "title": "Islam mein behtar kaam kya hai? 🍽️ Khana khilao aur salam karo | Sahih al-Bukhari #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " اسلام میں کون سا کام بہت بہتر ہے جواب آپ کے دستر خوان پر ہے  ایک شخص نے ہمارے نبی محمد مصطفہ سل اللہ تعالی علیہ وعالیہی وسلم یہی سوال پوچھا  پرمایا تم کھانا کلاو اور سلام کرو اسے بھی جسے تم پہنچانتے ہو اور اسے بھی جسے نہیں پہنچانتے  یعنی بھوکے کا پیٹ بھرو اور ہر ایک کو سلامتی کی دواد رجب کی چھٹی تاریخ کو خواجہ غریب نواز رحمت اللہ علیہ کا عرص ہے  ان کے آستانے کا لنگر آج بھی مشہور ہے ان کی یاد میں اس ہفتے کسی ایک ضرورت مند کو کھانا کھلایں  بڑی داوات ضروری نہیں ایک پلیٹ دال روٹی بھی بہت ہے آپ کسے کھانا کھلایں گے نیچے کمنٹ کریں اور کسی اپنے کو بھیجے",
+    "script_match": 0.756,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:12"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent; first round failed on an advert in the Ajmer photo and unclear line 4; photo cropped, line re-voiced, re-checked with large-v3)."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_KnockFirst.mp4",
+   "meta": "kids.json",
+   "title": "Knock first! 🚪 Ask before you come in | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Knock knock. Do you just walk right in our prophet Muhammad a Mustafa?  Sallallahu Alaihe wa Alaihe wa Sallam said if you ask to come in three times and no one says yes  Then go back. So first knock gently and say Asalaamu Alaikum may I come in wait a little then knock again one two three  No answer. That's all right. Please don't feel sad. Just come back another time  It works at home to always knock before you open a closed door  Can you knock politely today knock knock Asalaamu Alaikum",
+    "script_match": 0.888,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:6245"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent)."
+   }
+  }
+ ],
+ "notes": [
+  "All earlier days are posted; nothing was waiting. Comments/DMs checked: replied to 4 riddle guesses on YouTube. That commenter (@SKYLIGHT_SKZOOAIRFRYER) adds Christian preaching lines; I answered only the riddle and hid nothing.",
+  "Hadith checked on sunnah.com today: Bukhari 12 (feed others, give salam) and Bukhari 6245 (ask permission three times).",
+  "New free Wikimedia photos used: Green Dome (CC0) and Ajmer Sharif (CC BY 4.0, credited in the description).",
+  "Hooks written by hand (the virality/hook skills are not installed). Mehfil-e-Sama posts separately."
+ ]
+}
