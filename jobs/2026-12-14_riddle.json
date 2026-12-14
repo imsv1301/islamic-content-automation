@@ -1,0 +1,26 @@
+{
+ "en": [
+  "The last riddle: one brick weighs one kilogram, plus half a brick. So how much is the whole brick?",
+  "Two kilograms!",
+  "One kilo fills the other half of the brick. So half a brick is one kilo, and a whole brick is two.",
+  "And now... a brand new puzzle!",
+  "Person one has a floating boat, with a ladder tied to its side. Five steps are above the water.",
+  "Then the tide comes in, and the sea rises by the height of two steps.",
+  "Person two says: now only three steps are dry! Person three says: no way!",
+  "So... how many steps are above the water now?",
+  "Comment your answer. The answer drops tomorrow, at sunrise."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "calm",
+   "3": "excited",
+   "4": "calm",
+   "5": "serious",
+   "6": "serious",
+   "7": "serious",
+   "8": "warm"
+  }
+ }
+}

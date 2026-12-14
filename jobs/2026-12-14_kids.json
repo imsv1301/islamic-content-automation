@@ -1,0 +1,22 @@
+{
+ "en": [
+  "Knock, knock! Do you just walk right in?",
+  "<SAW> said: if you ask to come in three times, and no one says yes, then go back.",
+  "So first, knock gently, and say: Assalamu alaikum, may I come in?",
+  "Wait a little. Then knock again. One... two... three!",
+  "No answer? That is okay. Don't be upset. Come back another time.",
+  "It works at home too! Knock before you open a closed door.",
+  "Can you knock politely today? Knock, knock... Assalamu alaikum!"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "calm",
+   "2": "warm",
+   "3": "excited",
+   "4": "calm",
+   "5": "warm",
+   "6": "excited"
+  }
+ }
+}
