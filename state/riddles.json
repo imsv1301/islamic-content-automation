@@ -200,12 +200,19 @@
    "title": "Builder's yard sign: one brick weighs one kilogram plus half a brick; Person 2 says 1.5 kg, Person 3 says no way; how much does one whole brick weigh? (vote options 1.5 kg / 2 kg / 3 kg)",
    "answer": "2 kg. The half brick is half of the brick's own weight, so the other half weighs 1 kg; the whole brick is 2 kg. 1.5 kg is the trap.",
    "posted": "2026-12-13 (uploaded https://youtu.be/6mchrHWQ-SU)",
+   "solved_in": "2026-12-14 (uploaded https://youtu.be/uERXo3nVuLU)"
+  },
+  {
+   "n": 30,
+   "title": "Harbour boat: a floating boat has a ladder tied to its side with five steps above the water; the tide raises the sea by the height of two steps; Person 2 says only three steps are dry, Person 3 says no way; how many steps are above the water now? (vote options 3 / 5 / 7 steps)",
+   "answer": "Five. The boat floats up with the tide, so the ladder rises with it. 'Three' is the trap.",
+   "posted": "2026-12-14 (uploaded https://youtu.be/uERXo3nVuLU)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 30,
+  "n": 31,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #29 solution first (2 kg: half a brick is half of the brick's weight, so the other half weighs 1 kg), then Riddle #30. Template: video/src/anim/day/RiddleAnim1213.tsx."
+  "note": "Next riddle video = Riddle #30 solution first (five steps: the boat floats up with the tide), then Riddle #31. Template: video/src/anim/day/RiddleAnim1214.tsx. After the twist, never show anything on screen that lets the viewer count the answer."
  }
 }
