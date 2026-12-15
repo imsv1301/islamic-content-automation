@@ -68,13 +68,13 @@ const S_Why: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 /* night harbour */
-const Sea: React.FC<{ t: number; level: number }> = ({ t, level }) => (
+export const Sea: React.FC<{ t: number; level: number }> = ({ t, level }) => (
   <g>
     <path d={`M -20 ${level} ${Array.from({ length: 12 }, (_, i) => `Q ${i * 100 + 50 - 20} ${level + 14 * Math.sin(t * 2.4 + i)} ${(i + 1) * 100 - 20} ${level}`).join(" ")} L 1120 1940 L -20 1940 Z`} fill="#14456b" opacity={0.95} />
     {Array.from({ length: 14 }, (_, i) => { const r = rn(i + 41), x = (r() * W + t * 40) % W, y = level + 60 + r() * 500; return <path key={i} d={`M ${x} ${y} q 30 -12 60 0`} stroke="#8fc7f2" strokeWidth={5} fill="none" opacity={0.45} />; })}
   </g>
 );
-const Harbour: React.FC<{ t: number }> = ({ t }) => (
+export const Harbour: React.FC<{ t: number }> = ({ t }) => (
   <g>
     <defs><linearGradient id="hb30" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#0b1026" /><stop offset="100%" stopColor="#2a2a55" /></linearGradient></defs>
     <rect width={W} height={H} fill="url(#hb30)" />
@@ -85,7 +85,7 @@ const Harbour: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 /* the floating boat with its ladder; waterline sits at y = 0; five rungs above it, two under it */
-const Boat: React.FC<{ t: number; x: number; y: number; s?: number; lit?: number; person?: React.ReactNode; covered?: boolean }> = ({ t, x, y, s = 1, lit = 0, person, covered }) => (
+export const Boat: React.FC<{ t: number; x: number; y: number; s?: number; lit?: number; person?: React.ReactNode; covered?: boolean }> = ({ t, x, y, s = 1, lit = 0, person, covered }) => (
   <g transform={`translate(${x} ${y + 8 * Math.sin(t * 1.8)}) scale(${s}) rotate(${0.8 * Math.sin(t * 1.3)})`}>
     {person}
     <path d="M -420 -330 L 420 -330 Q 390 -40 260 90 L -260 90 Q -390 -40 -420 -330 Z" fill="#8a4b2a" stroke="#5a2c16" strokeWidth={12} />
