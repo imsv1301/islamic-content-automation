@@ -8,7 +8,7 @@ PROBE="${2:-}"   # a file (relative to DIR) to check through the tunnel; default
 python3 -m http.server 8088 --directory "$DIR" >/tmp/http.log 2>&1 &
 for i in 1 2 3; do curl -fsSL -o /tmp/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 && chmod +x /tmp/cloudflared && /tmp/cloudflared --version && break; sleep 5; done
 BASE=""
-for attempt in 1 2 3 4 5 6 7 8; do
+for attempt in 1 2 3 4 5; do  # capped so a rate-limited tunnel cannot eat the job timeout (15 Dec 2026)
   : > /tmp/cf.log
   nohup /tmp/cloudflared tunnel --no-autoupdate --url http://localhost:8088 >/tmp/cf.log 2>&1 &
   CFPID=$!
