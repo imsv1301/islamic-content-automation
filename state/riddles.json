@@ -207,12 +207,19 @@
    "title": "Harbour boat: a floating boat has a ladder tied to its side with five steps above the water; the tide raises the sea by the height of two steps; Person 2 says only three steps are dry, Person 3 says no way; how many steps are above the water now? (vote options 3 / 5 / 7 steps)",
    "answer": "Five. The boat floats up with the tide, so the ladder rises with it. 'Three' is the trap.",
    "posted": "2026-12-14 (uploaded https://youtu.be/uERXo3nVuLU)",
+   "solved_in": "2026-12-15 (uploaded https://youtu.be/PofaLW0uli0)"
+  },
+  {
+   "n": 31,
+   "title": "Old photo in the attic: Person 1 says 'I have no brothers and no sisters, but the father of the man in this photo is the son of my own father'; Person 2 says it's you, Person 3 says no way; who is in the photo? (vote options: Person 1 himself / his son / his father)",
+   "answer": "His son. With no brothers or sisters, 'the son of my own father' is Person 1 himself, so the man in the photo has Person 1 as his father. 'Person 1 himself' is the trap.",
+   "posted": "2026-12-15 (uploaded https://youtu.be/PofaLW0uli0)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 31,
+  "n": 32,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #30 solution first (five steps: the boat floats up with the tide), then Riddle #31. Template: video/src/anim/day/RiddleAnim1214.tsx. After the twist, never show anything on screen that lets the viewer count the answer."
+  "note": "Next riddle video = Riddle #31 solution first (his son: Person 1 has no siblings, so 'my father's son' is Person 1 himself), then Riddle #32. Template: video/src/anim/day/RiddleAnim1215.tsx. After the twist, never show anything on screen that lets the viewer count or see the answer."
  }
 }
