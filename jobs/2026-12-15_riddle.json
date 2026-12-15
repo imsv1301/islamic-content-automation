@@ -1,0 +1,31 @@
+{
+ "en": [
+  "The last riddle: a boat has five ladder steps above the water. Then the sea rises by two steps. How many steps are still above the water?",
+  "All five!",
+  "The boat floats. So when the sea goes up, the boat goes up too... and the ladder rides along with it.",
+  "And now... a brand new puzzle!",
+  "Person one is looking at an old photo, and says: I have no brothers, and no sisters.",
+  "But the father of the man in this photo... is my father's son.",
+  "Person two says: it's you in the photo! Person three says: no way!",
+  "So... who is in the photo?",
+  "Comment your answer. The answer drops tomorrow, at sunrise."
+ ],
+ "style": {
+  "en": {
+   "0": "calm",
+   "1": "excited",
+   "2": "calm",
+   "3": "excited",
+   "4": "calm",
+   "5": "serious",
+   "6": "excited",
+   "7": "serious",
+   "8": "warm"
+  }
+ },
+ "line_speed": {
+  "en": {
+   "5": 0.88
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "speed": {
+  "ur": 0.8
+ },
+ "ur": [
+  "ایک ایسی نیکی، جس کا اجر اللہ کی راہ میں جہاد کرنے والے جیسا بتایا گیا!",
+  "<SAW> نے فرمایا:",
+  "بیوہ اور مِسکین کے لیے دوڑ دھوپ کرنے والا، اللہ کی راہ میں جہاد کرنے والے کی طرح ہے۔",
+  "راوی کا گمان ہے کہ یہ بھی فرمایا: اُس نمازی کی طرح جو تھکتا نہیں، اور اُس روزہ دار کی طرح جو ناغہ نہیں کرتا۔",
+  "چھ رجب کو خواجہ غریب نواز، رحمتُ اللہ علیہ، کا عُرس ہے۔ غریب نواز، یعنی غریبوں پر مہربانی کرنے والے۔",
+  "تو آج کسی بیوہ یا مِسکین کا ایک کام اپنے ذِمّے لیں: راشن، دوا، یا کوئی بِل۔",
+  "اور یہ مدد خاموشی سے کریں، تاکہ اُن کی عِزّت سلامت رہے۔",
+  "آپ کے محلّے میں کِسے مدد کی ضرورت ہے؟ یہ ویڈیو کسی اپنے کو بھیجیں۔"
+ ],
+ "roman": [
+  "Ek aisi neki, jis ka ajr Allah ki raah mein jihad karne wale jaisa bataya gaya!",
+  "<SAW> ne farmaya:",
+  "Bewa aur miskeen ke liye daur dhoop karne wala, Allah ki raah mein jihad karne wale ki tarah hai.",
+  "Raavi ka gumaan hai ke yeh bhi farmaya: us namazi ki tarah jo thakta nahin, aur us rozadaar ki tarah jo nagha nahin karta.",
+  "Chhe Rajab ko Khwaja Gharib Nawaz Rahmatullahi Alaih ka Urs hai. Gharib Nawaz, yaani ghareebon par meharbani karne wale.",
+  "To aaj kisi bewa ya miskeen ka ek kaam apne zimme lein: rashan, dawa, ya koi bill.",
+  "Aur yeh madad khamoshi se karein, taake un ki izzat salamat rahe.",
+  "Aap ke mohalle mein kise madad ki zaroorat hai? Yeh video kisi apne ko bhejein."
+ ],
+ "style": {
+  "ur": {
+   "0": "excited",
+   "1": "calm",
+   "2": "serious",
+   "3": "calm",
+   "4": "warm",
+   "5": "warm",
+   "6": "calm",
+   "7": "warm"
+  }
+ },
+ "line_speed": {
+  "ur": {
+   "2": 0.85
+  }
+ }
+}
