@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle30Solution_Riddle31.mp4",
+   "meta": "riddle.json",
+   "title": "All five! 🚤 Riddle #30 Answer + Riddle #31: Who is in the photo? 🖼️ #shorts",
+   "qa": {
+    "heard": " The last riddle. A boat has five ladder steps above the water. Then the sea rises by two steps.  How many steps are still above the water?  All five.  The boat floats. So when the sea goes up, the boat goes up too. And the ladder rides along with it.  And now a brand new puzzle.  Person one is looking at an old photo and says, I have no brothers and no sisters.  But the father of the man in this photo is the son of my own father. Person two says,  it's you in the photo. Person three says, no way.  So who is in the photo? Comment your answer.  The answer drops tomorrow at sunrise.",
+    "script_match": 1.0,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent)."
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_BewaMiskeen.mp4",
+   "meta": "sadqah.json",
+   "title": "Bewa aur miskeen ki madad 🤲 Ajr jihad karne wale jaisa | Sahih al-Bukhari #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " ایک ایسی نیکی جس کا اجر اللہ کی راہ میں یعاد کرنے والے جیسا بتایا گیا۔  حمارِ نبی محمدِ مصطفہ صل اللہ تعالی علیہ وعالیہ وسلم نے فرمایا  بیوہ اور نسین کے لیے دور دوب کرنے والا اللہ کی راہ میں یعاد کرنے والے کی طرح ہے۔  راویج کا بمان ہے کہ یہ بھی فرمایا۔  اس نمازی کی طرح جو تکتا نہیں اور اس روضہ دار کی طرح جو ناغہ نہیں کرتا۔  چیر جب کو خواجہ غریب نواز رحمت اللہ علیہ کا عرص ہے  غریب نواز یعنی غریبوں پر مہربانی کرنے والے۔  تو آج کسی بیوہ یا مسکین کا ایک کام اپنے زمیل ہیں  راشل ہو، دوا ہو یا بجلی کا بل اور یہ مدد خاموشی سے کریں  لاکہ ان کی حزت سلامت رہے۔  آپ کے محلِ نقون ہے جسے مدد چاہیے یہ ویڈیو کسی اپنے کو بھیجے۔",
+    "script_match": 0.746,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:6007",
+     "https://sunnah.com/muslim:2982"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent). Overlap of two men it noted was fixed and re-checked."
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_NoSecretWhispers.mp4",
+   "meta": "kids.json",
+   "title": "No secret whispers! 🤫 Don't leave a friend out | Islam for Kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Three friends are playing then two of them start to whisper. How does the third one feel?  Our Prophet Muhammad Mustafa  sallallahu alaihi wa alaihi wa sallam said when you are three two of you should not  whisper and leave the third one out until you are with other people because it  would make him sad look he's thinking are they talking about me but what can  we do pick out loud so everyone can hear you can also say come here play  with us too if someone get left out today go and bring them in you can do it",
+    "script_match": 0.907,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "hadith_urls": [
+     "https://sunnah.com/bukhari:6290"
+    ],
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent)."
+   }
+  }
+ ],
+ "notes": [
+  "All earlier days are posted; nothing was waiting. Comments/DMs checked: nothing needed a reply. No copyright notice seen.",
+  "Hadith opened on sunnah.com today: Bukhari 6007, Muslim 2982 (widow and poor person) and Bukhari 6290 (no private whispering among three).",
+  "Judgement call: 6 Rajab is the Urs of Khwaja Gharib Nawaz, so the naat slot is a manqabat for him (Bari Door Se Aaey Hain) with real Ajmer Sharif footage, plus Masjid an-Nabawi where the Prophet is addressed. It may be modern kalam; as on earlier days only clearly heard words are shown big. Qawwali: Man Kunto Maula (hadith Tirmidhi 3713, checked). The reviewer first failed the naat reel (advert in one photo, caption over the wrong mosque); fixed and passed.",
+  "Photos: Wikimedia Commons (credited in descriptions). Hooks written by hand (the virality/hook skills are not installed). Mehfil-e-Sama posts separately."
+ ]
+}
