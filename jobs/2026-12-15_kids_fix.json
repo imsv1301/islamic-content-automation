@@ -1,0 +1,14 @@
+{
+ "en": [
+  "Three friends are playing. Then two of them start to whisper... How does the third one feel?",
+  "You can also say: come here! Play with us too!",
+  "Did someone get left out today? Go and bring them in. You can do it!"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "warm",
+   "2": "excited"
+  }
+ }
+}
