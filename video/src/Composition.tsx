@@ -3,6 +3,8 @@ import { Qawwali1213, MORE_DUR } from "./anim/day/Qawwali1213";
 import { RiddleAnim1213, RIDDLE1213_DUR } from "./anim/day/RiddleAnim1213";
 import { SadqahAnim1213, SADQAH1213_DUR } from "./anim/day/SadqahAnim1213";
 import { KidsAnim1213, KIDS1213_DUR } from "./anim/day/KidsAnim1213";
+import { Naat1216, NAAT1216_DUR } from "./anim/day/Naat1216";
+import { Qawwali1216, JAWAB_DUR } from "./anim/day/Qawwali1216";
 import { RiddleAnim1216, RIDDLE1216_DUR } from "./anim/day/RiddleAnim1216";
 import { SadqahAnim1216, SADQAH1216_DUR } from "./anim/day/SadqahAnim1216";
 import { KidsAnim1216, KIDS1216_DUR } from "./anim/day/KidsAnim1216";
@@ -188,6 +190,8 @@ export const MyComposition = () => {
       <Composition id="RiddleAnim1214" component={RiddleAnim1214} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1214_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SadqahAnim1214" component={SadqahAnim1214} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1214_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="KidsAnim1214" component={KidsAnim1214} defaultProps={{ withAudio: true }} durationInFrames={Math.round(KIDS1214_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Naat1216" component={Naat1216} defaultProps={{ withAudio: false }} durationInFrames={Math.round(NAAT1216_DUR * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Qawwali1216" component={Qawwali1216} defaultProps={{ withAudio: false }} durationInFrames={Math.round(JAWAB_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="RiddleAnim1216" component={RiddleAnim1216} defaultProps={{ withAudio: true }} durationInFrames={Math.round(RIDDLE1216_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="SadqahAnim1216" component={SadqahAnim1216} defaultProps={{ withAudio: true }} durationInFrames={Math.round(SADQAH1216_DUR * 30)} fps={30} width={1080} height={1920} />
     <Composition id="KidsAnim1216" component={KidsAnim1216} defaultProps={{ withAudio: true }} durationInFrames={Math.round(KIDS1216_DUR * 30)} fps={30} width={1080} height={1920} />
