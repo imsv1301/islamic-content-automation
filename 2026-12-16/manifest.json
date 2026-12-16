@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "label": "riddle",
+   "video": "SolveBySunrise_Riddle31Solution_Riddle32.mp4",
+   "meta": "riddle.json",
+   "title": "Take 5 from 25... how many times? 🤔 Riddle #32 + Riddle #31 Answer #shorts",
+   "qa": {
+    "heard": " The last riddle the man in the photo person one has no brothers and no sisters  The father of that man is the son of person one's own father. So who is he is person one's son?  No brothers. So the son of my own father is me. I am his father and he is my son  And now here is a brand-new puzzle  Person one writes the number 25 on a board then asks how many times can you take the number five away from 25?  Person two says five times person three says no way  So how many times comment your answer the answer drops tomorrow at sunrise",
+    "script_match": 0.969,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent). Its kids end-frame note (arms up, mouths uncovered) was fixed and re-rendered.",
+    "hadith_urls": []
+   }
+  },
+  {
+   "label": "sadqah",
+   "video": "OneMoreSadqah_MushkilMadad.mp4",
+   "meta": "sadqah.json",
+   "title": "Allah aap ki madad mein kab tak? 🤲 Ek kaam karein | Sahih Muslim #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " کیا آپ چاہتے ہیں کہ اللہ آپ کی مدت کرتا رہے؟  تو یہ کام کریں  ہمارے نبی محمد مصطفہ سل اللہ تعالی علیہ وعایلی ہی وصل  دے فرمایا  جو کسی مومن کی دنیا کی ایک مشکل دور کرے  اللہ قامت کے دن کی مشکلوں میں سے اس کی ایک مشکل دور کرے گا  اور اللہ بندے کی مدد میں رہتا ہے  جب تک بندہ اپنے بھائی کی مدد میں رہتا ہے  آج رجب کی چھٹی تاریخ ہے  خواجہ وریب نواز رحمت اللہ علیہ کا عرص  تو آج کسی ایک کی پریشانی حل کی کریں  کسی کا قرز ہو  کسی کا سفر یا کسی مریز کی دوہ  بڑی مدد نہ ہو سکے  تو اس کی بات ہی توجہ سے سنلیں  آج آپ کسی مدد کریں گے  یہ ویڈیو کسی اپنے کو بھیجے",
+    "script_match": 0.803,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent). Its kids end-frame note (arms up, mouths uncovered) was fixed and re-rendered.",
+    "hadith_urls": [
+     "https://sunnah.com/muslim:2699a"
+    ]
+   }
+  },
+  {
+   "label": "kids",
+   "video": "IslamForLittleOnes_Yawning.mp4",
+   "meta": "kids.json",
+   "title": "Big yawn coming! 🥱 What should you do? | Islamic manners for kids #shorts",
+   "qa": {
+    "salutation": "Sahil's recorded clip spliced via <SAW> (fixed audio; whisper cannot confirm 'Wa Aalihi')",
+    "heard": " Uh oh, here comes a great big yawn, what should you do?  Our Prophet Muhammad Mustafa,  sallallahu ta'ala alaihi wa a'ala alihi wa sallam,  said, when one of you yawns, hold your hand over your mouth.  Because shaytan gets in.  So first try to hold the yawn back.  And if it still comes, cover your mouth with your hand.  No loud noises and no big open mouth.  Next time you yawn, what will you do?  Show me, hand up mouth covered, well done.",
+    "script_match": 0.91,
+    "auto": {
+     "passed": true,
+     "issues": []
+    },
+    "authentic": true,
+    "second_check": true,
+    "second_check_notes": "PASS (independent subagent). Its kids end-frame note (arms up, mouths uncovered) was fixed and re-rendered.",
+    "hadith_urls": [
+     "https://sunnah.com/muslim:2995a"
+    ]
+   }
+  }
+ ],
+ "notes": [
+  "All earlier days are posted; nothing was waiting. No copyright notice seen.",
+  "Comments: one heart comment on the naat account gets a thank-you reply. A promo DM to the kids account asking us to follow was left unanswered.",
+  "Hadith opened on sunnah.com today: Muslim 2699 (helping a believer) and Muslim 2995 (yawning).",
+  "Judgement calls: 6 Rajab, Urs of Khwaja Gharib Nawaz. Photos from Wikimedia Commons (credited). Hooks written by hand (the virality/hook skills are not installed). Mehfil-e-Sama posts separately."
+ ]
+}
