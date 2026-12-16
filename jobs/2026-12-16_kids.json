@@ -1,0 +1,12 @@
+{
+ "en": [
+  "Uh oh... here comes a great big yawn! What should you do?",
+  "<SAW> said: when one of you yawns, hold your hand over your mouth,",
+  "because Shaytan gets in.",
+  "So first, try to hold the yawn back.",
+  "And if it still comes... cover your mouth with your hand!",
+  "No loud noises, and no big open mouth.",
+  "Next time you yawn, what will you do? Show me! Hand up, mouth covered. Well done!"
+ ],
+ "style": {"en": {"0": "excited", "1": "calm", "2": "serious", "3": "calm", "4": "excited", "5": "warm", "6": "excited"}}
+}

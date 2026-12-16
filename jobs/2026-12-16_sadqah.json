@@ -1,0 +1,25 @@
+{
+ "speed": {"ur": 0.8},
+ "ur": [
+  "کیا آپ چاہتے ہیں کہ اللہ آپ کی مدد کرتا رہے؟ تو یہ ایک کام کریں!",
+  "<SAW> نے فرمایا:",
+  "جو کسی مومن کی دنیا کی ایک مشکل دور کرے، اللہ قیامت کے دن کی مشکلوں میں سے اُس کی ایک مشکل دور کرے گا۔",
+  "اور اللہ بندے کی مدد میں رہتا ہے، جب تک بندہ اپنے بھائی کی مدد میں رہتا ہے۔",
+  "آج چھ رجب ہے، خواجہ غریب نواز، رحمتُ اللہ علیہ، کا عُرس۔",
+  "تو آج کسی ایک کی پریشانی ہلکی کریں: کسی کا قرض ہو، کسی کا سفر، یا کسی مریض کی دوا۔",
+  "بڑی مدد نہ ہو سکے، تو اُس کی بات ہی توجہ سے سُن لیں۔",
+  "آج آپ کس کی مدد کریں گے؟ یہ ویڈیو کسی اپنے کو بھیجیں۔"
+ ],
+ "roman": [
+  "Kya aap chahte hain ke Allah aap ki madad karta rahe? To yeh ek kaam karein!",
+  "<SAW> ne farmaya:",
+  "Jo kisi momin ki dunya ki ek mushkil door kare, Allah qayamat ke din ki mushkilon mein se us ki ek mushkil door karega.",
+  "Aur Allah bande ki madad mein rehta hai, jab tak banda apne bhai ki madad mein rehta hai.",
+  "Aaj chhe Rajab hai, Khwaja Gharib Nawaz Rahmatullahi Alaih ka Urs.",
+  "To aaj kisi ek ki pareshani halki karein: kisi ka qarz ho, kisi ka safar, ya kisi mareez ki dawa.",
+  "Bari madad na ho sake, to us ki baat hi tawajjuh se sun lein.",
+  "Aaj aap kis ki madad karenge? Yeh video kisi apne ko bhejein."
+ ],
+ "style": {"ur": {"0": "excited", "1": "calm", "2": "serious", "3": "warm", "4": "warm", "5": "warm", "6": "calm", "7": "warm"}},
+ "line_speed": {"ur": {"2": 0.85, "3": 0.85}}
+}
