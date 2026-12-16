@@ -1,0 +1,20 @@
+{
+ "en": [
+  "And now, here is a brand new puzzle!",
+  "Then asks: how many times can you take the number five away from twenty five?",
+  "Then asks: how many times can you take the number five away from twenty five?"
+ ],
+ "style": {
+  "en": {
+   "0": "excited",
+   "1": "serious",
+   "2": "calm"
+  }
+ },
+ "line_speed": {
+  "en": {
+   "1": 0.9,
+   "2": 0.9
+  }
+ }
+}
