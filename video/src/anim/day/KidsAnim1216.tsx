@@ -14,8 +14,22 @@ const TL = timing as unknown as Timing;
 const { L, wt } = mkT(TL);
 export const KIDS1216_DUR = TL.total;
 const FONT = "'Baloo 2', 'Montserrat', sans-serif";
-/* right arm that brings the hand over the mouth */
-const COVER: [number, number] = [64, 133];
+/* the hand drawn over the face (the rig draws arms behind the head): sleeve rising from the side, fingers across the mouth */
+const CoverHand: React.FC<{ x: number; y?: number; s: number; p: number; look?: Look }> = ({ x, y = 1800, s, p, look = KID }) => p <= 0.02 ? null : (() => {
+  const skin = look.skin?.[1] ?? "#c48d66", line = look.skin?.[2] ?? "#a06d4b";
+  const hx = interp(p, [0, 1], [190, 18]), hy = interp(p, [0, 1], [-330, -566]);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <path d={`M 150 -440 L ${hx + 62} ${hy + 14}`} stroke={look.topD ?? "#21867a"} strokeWidth={66} strokeLinecap="round" />
+      <path d={`M 150 -440 L ${hx + 66} ${hy + 16}`} stroke={look.top ?? "#2a9d8f"} strokeWidth={52} strokeLinecap="round" />
+      <g transform={`translate(${hx} ${hy}) rotate(8)`}>
+        <rect x={-26} y={-34} width={92} height={68} rx={28} fill={skin} />
+        {[-32, -13, 6, 25].map((yy, i) => <rect key={yy} x={-78 + (i === 3 ? 12 : 0)} y={yy} width={74} height={18} rx={9} fill={skin} stroke={line} strokeWidth={2.5} />)}
+        <rect x={6} y={-54} width={22} height={50} rx={11} fill={skin} stroke={line} strokeWidth={2.5} transform="rotate(-38 17 -30)" />
+      </g>
+    </g>
+  );
+})();
 
 const Bedroom: React.FC<{ t: number }> = ({ t }) => (
   <g>
@@ -37,8 +51,9 @@ const C: React.FC<K> = ({ uid, look, x, y = 1800, s = 0.9, t, smile = 0.8, brow 
 /* a kid yawning: eyes shut, head back, mouth wide (a big oval drawn over the rig's mouth) */
 const Yawner: React.FC<{ uid: string; x: number; y?: number; s?: number; t: number; y01: number; cover?: number; look?: Look }> = ({ uid, x, y = 1800, s = 0.95, t, y01, cover = 0, look = KID }) => (
   <g>
-    <C uid={uid} look={look} x={x} y={y} s={s} t={t} closed={y01} brow={0.8 * y01} smile={0.8 - 0.8 * y01} tilt={-6 * y01} nod={-8 * y01} r={[interp(cover, [0, 1], [-6, COVER[0]]), interp(cover, [0, 1], [8, COVER[1]])]} l={y01 > 0.3 && cover < 0.5 ? [-60 * y01, -20] : [-6, 8]} />
+    <C uid={uid} look={look} x={x} y={y} s={s} t={t} closed={y01} brow={0.8 * y01} smile={0.8 - 0.8 * y01} tilt={-6 * y01} nod={-8 * y01} l={y01 > 0.3 && cover < 0.5 ? [-60 * y01, -20] : [-6, 8]} />
     {cover < 0.6 && y01 > 0.05 && <g transform={`translate(${x} ${y}) scale(${s}) translate(0 ${-640 - 8 * y01}) rotate(${-6 * y01}) scale(1.3)`}><ellipse cx={0} cy={58} rx={12 + 14 * y01} ry={6 + 26 * y01} fill="#3a1a12" /><ellipse cx={0} cy={58 + 18 * y01} rx={10 * y01} ry={6 * y01} fill="#e2566a" /></g>}
+    <CoverHand x={x} y={y} s={s} p={cover} look={look} />
   </g>
 );
 const YawnWord: React.FC<{ x: number; y: number; t: number; at: number }> = ({ x, y, t, at }) => (
@@ -80,10 +95,11 @@ const S_Why: React.FC<{ t: number }> = ({ t }) => {
   return (
     <g>
       <Bedroom t={t} />
-      <C uid="w16k" look={KID} x={540} s={1.05} t={t} smile={0.3} brow={-0.4} r={COVER} />
+      <C uid="w16k" look={KID} x={540} s={1.05} t={t} smile={0.3} brow={-0.4} />
+      <CoverHand x={540} s={1.05} p={1} />
       <Bubble x={540} y={540} s={pop(t, sh - 0.5)} txt="BECAUSE SHAYTAN GETS IN" w={920} c="#7b61ff" fs={52} />
-      <g transform={`translate(540 750) scale(${pop(t, gin - 0.1)})`}><circle r={110} fill="#fff" stroke="#e5383b" strokeWidth={14} /><rect x={-46} y={-8} width={92} height={70} rx={14} fill="#e5383b" /><path d="M -28 -8 V -34 A 28 28 0 0 1 28 -34 V -8" stroke="#e5383b" strokeWidth={14} fill="none" /></g>
-      <Bubble x={540} y={910} s={pop(t, gin + 0.2)} txt="NO ENTRY!" w={440} c="#e5383b" />
+      <g transform={`translate(540 700) scale(${pop(t, gin - 0.1)})`}><circle r={110} fill="#fff" stroke="#e5383b" strokeWidth={14} /><rect x={-46} y={-8} width={92} height={70} rx={14} fill="#e5383b" /><path d="M -28 -8 V -34 A 28 28 0 0 1 28 -34 V -8" stroke="#e5383b" strokeWidth={14} fill="none" /></g>
+      <Bubble x={540} y={850} s={pop(t, gin + 0.2)} txt="NO ENTRY!" w={440} c="#e5383b" />
     </g>
   );
 };
@@ -142,12 +158,14 @@ const S_Turn: React.FC<{ t: number }> = ({ t }) => {
   const nx = wt(6, "next"), sm = wt(6, "show"), hu = wt(6, "hand"), cv = wt(6, "covered"), wd = wt(6, "well");
   const cov = k(t, hu - 0.1, hu + 0.3) * (1 - k(t, wd - 0.1, wd + 0.3));
   const wave = Math.sin(t * 8) * 18, all = t > wd;
-  const arm = (): [number, number] => all ? [-150, -30 + wave] : [interp(cov, [0, 1], [-6, COVER[0]]), interp(cov, [0, 1], [8, COVER[1]])];
+  const arm = (): [number, number] => all ? [-150, -30 + wave] : [-6, 8];
   return (
     <g>
       <Bedroom t={t} />
       <C uid="z16k" look={KID} x={310} s={0.82} t={t} smile={1} r={arm()} />
       <C uid="z16s" look={SIS} x={780} s={0.82} t={t} smile={1} r={arm()} />
+      <CoverHand x={310} s={0.82} p={cov} />
+      <CoverHand x={780} s={0.82} p={cov} look={SIS} />
       <Bubble x={540} y={520} s={pop(t, nx - 0.1)} txt="NEXT TIME YOU YAWN..." w={860} c="#7b61ff" />
       <Bubble x={540} y={680} s={pop(t, sm - 0.1)} txt="SHOW ME! ✋" w={520} c="#ff7a00" />
       <Bubble x={540} y={840} s={pop(t, cv - 0.1)} txt="MOUTH COVERED!" w={660} c="#2a9d8f" />

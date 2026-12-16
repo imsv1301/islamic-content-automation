@@ -57,8 +57,8 @@ const S_Lift: React.FC<{ t: number }> = ({ t }) => {
         <g transform="translate(700 1850) scale(0.72)"><Seeker uid="y16b" t={t} look={YNG} blink={blinkAt(t, 2)} smile={0.05 + 0.9 * lift} brow={lift > 0.5 ? 0.3 : -0.8} tilt={8 * (1 - lift)} nod={14 * (1 - lift)} rArm={[-30, 100]} lArm={[-30, 100]} gazeX={-0.6 * lift} /></g>
         <g transform={`translate(${interp(come, [0, 1], [80, 340])} ${1850 - (come > 0 && come < 1 ? 16 * Math.abs(Math.sin(t * 8)) : 0)}) scale(0.72)`}><Seeker uid="m16b" t={t} look={MAN} blink={blinkAt(t, 3)} smile={1} gazeX={0.8} rArm={lift > 0 ? [interp(lift, [0, 1], [-40, -110]), 30] : [-6, 8]} lArm={[-6, 8]} /></g>
         <Load x={interp(lift, [0, 1], [700, 560])} y={ly} />
-        <Txt x={540} y={380} s={pop(t, mo - 0.3)} txt="EK MOMIN KI" w={520} />
-        <Txt x={540} y={530} s={pop(t, dr - 0.2)} txt="EK MUSHKIL DOOR" w={680} c="#8fe0b0" />
+        <Txt x={540} y={520} s={pop(t, mo - 0.3)} txt="EK MOMIN KI" w={520} />
+        <Txt x={540} y={660} s={pop(t, dr - 0.2)} txt="EK MUSHKIL DOOR" w={680} c="#8fe0b0" />
         <Sparkles t={t} at={dr + 0.5} cx={560} cy={850} n={16} c={GOLD} />
       </g>
     );
@@ -185,7 +185,7 @@ export const SadqahAnim1216: React.FC<{ withAudio?: boolean }> = ({ withAudio = 
       </div>
       <Card font={FONT} t={t} a={L(1).start + 0.3} b={b(1)} top={260} bg="rgba(20,12,24,0.9)" fg="#fff" border={`4px solid ${GOLD}`} size={38}>Abu Huraira (Radi Allahu Anhu)</Card>
       <Card font={FONT} t={t} a={L(1).start + 0.7} b={b(1)} top={420} bg={GOLD} fg="#1d1420" size={44}>Sahih Muslim 2699</Card>
-      <ArCard t={t} a={L(2).start + 0.15} b={wt(2, "allah") - 0.3} top={1180} fs={44} ar="مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا" ro={"\"Jo kisi momin ki dunya ki ek mushkil door kare...\""} ref_="SAHIH MUSLIM 2699" />
+      <ArCard t={t} a={L(2).start + 0.15} b={wt(2, "allah") - 0.3} top={190} fs={44} ar="مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا" ro={"\"Jo kisi momin ki dunya ki ek mushkil door kare...\""} ref_="SAHIH MUSLIM 2699" />
       <ArCard t={t} a={L(3).start + 0.15} b={b(3) - 0.2} top={180} fs={42} ar="وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ" ro={"\"Allah bande ki madad mein rehta hai, jab tak banda apne bhai ki madad mein rehta hai.\""} ref_="SAHIH MUSLIM 2699" />
       <Card font={FONT} t={t} a={L(4).start + 0.3} b={b(4) - 0.1} top={260} bg={GOLD} fg="#1d1420" size={48}>6 Rajab · Urs Mubarak</Card>
       <Card font={FONT} t={t} a={L(4).start + 0.8} b={b(4) - 0.1} top={1330} bg="rgba(20,12,24,0.9)" fg="#fff" border={`4px solid ${GOLD}`} size={38}>Khwaja Gharib Nawaz (Rahmatullahi Alaih)<br />Ajmer Sharif</Card>
