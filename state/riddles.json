@@ -214,12 +214,19 @@
    "title": "Old photo in the attic: Person 1 says 'I have no brothers and no sisters, but the father of the man in this photo is the son of my own father'; Person 2 says it's you, Person 3 says no way; who is in the photo? (vote options: Person 1 himself / his son / his father)",
    "answer": "His son. With no brothers or sisters, 'the son of my own father' is Person 1 himself, so the man in the photo has Person 1 as his father. 'Person 1 himself' is the trap.",
    "posted": "2026-12-15 (uploaded https://youtu.be/PofaLW0uli0)",
+   "solved_in": "2026-12-16 (uploaded https://youtu.be/Ls6reE-YwXY)"
+  },
+  {
+   "n": 32,
+   "title": "Classroom board: Person 1 writes 25 and asks how many times you can take the number 5 away from 25; Person 2 says five times, Person 3 says no way (vote options 5 times / only once / 25 times)",
+   "answer": "Only once. After the first time you are taking 5 away from 20, not from 25. 'Five times' is the trap.",
+   "posted": "2026-12-16 (uploaded https://youtu.be/Ls6reE-YwXY)",
    "solved_in": null
   }
  ],
  "next": {
-  "n": 32,
+  "n": 33,
   "title": "TBD by the next daily run",
-  "note": "Next riddle video = Riddle #31 solution first (his son: Person 1 has no siblings, so 'my father's son' is Person 1 himself), then Riddle #32. Template: video/src/anim/day/RiddleAnim1215.tsx. After the twist, never show anything on screen that lets the viewer count or see the answer."
+  "note": "Next riddle video = Riddle #32 solution first (only once: after that you are taking 5 from 20), then Riddle #33. Template: video/src/anim/day/RiddleAnim1216.tsx. After the twist, never show anything on screen that lets the viewer count or see the answer."
  }
 }
