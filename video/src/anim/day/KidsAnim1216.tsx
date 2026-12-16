@@ -156,14 +156,12 @@ const S_Quiet: React.FC<{ t: number }> = ({ t }) => {
 /* S6: your turn */
 const S_Turn: React.FC<{ t: number }> = ({ t }) => {
   const nx = wt(6, "next"), sm = wt(6, "show"), hu = wt(6, "hand"), cv = wt(6, "covered"), wd = wt(6, "well");
-  const cov = k(t, hu - 0.1, hu + 0.3) * (1 - k(t, wd - 0.1, wd + 0.3));
-  const wave = Math.sin(t * 8) * 18, all = t > wd;
-  const arm = (): [number, number] => all ? [-150, -30 + wave] : [-6, 8];
+  const cov = k(t, hu - 0.1, hu + 0.3); // the hand stays on the mouth to the end (no arms raised with mouths open)
   return (
     <g>
       <Bedroom t={t} />
-      <C uid="z16k" look={KID} x={310} s={0.82} t={t} smile={1} r={arm()} />
-      <C uid="z16s" look={SIS} x={780} s={0.82} t={t} smile={1} r={arm()} />
+      <C uid="z16k" look={KID} x={310} s={0.82} t={t} smile={1} />
+      <C uid="z16s" look={SIS} x={780} s={0.82} t={t} smile={1} />
       <CoverHand x={310} s={0.82} p={cov} />
       <CoverHand x={780} s={0.82} p={cov} look={SIS} />
       <Bubble x={540} y={520} s={pop(t, nx - 0.1)} txt="NEXT TIME YOU YAWN..." w={860} c="#7b61ff" />
