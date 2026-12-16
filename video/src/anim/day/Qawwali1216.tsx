@@ -21,7 +21,7 @@ const GROUPS: G[] = [
   l1(0.5, 8.4, [0.7, 1.6, 2.4, 4.9]),
   l1(8.9, 16.3, [9.1, 10.5, 12.0, 14.8]),
   { a: 16.7, b: 23.0, words: [w("RAKHT", 16.9), w("BAR-DOSH", 18.6), w("HAWA-E", 20.3), w("CHAMANISTAN", 21.2, true), w("HO JA", 22.5)] },
-  { a: 23.3, b: 34.7, words: [w("HAI", 23.5), w("TUNAK-MAYA", 24.0), w("TO ZARRE SE", 26.1), w("BAYABAN", 28.5, true), w("HO JA", 29.4)] },
+  { a: 23.3, b: 34.7, words: [w("HAI", 23.5), w("TUNUK-MAYA", 24.0), w("TO ZARRE SE", 26.1), w("BAYABAN", 28.5, true), w("HO JA", 29.4)] },
   { a: 34.9, b: 41.0, words: [w("NAGHMA-E-MAUJ", 35.2), w("SE", 37.8), w("HANGAMA-E", 38.2), w("TOOFAN", 39.3, true), w("HO JA", 40.2)] },
   { a: 41.2, b: 47.6, words: [w("QUWWAT-E-ISHQ", 41.3), w("SE", 44.5), w("HAR PAST KO", 44.9), w("BALA KAR DE", 46.2, true)] },
   { a: 47.7, b: 53.3, words: [w("QUWWAT-E-ISHQ", 47.9), w("SE", 50.1), w("HAR PAST KO", 50.5), w("BALA KAR DE", 52.0, true)] },
@@ -148,6 +148,7 @@ export const Qawwali1216: React.FC<{ withAudio?: boolean }> = () => {
       <AbsoluteFill style={{ background: "#07040c", opacity: dip * 0.85 }} />
       {t > 59.4 && <AbsoluteFill style={{ background: "rgba(10,6,20,0.72)", opacity: Math.min(1, (t - 59.4) * 2.5) }} />}
       {t < 59.6 && <div style={{ position: "absolute", inset: 0, transform: "translateY(-530px) scale(0.72)" }}><Words t={t} pulse={pulse} groups={GROUPS} /></div>}
+      {t < 59.4 && <div style={{ position: "absolute", left: 0, right: 0, top: 780, height: 330, background: "linear-gradient(180deg, rgba(14,8,26,0) 0%, rgba(14,8,26,0.68) 22%, rgba(14,8,26,0.68) 76%, rgba(14,8,26,0) 100%)" }} />}
       {t < 59.4 && <div style={{ position: "absolute", inset: 0, transform: "translateY(-540px) scale(1.14)" }}><LineCaption t={t} lines={LINES} until={60} /></div>}
       {t >= 55.5 && t < 59.4 && <div style={{ ...CAP, top: 990, fontFamily: "EB Garamond, serif", fontStyle: "italic", fontSize: 34, color: "#fff5e8" }}>Sallallahu Alaihi Wa Alihi Wasallam</div>}
       <EndCard t={t} start={59.4} credit={CREDIT} />
